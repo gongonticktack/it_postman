@@ -1,26 +1,4 @@
 {
-  "2026-10-29": [
-    {
-      "title": "GitHub Universe 2026: Evolving every layer of the stack",
-      "url": "https://github.blog/news-insights/company-news/github-universe-2026-evolving-every-layer-of-the-stack"
-    },
-    {
-      "title": "Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents",
-      "url": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents"
-    },
-    {
-      "title": "NVIDIA Nemotron 3.5 Transcribe and Granary v2: Intelligent Multilingual Transcription You Can Prompt and Adapt",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary"
-    },
-    {
-      "title": "NVIDIA、Metaに30億ドル出資へ AIモデル「Muse」で協業拡大を発表",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43X2VuaUtkdDB3U2FzQkI0Z3RRNHBTVExUU0xvMFlUa2xCc3FqWTVHZENXRzJQcTlkWkVpcDFJR3M4RWNoRVhnTC1GUHo3VFZkVkJjMkpFMmZGTUsySUdyU19HdHExQ3ZERDI3d3o0SlJod0k2"
-    },
-    {
-      "title": "What took the Internet offline in Q3 2026",
-      "url": "https://blog.cloudflare.com/q3-2026-internet-disruption-summary"
-    }
-  ],
   "2026-10-30": [
     {
       "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
@@ -671,6 +649,28 @@
     {
       "title": "SAP、セキュリティインシデントを確認 GitHubのソースコードに疑い",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTEhQZVBmRkgwMGw3SUFSSW1HeHVWTVBIVHhWSTNHNnpBaW9iWHVDckRLQ2ZBTklTdXdqRFF5QWtvdGhaNHZxNnVtY1c3bWFELS1wLWxNZW9kSGVXb1VBX3FWclBiRWxscVJudkFIdGhMTXZQWDNPQnItbXJSOVJKeXdwektqVHRuVGR0NGlaMkk"
+    }
+  ],
+  "2026-11-29": [
+    {
+      "title": "Sakana AI、300億パラメータの「Namazu Small」発表 4倍規模のNVIDIA製LLM超え",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxZTY5enNfUDZXOUlvUC1QMzYyWnRaN08tQXlTREhrX1hHMVFLc3NLaExSN0FYOVRVblZ2aExhMUZxM0VwYzRWR21zYTByUEd4X3kw"
+    },
+    {
+      "title": "Artificial Analysis、仮想の人型ロボットを言語モデル9種で操作する評価を公開 倉庫移動は全試行成功、食洗機に皿を入れられたのは90回中5回",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RRnNjN2dWTlM0V3VaN1dwaDlEZy1XbDFkODJoZFhIV0tlaW41Q3ZRWnY0NERfQUp1aW5oY2tZbG85Qkd1UTR4cno3bHp5RU1McUN4V003c2YwaTdMRHVtcTVvRDdxUDl0XzQxUEhn"
+    },
+    {
+      "title": "AWS、WhatsApp向けAIエージェントを1コマンドで展開できるOSS「SMART」を公開",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tdHRHQmhMOWpINFUwRzZhQTVMdTQ4M3NYZy1BeUluSEhJbzU1QkNMU0xTS0x4QUtLd1FwOHExV1FCVWFrVlRyb3lSUE9FTDBVWDU1RWFuN1Fudw"
+    },
+    {
+      "title": "Google Cloud、医療向け「Gemini for healthcare」をプレビュー提供",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBiZWxHeTNIMC1Ebk1Pc3BTMUp4eVJQNGw0alBjUTJCMEVpVm5NMXhiLVNqX3FjV3BwYU50Yy1iYVJDOFpyV2lOejdYODNBQQ"
+    },
+    {
+      "title": "T3 Codeの使い方、Claude CodeとCodexをまとめて操るオープンソースアプリ",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObmE4cDhucWZLVVd5LUZ6Zmh1X2RCMzJueG1MQ0lOZ09nWVZ0YV9mMTFhZzdQcVV3dzFkME5ObmM0bUZpUVRZb1Jha0w3WklqbUhfaGlaWFJZcDE3N0tSTWF0Tnp5MDVpbWg4R1pvVnVhdEROcGZvWlBkcG1mY3J1a0JBMWZSRFdmbTJ6Q1FpaVFRRXlf"
     }
   ]
 }

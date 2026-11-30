@@ -1,18 +1,4 @@
 {
-  "2026-10-30": [
-    {
-      "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
-      "url": "https://huggingface.co/blog/anydecisionmodel"
-    },
-    {
-      "title": "Granite Switch 4.1.1 — Update models like you update software",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1"
-    },
-    {
-      "title": "Cloudflare DDoS Threat Report 2026 Q3: More swarms, fewer giants",
-      "url": "https://blog.cloudflare.com/ddos-threat-report-2026-q3"
-    }
-  ],
   "2026-10-31": [
     {
       "title": "Cloudflare services for private origins is now generally available",
@@ -671,6 +657,28 @@
     {
       "title": "T3 Codeの使い方、Claude CodeとCodexをまとめて操るオープンソースアプリ",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObmE4cDhucWZLVVd5LUZ6Zmh1X2RCMzJueG1MQ0lOZ09nWVZ0YV9mMTFhZzdQcVV3dzFkME5ObmM0bUZpUVRZb1Jha0w3WklqbUhfaGlaWFJZcDE3N0tSTWF0Tnp5MDVpbWg4R1pvVnVhdEROcGZvWlBkcG1mY3J1a0JBMWZSRFdmbTJ6Q1FpaVFRRXlf"
+    }
+  ],
+  "2026-11-30": [
+    {
+      "title": "Kandinsky ImageSR 2.0を公開、最大4倍のオープンソース超解像モデル",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ1NNZXJiZGRVcnc1RWFKS3lwWG9yWXpHd3p1M0Z2cTZfQWxPNXpnWHdCX0JVRHRaVFpnQUhmQjd1c2ZORkRHdE5YX0RCb3dKWlA3azA4U09JRjFXVnNFdERPM050cHMzZWhOM0VFajc1bDNZUHpNMVJhQ3BwcGNRT3ZlOWU5ekc0bmRMSHE0LUNWRVU"
+    },
+    {
+      "title": "MSI社製、NVIDIA RTX Spark™を搭載するウルトラコンパクトPC「EdgeMesa N AI+ X」シリーズを発表",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kNmVSMWNrYklDTTJmQkl6WFRKMjZ1azBLMzg2b3RZWE5VWEpTUk5NXzlTQzB1UGJLQlBWYkh1bm5hX0FRbVRaaFF5WG81dFFGZFE3a1pFWTQ1R1A1dzMtU2JlSHNZRFVwRFVrbGhvMEtFRDl2"
+    },
+    {
+      "title": "シノプシス、NVIDIA GTC Berlinで高速かつ高精度なエンジニアリング手法を公開",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KWTg0elc1aWZjSUs5cGFYLVdMb1M0VXhQMXFWUW5lc0NlWjdtWWZUYW9sT2VtN0UtbzdTSFJLVmYxQW9NejJ4TmRfc1NxeDJMQWF0dlBmQ1MyN1k5S1p5RkZ2UkJUdEliLVJMSXFB"
+    },
+    {
+      "title": "OpenAI最新モデル、コスト削減優先で推論量低下か＝分析",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVWmQ3aVZfckdlUWtSME1UQ29jOURDTDhHMkdsU2s5VFdiTkJ5X3dGSGx4Vi1YelRnQ29qeUZKd2dQVzBSMGJQRU5BVkw1cThfU2tWc09ZdUlCTU5HSzJURDRIaTV5TWw2NlE"
+    },
+    {
+      "title": "Neuralink患者が思考でロボット掃除機を操作、新映像を公開",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaDF5TDE1ZzRWVkgxMzNsY1UzLW1qWjAwRktyaW1pMTBTRnBiR3M0Sm1pRjk4Q2lyTi0wZkFJNWlySmthSm5sNGNVWERNOUJENmV6X1Vub0U5TEQwd0xGc2thQlRiRXlkTnJZRVRtbFFzXzllaVpyTkd3R0xuR0ctekdaMGdJQnFhYmVV"
     }
   ]
 }

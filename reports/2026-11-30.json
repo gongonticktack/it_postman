@@ -1,0 +1,70 @@
+{
+  "date": "2026-11-30",
+  "items": [
+    {
+      "title": "Kandinsky ImageSR 2.0を公開、最大4倍のオープンソース超解像モデル",
+      "summary": "Kandinsky ImageSR 2.0を公開、最大4倍のオープンソース超解像モデル Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ1NNZXJiZGRVcnc1RWFKS3lwWG9yWXpHd3p1M0Z2cTZfQWxPNXpnWHdCX0JVRHRaVFpnQUhmQjd1c2ZORkRHdE5YX0RCb3dKWlA3azA4U09JRjFXVnNFdERPM050cHMzZWhOM0VFajc1bDNZUHpNMVJhQ3BwcGNRT3ZlOWU5ekc0bmRMSHE0LUNWRVU",
+      "source": "Pasquale Pillitteri",
+      "published": "2026-11-29 20:24 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Kandinsky ImageSR 2.0を公開、最大4倍のオープンソース超解像モデル",
+      "overview": "Kandinsky ImageSR 2.0を公開、最大4倍のオープンソース超解像モデル Pasquale Pillitteri",
+      "title_en": "Kandinsky ImageSR 2.0 released, an open-source super-resolution model with up to 4x resolution",
+      "overview_en": "Kandinsky ImageSR 2.0 released: an open-source super-resolution model with up to 4x resolution enhancement Pasquale Pillitteri",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "MSI社製、NVIDIA RTX Spark™を搭載するウルトラコンパクトPC「EdgeMesa N AI+ X」シリーズを発表",
+      "summary": "MSI社製、NVIDIA RTX Spark™を搭載するウルトラコンパクトPC「EdgeMesa N AI+ X」シリーズを発表 株式会社アスク",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kNmVSMWNrYklDTTJmQkl6WFRKMjZ1azBLMzg2b3RZWE5VWEpTUk5NXzlTQzB1UGJLQlBWYkh1bm5hX0FRbVRaaFF5WG81dFFGZFE3a1pFWTQ1R1A1dzMtU2JlSHNZRFVwRFVrbGhvMEtFRDl2",
+      "source": "株式会社アスク",
+      "published": "2026-11-30 10:56 JST",
+      "topic": "3D・ロボット",
+      "title_ja": "MSI社製、NVIDIA RTX Spark™を搭載するウルトラコンパクトPC「EdgeMesa N AI+ X」シリーズを発表",
+      "overview": "MSI社製、NVIDIA RTX Spark™を搭載するウルトラコンパクトPC「EdgeMesa N AI+ X」シリーズを発表 株式会社アスク",
+      "title_en": "MSI announces the \"EdgeMesa N AI+ X\" series of ultra-compact PCs equipped with NVIDIA RTX Spark™",
+      "overview_en": "ASK Co., Ltd. announces the \"EdgeMesa N AI+ X\" series of ultra-compact PCs from MSI equipped with NVIDIA RTX Spark™",
+      "importance": "画像処理・3D・ロボティクスの技術動向を知る手掛かりになります。"
+    },
+    {
+      "title": "シノプシス、NVIDIA GTC Berlinで高速かつ高精度なエンジニアリング手法を公開",
+      "summary": "シノプシス、NVIDIA GTC Berlinで高速かつ高精度なエンジニアリング手法を公開 Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KWTg0elc1aWZjSUs5cGFYLVdMb1M0VXhQMXFWUW5lc0NlWjdtWWZUYW9sT2VtN0UtbzdTSFJLVmYxQW9NejJ4TmRfc1NxeDJMQWF0dlBmQ1MyN1k5S1p5RkZ2UkJUdEliLVJMSXFB",
+      "source": "Infoseek",
+      "published": "2026-11-30 10:00 JST",
+      "topic": "3D・ロボット",
+      "title_ja": "シノプシス、NVIDIA GTC Berlinで高速かつ高精度なエンジニアリング手法を公開",
+      "overview": "シノプシス、NVIDIA GTC Berlinで高速かつ高精度なエンジニアリング手法を公開 Infoseek",
+      "title_en": "Synopsys unveils fast and accurate engineering methods at NVIDIA GTC Berlin",
+      "overview_en": "Synopsys unveils fast and accurate engineering methods at NVIDIA GTC Berlin – Infoseek",
+      "importance": "画像処理・3D・ロボティクスの技術動向を知る手掛かりになります。"
+    },
+    {
+      "title": "OpenAI最新モデル、コスト削減優先で推論量低下か＝分析",
+      "summary": "OpenAI最新モデル、コスト削減優先で推論量低下か＝分析 Dosya Haber",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVWmQ3aVZfckdlUWtSME1UQ29jOURDTDhHMkdsU2s5VFdiTkJ5X3dGSGx4Vi1YelRnQ29qeUZKd2dQVzBSMGJQRU5BVkw1cThfU2tWc09ZdUlCTU5HSzJURDRIaTV5TWw2NlE",
+      "source": "Dosya Haber",
+      "published": "2026-11-30 06:12 JST",
+      "topic": "AI・LLM",
+      "title_ja": "OpenAI最新モデル、コスト削減優先で推論量低下か＝分析",
+      "overview": "OpenAI最新モデル、コスト削減優先で推論量低下か＝分析 Dosya Haber",
+      "title_en": "Analysis: OpenAI's latest model may reduce inference volume to prioritise cost reduction",
+      "overview_en": "OpenAI's latest model may reduce inference volume to prioritise cost reduction – Analysis by Dosya Haber",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Neuralink患者が思考でロボット掃除機を操作、新映像を公開",
+      "summary": "Neuralink患者が思考でロボット掃除機を操作、新映像を公開 Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaDF5TDE1ZzRWVkgxMzNsY1UzLW1qWjAwRktyaW1pMTBTRnBiR3M0Sm1pRjk4Q2lyTi0wZkFJNWlySmthSm5sNGNVWERNOUJENmV6X1Vub0U5TEQwd0xGc2thQlRiRXlkTnJZRVRtbFFzXzllaVpyTkd3R0xuR0ctekdaMGdJQnFhYmVV",
+      "source": "Pasquale Pillitteri",
+      "published": "2026-11-30 02:24 JST",
+      "topic": "3D・ロボット",
+      "title_ja": "Neuralink患者が思考でロボット掃除機を操作、新映像を公開",
+      "overview": "Neuralink患者が思考でロボット掃除機を操作、新映像を公開 Pasquale Pillitteri",
+      "title_en": "Neuralink patient controls robot vacuum cleaner with his thoughts, new video released",
+      "overview_en": "Neuralink patient controls robot vacuum cleaner with his thoughts, new video released – Pasquale Pillitteri",
+      "importance": "画像処理・3D・ロボティクスの技術動向を知る手掛かりになります。"
+    }
+  ]
+}

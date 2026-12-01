@@ -1,26 +1,4 @@
 {
-  "2026-10-31": [
-    {
-      "title": "Cloudflare services for private origins is now generally available",
-      "url": "https://blog.cloudflare.com/private-origins-public-to-private"
-    },
-    {
-      "title": "4 real? Tracking exploitation and patching of eMudhra’s weak keys",
-      "url": "https://blog.cloudflare.com/emudhra-patching"
-    },
-    {
-      "title": "NVIDIAら37社が「Open Secure AI Alliance」設立――AIエージェントのセキュリティは重みの非公開では守れない",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mY3BaT1FHNjNMQjhnVExqV0FJSDFRNmlDOG5MWFptUl9yemppZkVDOUtqZllhR1RXdWtDbW5SUGtrWTZnYlhqNTF5bw"
-    },
-    {
-      "title": "HPEとNVIDIAが共同で企業向けにセキュアなエージェント型AIソリューションを提供開始",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFSnAxT3RqOV9keTd6Mko2Nno5ZjhBR2JlQTVBcmZQQVotZ0ZLd2xWemM3SVpGdkpReDRFeVM2dkF4VkU2c1ZCNGIyQWlVSzRDNmFiQUhQVzdpUGJadXJac0pXX19tMS15eUN3"
-    },
-    {
-      "title": "Gemini Enterprise app（ビジネス向け Gemini）とは？機能・料金・AI developer tools と最新動向【2026 年 10 月版】",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45OGlvVzd0ckc1MV8xM1FWVlZWeWZkTWtzSFJValhnLXFyc0wzaWQxTDdDUHhhRnVXZERmN3JaZjlkeFpDX1VSWFpQMGNTcnM"
-    }
-  ],
   "2026-11-01": [
     {
       "title": "「GitHub Universe 2026」開幕、最適モデル自動選択機能「Copilot Fusion」のGAを発表 高速化した新Gitアーキテクチャも来年提供へ",
@@ -679,6 +657,28 @@
     {
       "title": "Neuralink患者が思考でロボット掃除機を操作、新映像を公開",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaDF5TDE1ZzRWVkgxMzNsY1UzLW1qWjAwRktyaW1pMTBTRnBiR3M0Sm1pRjk4Q2lyTi0wZkFJNWlySmthSm5sNGNVWERNOUJENmV6X1Vub0U5TEQwd0xGc2thQlRiRXlkTnJZRVRtbFFzXzllaVpyTkd3R0xuR0ctekdaMGdJQnFhYmVV"
+    }
+  ],
+  "2026-12-01": [
+    {
+      "title": "AWS builds new paths from idea to app for developers",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers"
+    },
+    {
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github"
+    },
+    {
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+    },
+    {
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro"
+    },
+    {
+      "title": "AWSとCisco、AIエージェントでセキュリティ運用を自動化…Splunk SecOpsのベータ版を公開",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWdHo4UTk1cFNkMlM5NF9JdEVrRnItTzhQMk5mekJCajdiTnVCTmw3VzVJNFFGSGpZNHNkQ0t0LUVpbU51RlpScEtWLUhsSUV4ZFpyMmFNUW52S1ByU083endqVEdJc2pJTWpyQlRqalhoRmgt"
     }
   ]
 }

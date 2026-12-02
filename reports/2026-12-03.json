@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "title": "AWS is making a higher standard of security possible",
+      "summary": "At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping security teams use AI to set a higher standard of security.",
+      "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible",
+      "source": "AWS News Blog",
+      "published": "2026-12-02 01:32 JST",
+      "topic": "AI・LLM",
+      "title_ja": "AWS is making a higher standard of security possible",
+      "overview": "At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping security teams use AI to set a higher standard of security.",
+      "title_en": "AWS is making a higher standard of security possible",
+      "overview_en": "At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping security teams use AI to set a higher standard of security.",
+      "translation_note": "自動翻訳に失敗したため、見出しは英語の原文を表示しています。",
+      "summary_translation_note": "概要を翻訳できなかったため、英語の原文を表示しています。",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Varlock is joining Cloudflare",
+      "summary": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
+      "url": "https://blog.cloudflare.com/varlock-joins-cloudflare",
+      "source": "Cloudflare Blog",
+      "published": "2026-12-02 23:00 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Varlock is joining Cloudflare",
+      "overview": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
+      "title_en": "Varlock is joining Cloudflare",
+      "overview_en": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
+      "translation_note": "自動翻訳に失敗したため、見出しは英語の原文を表示しています。",
+      "summary_translation_note": "概要を翻訳できなかったため、英語の原文を表示しています。",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "AWS builds for more ambitious agents",
+      "summary": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents",
+      "source": "AWS News Blog",
+      "published": "2026-12-02 02:52 JST",
+      "topic": "AI・LLM",
+      "title_ja": "AWS builds for more ambitious agents",
+      "overview": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.",
+      "title_en": "AWS builds for more ambitious agents",
+      "overview_en": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.",
+      "translation_note": "自動翻訳に失敗したため、見出しは英語の原文を表示しています。",
+      "summary_translation_note": "概要を翻訳できなかったため、英語の原文を表示しています。",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "summary": "",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Hugging Face",
+      "published": "2026-12-03 00:59 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "overview": "配信元から記事の概要が提供されていません。",
+      "title_en": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "overview_en": "No summary was provided by the source.",
+      "translation_note": "自動翻訳に失敗したため、見出しは英語の原文を表示しています。",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Rubrik、Anthropic「Claude Code」向けにAIエージェントのセキュリティ基盤「Rubrik Agent Cloud」を発表",
+      "summary": "Rubrik、Anthropic「Claude Code」向けにAIエージェントのセキュリティ基盤「Rubrik Agent Cloud」を発表 ThinkIT",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuR3BjT083RktwYVhyLUNteG9PTjNoVHBIVXBfaDRJbkRjMnVzWU5vYzRYcTF0LXJPZFhJMmJFWXBtcnkzMEhYQTNQaw",
+      "source": "ThinkIT",
+      "published": "2026-12-01 18:05 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Rubrik、Anthropic「Claude Code」向けにAIエージェントのセキュリティ基盤「Rubrik Agent Cloud」を発表",
+      "overview": "Rubrik、Anthropic「Claude Code」向けにAIエージェントのセキュリティ基盤「Rubrik Agent Cloud」を発表 ThinkIT",
+      "title_en": "Rubrik、Anthropic「Claude Code」向けにAIエージェントのセキュリティ基盤「Rubrik Agent Cloud」を発表",
+      "overview_en": "Rubrik、Anthropic「Claude Code」向けにAIエージェントのセキュリティ基盤「Rubrik Agent Cloud」を発表 ThinkIT",
+      "translation_note_en": "English translation unavailable. Showing the original Japanese headline.",
+      "summary_translation_note_en": "English translation unavailable. Showing the original Japanese summary.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    }
+  ]
+}

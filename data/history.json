@@ -1,48 +1,4 @@
 {
-  "2026-11-01": [
-    {
-      "title": "「GitHub Universe 2026」開幕、最適モデル自動選択機能「Copilot Fusion」のGAを発表 高速化した新Gitアーキテクチャも来年提供へ",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jbHJ2M0pfeVBUX05tLWdMLXYwaTZSOTZPdWE0b0stRnhHaWxwR2ZHN2paRTFELV9lZWpTdmEyM3RxT1J3aTZPRWZRdElULVBLRTA3R2tZRFZZaGZUT2F4bVBVRy1jT0Zi"
-    },
-    {
-      "title": "SFX v3 - ElevenLabs の効果音生成新モデルの変更点・料金・利用条件と限定提供の注意点",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfa3JVYnNYZEpsV1hLcVpEQjJJZVY1TkItZ0tvcVh2eTRGaXQtOEk0eUM2djNJQmdFRTZzYjdRUzlmQzd2QkRuMHdRTlo1Z25FU3AySm5lRUEyNzZCSzg4ZVBPSmU3eURVd0dpTA"
-    },
-    {
-      "title": "nemotron-halloween",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-halloween"
-    },
-    {
-      "title": "日本の組織を狙うサイバー攻撃、44のAIエージェントで偵察から情報窃取まで自動化",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iejFEMmJVYko4SjRQU0stVlZtM0dlNG5fVUNCdHdoNTc5clI2UWVrWWduaktjdm9zTnItVU9FNVNzVmN5U1FMeXRYRHhwenJTeFZwX0h6T24wWHdfMFBqZmVtazhMZWht"
-    },
-    {
-      "title": "Gemini 4 Carbon - Google が発表した最上位モデルの提供範囲・料金・強みの要点",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kQjFYdlk1dWU0eEt4WGRjWGs1UlBwN09uYkIyZjJZUi1OMW4wdUtvdlFEbGpuM1N4NFFHLTlrRENaOFlfYmRPUzA0Wjg3RGVyZVhUai1HN2xtNGJIUFZWQl9NckY5dHExZVVZUg"
-    }
-  ],
-  "2026-11-02": [
-    {
-      "title": "Forex Robotics、サーバ向け脆弱性対策ツール「kevward」をOSS公開 ― AIエージェントと共につくる防御",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HRWkzNFJiVzJRU0tQbnRWZDVMR0tQalU2U1pmVWFqclA1Q0FpM3NaUTFHSlE3eDRndFFKY0h4QmJDM2UxMjZoc1E1MHpVTExFaXQzMDVMUExhNTdMMUVFNDB6c3RPekgtNmc"
-    },
-    {
-      "title": "Game Off 2026: The theme is SHIFT",
-      "url": "https://github.blog/open-source/gaming/game-off-2026-the-theme-is-shift"
-    },
-    {
-      "title": "住宅購入AIフレームワークをGitHubで無料公開。850人の不動産エージェント知見をオープンソース化",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Gb0hGU0JrTVA2MzJHZ2xjWElKaEVhNy1BMWhHZ1RqZEFTRjlHRDExSGN4R1JCd2o0TG1TSzIwckNDcHdub3ZUdjdIdnNZWlhoSEJXZQ"
-    },
-    {
-      "title": "FastMetal、「Gemini 4 Argon」「GPT-6.1 Terra」など新モデル6種を提供開始",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xNVMxRE9MZFFSNnJDTTBXV0tvV2x1RGdwUGJMTW1PXzVfaWU3S3RQOVRlZC1mSjFlemhYWjVyMjQteVgwcTZYMzlWUWRZc3Q3X2J0RzhtN3oyQ3V1YzM0Q3k4MHRrSXVCY1E"
-    },
-    {
-      "title": "[2026 K-オープンソースAX] 科学技術情報通信部「AIインフラ・モデル・活用の競争力強化で3強入りを目指す」",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTXpoU2RFRkZBRGZBS0s4OGQxZjZkcmNkN1BLUEltak91QmlmX1JXa0g0anNCcUpnRi1URDNlVXRXakFnZWhhcmgzQ1VpTGlhN1NrdkpKQnRZdV9UeFA2T1ZCVVZKbVJNREFpeVpfLW52M1RWZzBsTmRBRjRvSDRMUTFxcGdKdw"
-    }
-  ],
   "2026-11-03": [
     {
       "title": "AWS Weekly Roundup: GPT-6.1 Terra on Bedrock, Step Functions as agent tools, and more (November 2, 2026)",
@@ -679,6 +635,28 @@
     {
       "title": "AWSとCisco、AIエージェントでセキュリティ運用を自動化…Splunk SecOpsのベータ版を公開",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWdHo4UTk1cFNkMlM5NF9JdEVrRnItTzhQMk5mekJCajdiTnVCTmw3VzVJNFFGSGpZNHNkQ0t0LUVpbU51RlpScEtWLUhsSUV4ZFpyMmFNUW52S1ByU083endqVEdJc2pJTWpyQlRqalhoRmgt"
+    }
+  ],
+  "2026-12-03": [
+    {
+      "title": "AWS is making a higher standard of security possible",
+      "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible"
+    },
+    {
+      "title": "Varlock is joining Cloudflare",
+      "url": "https://blog.cloudflare.com/varlock-joins-cloudflare"
+    },
+    {
+      "title": "AWS builds for more ambitious agents",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents"
+    },
+    {
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2"
+    },
+    {
+      "title": "Rubrik、Anthropic「Claude Code」向けにAIエージェントのセキュリティ基盤「Rubrik Agent Cloud」を発表",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuR3BjT083RktwYVhyLUNteG9PTjNoVHBIVXBfaDRJbkRjMnVzWU5vYzRYcTF0LXJPZFhJMmJFWXBtcnkzMEhYQTNQaw"
     }
   ]
 }

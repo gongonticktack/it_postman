@@ -1,26 +1,4 @@
 {
-  "2026-11-03": [
-    {
-      "title": "AWS Weekly Roundup: GPT-6.1 Terra on Bedrock, Step Functions as agent tools, and more (November 2, 2026)",
-      "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-gpt-6-1-terra-on-bedrock-step-functions-as-agent-tools-and-more-november-2-2026"
-    },
-    {
-      "title": "The latest AI news we announced in October 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026"
-    },
-    {
-      "title": "オープンソースの人工知能(AI)ハッキングツールが実際のサイバー攻撃に活用され、AIがハッキング速度をどれだけ引き上げたかを示す事例が出た。 オープンソースAIハッキングツール「サイバーストライクAI..",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9idzJSeE5GN1RUTXAtbW5jVlQ4Z0FDekNjSGdoQjZQMFVpVWRRclBUR0tWb2RpemFqSGVYMzhoNnVqSjdscndSelEwOA"
-    },
-    {
-      "title": "MetaのWebXR開発ツール「IWSDK」がAIエージェント対応、Niantic、3Dガウシアン・スプラッティング形式「SPZ 4」を公開 ほか",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XZmRYcFFfMkJhUEFITXRhQ05oVjVabzl6Qzd1MEE3REotRmRTTUNuVzZVVDRjOHZwaHFxU2N5VkZnZWJueVk2d0VPdw"
-    },
-    {
-      "title": "「Visual Studio Code」v1.144が公開、複数のAIモデルを賢く使い分ける「GitHub Copilot Fusion」も一般提供",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04ODBFMEdMczdjQUJxbUs1Nkk4VkxJbGFDWVJIOWVqSEhNdzRDYWlxT2JFcHIweTN2T0xObkhpVFFFcHdZbW1na3VadzZ5djhDNzQteHdoVHVpTUFXNFZabXlBNTNUSWNR"
-    }
-  ],
   "2026-11-04": [
     {
       "title": "Introducing Zero Wire, a hub for investigating critical Internet vulnerabilities",
@@ -657,6 +635,28 @@
     {
       "title": "Rubrik、Anthropic「Claude Code」向けにAIエージェントのセキュリティ基盤「Rubrik Agent Cloud」を発表",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuR3BjT083RktwYVhyLUNteG9PTjNoVHBIVXBfaDRJbkRjMnVzWU5vYzRYcTF0LXJPZFhJMmJFWXBtcnkzMEhYQTNQaw"
+    }
+  ],
+  "2026-12-04": [
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"
+    },
+    {
+      "title": "How do you build securely when AI is writing more of the code?",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code"
+    },
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3"
+    },
+    {
+      "title": "AWS helps agents do more with your data",
+      "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data"
+    },
+    {
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026"
     }
   ]
 }

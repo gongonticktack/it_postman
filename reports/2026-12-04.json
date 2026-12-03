@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-04",
+  "items": [
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "Mid-conversation instruction and tool changes preview",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "source": "Google Blog AI",
+      "published": "2026-12-04 03:00 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Gemini APIに会話中の指示を導入",
+      "overview": "会話中の指示とツール変更のプレビュー",
+      "title_en": "Introducing mid-conversation instructions in the Gemini API",
+      "overview_en": "Mid-conversation instruction and tool changes preview",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "How do you build securely when AI is writing more of the code?",
+      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+      "source": "GitHub Blog",
+      "published": "2026-12-03 03:30 JST",
+      "topic": "AI・LLM",
+      "title_ja": "AIがより多くのコードを書くようになった場合、どのように安全に構築すればよいのでしょうか？",
+      "overview": "AIはより多くのコードをより速く記述しますが、セキュリティには引き続きみなさんの判断が必要です。GitHubが、作業場所で静的分析とAIを活用したセキュリティ分析をどのように組み合わせて行うかをご覧ください。記事「AIがより多くのコードを書く中で、どのように安全に構築するか？」は、The GitHub Blogに最初に掲載されました。",
+      "title_en": "How do you build securely when AI is writing more of the code?",
+      "overview_en": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "summary": "",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Hugging Face",
+      "published": "2026-12-04 00:55 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Molmo 3：オープンな視覚言語モデルに3Dの理解と基盤をもたらす",
+      "overview": "配信元から記事の概要が提供されていません。",
+      "title_en": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "overview_en": "No summary was provided by the source.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "AWS helps agents do more with your data",
+      "summary": "New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context, help AI agents explore business data economically, accurately and at scale.",
+      "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data",
+      "source": "AWS News Blog",
+      "published": "2026-12-03 01:31 JST",
+      "topic": "AI・LLM",
+      "title_ja": "AWSは、エージェントがデータでより多くのことを行うのを支援します",
+      "overview": "DuckDBを搭載したAmazon Athena、S3 TablesとのAurora PostgreSQL統合、新しいAurora機能、AWS ContextなどのAWSの新しいイノベーションにより、AIエージェントは経済的かつ正確に、大規模にビジネスデータを探索できるようになります。",
+      "title_en": "AWS helps agents do more with your data",
+      "overview_en": "New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context, help AI agents explore business data economically, accurately and at scale.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+      "source": "Google Blog AI",
+      "published": "2026-12-03 23:00 JST",
+      "topic": "AI・LLM",
+      "title_ja": "双子座のホリデーシーズンにおける3つのトレンドと、試してみるべきプロンプト",
+      "overview": "3枚のカードが斜めに並んでいます。左側にはクリスマスツリーの下に置かれたラッピング済みのクリスマスプレゼント、中央にはスマートフォンで料理の食材を撮影している人、右側には飛行機の窓から見える街の風景とテキストプロンプトが写っています。",
+      "title_en": "3 Gemini holiday trends — and prompts to try",
+      "overview_en": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    }
+  ]
+}

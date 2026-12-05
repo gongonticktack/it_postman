@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "title": "The latest AI news we announced in November 2026",
+      "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+      "source": "Google Blog AI",
+      "published": "2026-12-04 02:00 JST",
+      "topic": "AI・LLM",
+      "title_ja": "2026年11月に発表した最新のAIニュース",
+      "overview": "さまざまなAI関連ニュースの最新情報を描写したイメージカードを移動するヒーローアセットを表示するiframe",
+      "title_en": "The latest AI news we announced in November 2026",
+      "overview_en": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "summary": "",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face",
+      "published": "2026-12-05 00:30 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Ash：エッジ向けに構築された主要なフィジカルAIモデル",
+      "overview": "配信元から記事の概要が提供されていません。",
+      "title_en": "Ash: a leading Physical AI model built for the edge",
+      "overview_en": "No summary was provided by the source.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Claris、「Claris FileMaker」で AI エージェント型開発の開発者プレビューを提供開始",
+      "summary": "Claris、「Claris FileMaker」で AI エージェント型開発の開発者プレビューを提供開始 ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCenEwMllwa0JIZG5zcWg3R1Vic1d2R0xVNXNXcXgxbVpiTE5IR1hSTnNuV090aENXeHFfRTFER2FpaFVxNTNlMHI4YVFrUXVhUDd3dTVXeW1EZkR1el9EWmhkX0ZoOWE4",
+      "source": "ニコニコニュース",
+      "published": "2026-12-05 00:15 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Claris、「Claris FileMaker」で AI エージェント型開発の開発者プレビューを提供開始",
+      "overview": "Claris、「Claris FileMaker」で AI エージェント型開発の開発者プレビューを提供開始 ニコニコニュース",
+      "title_en": "Claris launches developer preview of AI agent-based development with ‘Claris FileMaker’",
+      "overview_en": "Claris launches developer preview of AI agent-based development with \"Claris FileMaker\" – NicoNico News",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Deepseekはセキュリティ上の理由から、オープンソースモデルの使用を制限しています。",
+      "summary": "Deepseekはセキュリティ上の理由から、オープンソースモデルの使用を制限しています。 Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NV0YxYlA1VkprX2swZGZLdlZ4eVJuYjNUem9QXzZkUXRzYWpmajdHVTk3cnZtQmhqYko2dVlqTmw3enAxcGxqRTl4NnA4NkotSjFnSlA4YUZ3bEJUVzJNR0V5ZWw3NFJzMkVWVElIMzZHQWE1V2REak05aw",
+      "source": "Vietnam.vn",
+      "published": "2026-12-05 03:21 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Deepseekはセキュリティ上の理由から、オープンソースモデルの使用を制限しています。",
+      "overview": "Deepseekはセキュリティ上の理由から、オープンソースモデルの使用を制限しています。 Vietnam.vn",
+      "title_en": "DeepSeek restricts the use of open-source models for security reasons.",
+      "overview_en": "DeepSeek restricts the use of open-source models for security reasons. Vietnam.vn",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face",
+      "published": "2026-12-04 09:00 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Qwen 4へようこそ：デバイス上の最先端のインテリジェンス",
+      "overview": "配信元から記事の概要が提供されていません。",
+      "title_en": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "overview_en": "No summary was provided by the source.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    }
+  ]
+}

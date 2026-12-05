@@ -1,26 +1,4 @@
 {
-  "2026-11-04": [
-    {
-      "title": "Introducing Zero Wire, a hub for investigating critical Internet vulnerabilities",
-      "url": "https://blog.cloudflare.com/zero-wire"
-    },
-    {
-      "title": "StateBench: Testing how language models track state changes over long documents",
-      "url": "https://huggingface.co/blog/allenai/statebench"
-    },
-    {
-      "title": "Palette: teaching a small model to build decks in your design language",
-      "url": "https://huggingface.co/blog/ibm-research/palette-deck-building"
-    },
-    {
-      "title": "Arnis turns any place on Earth into a Minecraft world",
-      "url": "https://github.blog/open-source/maintainers/arnis-turns-any-place-on-earth-into-a-minecraft-world"
-    },
-    {
-      "title": "Apple Intelligenceが中国で提供開始、ChatGPTの代わりにQwenを採用",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcnFXemcxQXk3WWE4VzNPNnlsRDdCeDFHQk5CY3VvS01vUVJPWTFRSFRBd0Ftbm1JcTlJVFlzZ1p3MW93WURpOENGVnJmb0dIckUwdV8xZ1AzZmFwNE5ORDlidXNTZGhfODVHVHZUX1BMS3FlZWIxVXI5Qlhnc3J3ZlcwdzUyOHc1"
-    }
-  ],
   "2026-11-05": [
     {
       "title": "See the agents, set the terms: new visibility and control for personal agents",
@@ -657,6 +635,28 @@
     {
       "title": "3 Gemini holiday trends — and prompts to try",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026"
+    }
+  ],
+  "2026-12-05": [
+    {
+      "title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026"
+    },
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    },
+    {
+      "title": "Claris、「Claris FileMaker」で AI エージェント型開発の開発者プレビューを提供開始",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCenEwMllwa0JIZG5zcWg3R1Vic1d2R0xVNXNXcXgxbVpiTE5IR1hSTnNuV090aENXeHFfRTFER2FpaFVxNTNlMHI4YVFrUXVhUDd3dTVXeW1EZkR1el9EWmhkX0ZoOWE4"
+    },
+    {
+      "title": "Deepseekはセキュリティ上の理由から、オープンソースモデルの使用を制限しています。",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NV0YxYlA1VkprX2swZGZLdlZ4eVJuYjNUem9QXzZkUXRzYWpmajdHVTk3cnZtQmhqYko2dVlqTmw3enAxcGxqRTl4NnA4NkotSjFnSlA4YUZ3bEJUVzJNR0V5ZWw3NFJzMkVWVElIMzZHQWE1V2REak05aw"
+    },
+    {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4"
     }
   ]
 }

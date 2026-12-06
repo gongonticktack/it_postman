@@ -1,26 +1,4 @@
 {
-  "2026-11-05": [
-    {
-      "title": "See the agents, set the terms: new visibility and control for personal agents",
-      "url": "https://blog.cloudflare.com/personal-agents-visibility-control"
-    },
-    {
-      "title": "Amazon S3 Tables now offer managed migration of Apache Hive tables to Apache Iceberg",
-      "url": "https://aws.amazon.com/blogs/aws/amazon-s3-tables-now-offer-managed-migration-of-apache-hive-tables-to-apache-iceberg"
-    },
-    {
-      "title": "【GitHub Universe 2026】AIエージェント急増に伴うGitインフラ全面刷新の舞台裏と、人とAIが対等に協調する開発の未来",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SOXRwZGVSZnBEd0FoMk1TcUZzTXhNVE5LV3NQNEN1d2RPOUptOV9aWFNrQ3E3cFBmdV81OWNDTTFFUlN6RFJQT3hEZTlzUXZRZzZoYmVTM0Rpb2Q1b0tGa0xuYWdqdjg1"
-    },
-    {
-      "title": "Sysdig、エンドポイントからクラウドまでエージェントの動作を統制するAI Defenseを発表",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2cG9fYzgza2o0VFNDdjVJZExheVcwUXpMMXZlaHpkYWZMMWJFVkFwSFZTNHRBRTRDc3hPWEJaZ2NUcWF4bm1vS2dRTjZ6cjQxb3oxRnI3NnBDUl9LLWxJQkl6TEJwV1M5OUxNVWtiNzk0N00"
-    },
-    {
-      "title": "NVIDIA、雑音や音割れを補正する音声AI「NemotronLabs RE-USE」を公開 約960万パラメーターで商用利用にも対応",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5Yk8tTGF3WWlVQlBGMmVRUUNILXVwV2NXVktyT2hhQjJSbmFmZnpiNWpfZDRkaWwwbWx5OWEzSGZEYUl1RG81aUZtekJETEtxWERpdEc4Umg1V3pxdnF0WVNWT1VXR0lIaURSdU83ZWxTdlZCMmhVSlFRUQ"
-    }
-  ],
   "2026-11-06": [
     {
       "title": "Agents aren’t humans (but they kinda are)",
@@ -657,6 +635,28 @@
     {
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "url": "https://huggingface.co/blog/qwen4"
+    }
+  ],
+  "2026-12-06": [
+    {
+      "title": "Mistralが車両衝突シミュレーションAI「Crashtral」を発表",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85dURjc2Q3c0FyM0RhcWxVd3dHcEtjUVF2Wk9GbnlYalBrMXZ4V3BvdHkzTF81bVFYSkRUeHI0LWN0WDdKRkxCQklXa3VObTFBT2lmNmRpU2FNVnUtMzBza056MzU0b1ZWcEJOM2lEOG1qSG5lZ2lV"
+    },
+    {
+      "title": "【Microsoft】WindowsのセキュリティとAI機能が進化！1億5,000万台超の更新管理から「Windows Server 2028」まで新機能を発表",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCR1gxRXBXS2NEcHliS3hQSDlYZ0ZLdGpDbTdGd2pFZEJQdUx0WklEZTJnb19TSzF5LTBSSDNNMzduVnhzVXlJb2lqLWVGZERrVmc"
+    },
+    {
+      "title": "富士通が推論処理を約10倍に高速化する「Kozuchi PHOTON」発表、既存のLLMを変換してGPUサーバー10台分を1台に",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTc3k5SnVYd0RWMGFMQjN2UzhnaGN4VGpIYzdyWGRTQnA4Q1F0VnlwR05faGhqQkJJaGdvUWZINXlZaGlHMm9hZ21hVDRsaFF5ZHU4VUcxRk83Ukp0c1hXMFRDV3FEeGc"
+    },
+    {
+      "title": "AWSがAIエージェントの「パイロット地獄」に終止符 — 数学的証明でビジネスルール遵守を保証する新サービス群をre:Inventで発表",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LZEFvQk55d1Jsa2ZJYUlJTElqRWU1eGdmM2t4QUJLenZVOW1uT3R0ajRsUWJKUzA0TTlYX09BbDNGR0tUMmpYck5lQzM4aS1GNF8xSWFhRDdWYy0xcjhqLTlSUDNTZU1xa2M0SXV3"
+    },
+    {
+      "title": "Ai2が画像を3Dで理解するオープンモデル「Molmo 3」を公開",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa05JVXhzTFZjSUE5ZmZRZ1BqVTQ2V0VOcnFoUnBuMW12ajB5U3p2eW0xR1VGLTVqSnhlSjNHUU1GMjhCNWRfTFROOXRwcGp2SjR2eHNNNTgxRlYwUkNVSVR3QklWSE93cVhwYm5QZENOS3hCMDdMczQxYlMtNEhHclVLbmE4SzA"
     }
   ]
 }

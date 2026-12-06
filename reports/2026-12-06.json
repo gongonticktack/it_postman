@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-06",
+  "items": [
+    {
+      "title": "Mistralが車両衝突シミュレーションAI「Crashtral」を発表",
+      "summary": "Mistralが車両衝突シミュレーションAI「Crashtral」を発表 GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85dURjc2Q3c0FyM0RhcWxVd3dHcEtjUVF2Wk9GbnlYalBrMXZ4V3BvdHkzTF81bVFYSkRUeHI0LWN0WDdKRkxCQklXa3VObTFBT2lmNmRpU2FNVnUtMzBza056MzU0b1ZWcEJOM2lEOG1qSG5lZ2lV",
+      "source": "GIGAZINE",
+      "published": "2026-12-06 10:15 JST",
+      "topic": "3D・ロボット",
+      "title_ja": "Mistralが車両衝突シミュレーションAI「Crashtral」を発表",
+      "overview": "Mistralが車両衝突シミュレーションAI「Crashtral」を発表 GIGAZINE",
+      "title_en": "Mistral announces \"Crashtral\", an AI for vehicle collision simulation",
+      "overview_en": "Mistral announces \"Crashtral\", an AI for vehicle crash simulations – GIGAZINE",
+      "importance": "画像処理・3D・ロボティクスの技術動向を知る手掛かりになります。"
+    },
+    {
+      "title": "【Microsoft】WindowsのセキュリティとAI機能が進化！1億5,000万台超の更新管理から「Windows Server 2028」まで新機能を発表",
+      "summary": "【Microsoft】WindowsのセキュリティとAI機能が進化！1億5,000万台超の更新管理から「Windows Server 2028」まで新機能を発表 DXマガジン",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCR1gxRXBXS2NEcHliS3hQSDlYZ0ZLdGpDbTdGd2pFZEJQdUx0WklEZTJnb19TSzF5LTBSSDNNMzduVnhzVXlJb2lqLWVGZERrVmc",
+      "source": "DXマガジン",
+      "published": "2026-12-05 18:13 JST",
+      "topic": "セキュリティ",
+      "title_ja": "【Microsoft】WindowsのセキュリティとAI機能が進化！1億5,000万台超の更新管理から「Windows Server 2028」まで新機能を発表",
+      "overview": "【Microsoft】WindowsのセキュリティとAI機能が進化！1億5,000万台超の更新管理から「Windows Server 2028」まで新機能を発表 DXマガジン",
+      "title_en": "[Microsoft] Windows security and AI features are evolving! New features announced, from update management for over 150 million devices to 'Windows Server 2028'",
+      "overview_en": "【Microsoft】Windows security and AI features are evolving! DX Magazine announces new features, from managing updates for over 150 million devices to 'Windows Server 2028'",
+      "importance": "システムの安全性や対策の見直しに関わる可能性があります。"
+    },
+    {
+      "title": "富士通が推論処理を約10倍に高速化する「Kozuchi PHOTON」発表、既存のLLMを変換してGPUサーバー10台分を1台に",
+      "summary": "富士通が推論処理を約10倍に高速化する「Kozuchi PHOTON」発表、既存のLLMを変換してGPUサーバー10台分を1台に テクノエッジ TechnoEdge",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTc3k5SnVYd0RWMGFMQjN2UzhnaGN4VGpIYzdyWGRTQnA4Q1F0VnlwR05faGhqQkJJaGdvUWZINXlZaGlHMm9hZ21hVDRsaFF5ZHU4VUcxRk83Ukp0c1hXMFRDV3FEeGc",
+      "source": "テクノエッジ TechnoEdge",
+      "published": "2026-12-04 13:30 JST",
+      "topic": "AI・LLM",
+      "title_ja": "富士通が推論処理を約10倍に高速化する「Kozuchi PHOTON」発表、既存のLLMを変換してGPUサーバー10台分を1台に",
+      "overview": "富士通が推論処理を約10倍に高速化する「Kozuchi PHOTON」発表、既存のLLMを変換してGPUサーバー10台分を1台に テクノエッジ TechnoEdge",
+      "title_en": "Fujitsu announces ‘Kozuchi PHOTON’, which speeds up inference processing by about 10 times, converting existing LLMs to run on a single GPU server instead of 10",
+      "overview_en": "Fujitsu announces \"Kozuchi PHOTON\", which speeds up inference processing by about 10 times, converting existing LLMs to a single unit equivalent to 10 GPU servers – TechnoEdge",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "AWSがAIエージェントの「パイロット地獄」に終止符 — 数学的証明でビジネスルール遵守を保証する新サービス群をre:Inventで発表",
+      "summary": "AWSがAIエージェントの「パイロット地獄」に終止符 — 数学的証明でビジネスルール遵守を保証する新サービス群をre:Inventで発表 フリーランスジョブ",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LZEFvQk55d1Jsa2ZJYUlJTElqRWU1eGdmM2t4QUJLenZVOW1uT3R0ajRsUWJKUzA0TTlYX09BbDNGR0tUMmpYck5lQzM4aS1GNF8xSWFhRDdWYy0xcjhqLTlSUDNTZU1xa2M0SXV3",
+      "source": "フリーランスジョブ",
+      "published": "2026-12-04 08:38 JST",
+      "topic": "AI・LLM",
+      "title_ja": "AWSがAIエージェントの「パイロット地獄」に終止符 — 数学的証明でビジネスルール遵守を保証する新サービス群をre:Inventで発表",
+      "overview": "AWSがAIエージェントの「パイロット地獄」に終止符 — 数学的証明でビジネスルール遵守を保証する新サービス群をre:Inventで発表 フリーランスジョブ",
+      "title_en": "AWS puts an end to the ‘pilot purgatory’ of AI agents – announces new suite of services at re:Invent that use mathematical proofs to ensure compliance with business rules",
+      "overview_en": "AWS puts an end to the 'pilot hell' of AI agents – announces new services at re:Invent that guarantee compliance with business rules through mathematical proofs Freelance job",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Ai2が画像を3Dで理解するオープンモデル「Molmo 3」を公開",
+      "summary": "Ai2が画像を3Dで理解するオープンモデル「Molmo 3」を公開 Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa05JVXhzTFZjSUE5ZmZRZ1BqVTQ2V0VOcnFoUnBuMW12ajB5U3p2eW0xR1VGLTVqSnhlSjNHUU1GMjhCNWRfTFROOXRwcGp2SjR2eHNNNTgxRlYwUkNVSVR3QklWSE93cVhwYm5QZENOS3hCMDdMczQxYlMtNEhHclVLbmE4SzA",
+      "source": "Pasquale Pillitteri",
+      "published": "2026-12-04 07:53 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Ai2が画像を3Dで理解するオープンモデル「Molmo 3」を公開",
+      "overview": "Ai2が画像を3Dで理解するオープンモデル「Molmo 3」を公開 Pasquale Pillitteri",
+      "title_en": "Ai2 releases \"Molmo 3\", an open model that understands images in 3D",
+      "overview_en": "Ai2 releases \"Molmo 3\", an open model that understands images in 3D – Pasquale Pillitteri",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    }
+  ]
+}

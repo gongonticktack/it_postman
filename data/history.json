@@ -1,26 +1,4 @@
 {
-  "2026-11-06": [
-    {
-      "title": "Agents aren’t humans (but they kinda are)",
-      "url": "https://blog.cloudflare.com/trusted-agent-delegation"
-    },
-    {
-      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash"
-    },
-    {
-      "title": "Inside GitHub’s new Git storage architecture",
-      "url": "https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture"
-    },
-    {
-      "title": "New NVIDIA Cosmos 3 Open Models for Interactive World Simulation",
-      "url": "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation"
-    },
-    {
-      "title": "Accessibility statements now have a home on GitHub",
-      "url": "https://github.blog/open-source/maintainers/accessibility-statements-now-have-a-home-on-github"
-    }
-  ],
   "2026-11-07": [
     {
       "title": "Beyond code generation: A developer’s guide to agentic engineering",
@@ -657,6 +635,28 @@
     {
       "title": "Ai2が画像を3Dで理解するオープンモデル「Molmo 3」を公開",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa05JVXhzTFZjSUE5ZmZRZ1BqVTQ2V0VOcnFoUnBuMW12ajB5U3p2eW0xR1VGLTVqSnhlSjNHUU1GMjhCNWRfTFROOXRwcGp2SjR2eHNNNTgxRlYwUkNVSVR3QklWSE93cVhwYm5QZENOS3hCMDdMczQxYlMtNEhHclVLbmE4SzA"
+    }
+  ],
+  "2026-12-07": [
+    {
+      "title": "Claris、「FileMaker Agentic Development Kit」の開発者プレビューを提供開始",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzeUtTaUF5dHZhNUIyRjRWLWgxXzFobmVTMFYxVnRVQjVBS01pVE15d05yb2V3cDhrdW15TzJCdi16X19mLWg4T2RyTk5YUktaVG1zX0NrZVBuc0pnaF9zYlFRWjlDMExFaG1VQ1FhLS1rR2VIT2ozMU1ROA"
+    },
+    {
+      "title": "AWS Credential Daemon の紹介: 開発者のワークステーションで AWS CLI と AI エージェントが使う認証情報をハードウェアで保護",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zMnlKWG9meTAwREJYWEgyTGZpbHJFQ0ppdmdiTFU2dUlLQTBNLU05RmVGZF96U0o4WVBFdFhzRlYzWU9neVVxRmlja2F3THdkWG5YWVduNER4MlJMZlVTdlU0aDRzUzQ2SGg1bHpweUVsMzV4dnlPMlh3bw"
+    },
+    {
+      "title": "CIERTO 最新バージョン2026.2 リリースセミナー ～ついにAIエージェント連携へ！広がるコンテンツ活用の可能性",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VWm8zMU1PZ0ZfSWRBUjVsb0twVjdTQ0JzMU5BdHJ0SXpvdnROdTdmdElkNTcyY1NvTk1KTjFLZGFzLVZOSndKaXdmb2hwcUxGTXFV"
+    },
+    {
+      "title": "テンセント「HY-World 2.0」オープンソース公開、スター・ウォーズ新作映画の撮影でApple Vision Proを活用 ほか",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sY2ktNEF1TVdYZ0RtaENETUo4ZnN6dUdmRG5VYVVnQmRuTWs2MmthOUxidmIwcG10cW9mMGc1Mks0TUJrRnc5SnRqMA"
+    },
+    {
+      "title": "IBM i 7.6 TR3／7.5 TR9の脆弱性管理、Premium Package for iのUnderstandなど「IBM i 最新情報」を日本IBM茂木映典氏が解説｜IBM i Advantage 2026レポート",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZcUw4SDc3eTcyTDZZcTd2c1EyVGRGbXlCbV9ZZDd5ZUZYYVJ5TWFKby1mZjFiazBHVDhuOFVIMkpueFQzWUwwUlIyU1hVNkJLRy1zdEYxWFp4Y1dndFhtSzI4S1l1VDNnUDZna1ZyTnlwZw"
     }
   ]
 }

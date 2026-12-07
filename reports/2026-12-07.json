@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "title": "Claris、「FileMaker Agentic Development Kit」の開発者プレビューを提供開始",
+      "summary": "Claris、「FileMaker Agentic Development Kit」の開発者プレビューを提供開始 ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzeUtTaUF5dHZhNUIyRjRWLWgxXzFobmVTMFYxVnRVQjVBS01pVE15d05yb2V3cDhrdW15TzJCdi16X19mLWg4T2RyTk5YUktaVG1zX0NrZVBuc0pnaF9zYlFRWjlDMExFaG1VQ1FhLS1rR2VIT2ozMU1ROA",
+      "source": "ニコニコニュース",
+      "published": "2026-12-07 08:00 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Claris、「FileMaker Agentic Development Kit」の開発者プレビューを提供開始",
+      "overview": "Claris、「FileMaker Agentic Development Kit」の開発者プレビューを提供開始 ニコニコニュース",
+      "title_en": "Claris launches developer preview of the \"FileMaker Agentic Development Kit\"",
+      "overview_en": "Claris launches developer preview of \"FileMaker Agentic Development Kit\" – Niconico News",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "AWS Credential Daemon の紹介: 開発者のワークステーションで AWS CLI と AI エージェントが使う認証情報をハードウェアで保護",
+      "summary": "AWS Credential Daemon の紹介: 開発者のワークステーションで AWS CLI と AI エージェントが使う認証情報をハードウェアで保護 Amazon Web Services (AWS)",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zMnlKWG9meTAwREJYWEgyTGZpbHJFQ0ppdmdiTFU2dUlLQTBNLU05RmVGZF96U0o4WVBFdFhzRlYzWU9neVVxRmlja2F3THdkWG5YWVduNER4MlJMZlVTdlU0aDRzUzQ2SGg1bHpweUVsMzV4dnlPMlh3bw",
+      "source": "Amazon Web Services (AWS)",
+      "published": "2026-12-07 09:04 JST",
+      "topic": "AI・LLM",
+      "title_ja": "AWS Credential Daemon の紹介: 開発者のワークステーションで AWS CLI と AI エージェントが使う認証情報をハードウェアで保護",
+      "overview": "AWS Credential Daemon の紹介: 開発者のワークステーションで AWS CLI と AI エージェントが使う認証情報をハードウェアで保護 Amazon Web Services (AWS)",
+      "title_en": "Introducing the AWS Credential Daemon: Hardware-protected credentials for the AWS CLI and AI agents on developer workstations",
+      "overview_en": "Introducing AWS Credential Daemon: Hardware-protected credentials for AWS CLI and AI agents on developer workstations Amazon Web Services (AWS)",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "CIERTO 最新バージョン2026.2 リリースセミナー ～ついにAIエージェント連携へ！広がるコンテンツ活用の可能性",
+      "summary": "CIERTO 最新バージョン2026.2 リリースセミナー ～ついにAIエージェント連携へ！広がるコンテンツ活用の可能性 ZDNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VWm8zMU1PZ0ZfSWRBUjVsb0twVjdTQ0JzMU5BdHJ0SXpvdnROdTdmdElkNTcyY1NvTk1KTjFLZGFzLVZOSndKaXdmb2hwcUxGTXFV",
+      "source": "ZDNET Japan",
+      "published": "2026-12-07 10:00 JST",
+      "topic": "AI・LLM",
+      "title_ja": "CIERTO 最新バージョン2026.2 リリースセミナー ～ついにAIエージェント連携へ！広がるコンテンツ活用の可能性",
+      "overview": "CIERTO 最新バージョン2026.2 リリースセミナー ～ついにAIエージェント連携へ！広がるコンテンツ活用の可能性 ZDNET Japan",
+      "title_en": "CIERTO Latest Version 2026.2 Release Seminar – Finally, AI Agent Integration! Expanding possibilities for content utilisation",
+      "overview_en": "CIERTO Latest Version 2026.2 Release Seminar – Finally, AI Agent Integration! Expanding possibilities for content utilisation ZDNET Japan",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "テンセント「HY-World 2.0」オープンソース公開、スター・ウォーズ新作映画の撮影でApple Vision Proを活用 ほか",
+      "summary": "テンセント「HY-World 2.0」オープンソース公開、スター・ウォーズ新作映画の撮影でApple Vision Proを活用 ほか ThinkIT",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sY2ktNEF1TVdYZ0RtaENETUo4ZnN6dUdmRG5VYVVnQmRuTWs2MmthOUxidmIwcG10cW9mMGc1Mks0TUJrRnc5SnRqMA",
+      "source": "ThinkIT",
+      "published": "2026-12-05 16:18 JST",
+      "topic": "開発・OSS",
+      "title_ja": "テンセント「HY-World 2.0」オープンソース公開、スター・ウォーズ新作映画の撮影でApple Vision Proを活用 ほか",
+      "overview": "テンセント「HY-World 2.0」オープンソース公開、スター・ウォーズ新作映画の撮影でApple Vision Proを活用 ほか ThinkIT",
+      "title_en": "Tencent releases \"HY-World 2.0\" as open source, Apple Vision Pro used in filming of new Star Wars movie, and more",
+      "overview_en": "Tencent releases \"HY-World 2.0\" as open source, Apple Vision Pro used in filming of new Star Wars movie, and more – ThinkIT",
+      "importance": "開発者が使えるツールや技術の選択肢に関わる可能性があります。"
+    },
+    {
+      "title": "IBM i 7.6 TR3／7.5 TR9の脆弱性管理、Premium Package for iのUnderstandなど「IBM i 最新情報」を日本IBM茂木映典氏が解説｜IBM i Advantage 2026レポート",
+      "summary": "IBM i 7.6 TR3／7.5 TR9の脆弱性管理、Premium Package for iのUnderstandなど「IBM i 最新情報」を日本IBM茂木映典氏が解説｜IBM i Advantage 2026レポート アイマガジン",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZcUw4SDc3eTcyTDZZcTd2c1EyVGRGbXlCbV9ZZDd5ZUZYYVJ5TWFKby1mZjFiazBHVDhuOFVIMkpueFQzWUwwUlIyU1hVNkJLRy1zdEYxWFp4Y1dndFhtSzI4S1l1VDNnUDZna1ZyTnlwZw",
+      "source": "アイマガジン",
+      "published": "2026-12-07 10:30 JST",
+      "topic": "セキュリティ",
+      "title_ja": "IBM i 7.6 TR3／7.5 TR9の脆弱性管理、Premium Package for iのUnderstandなど「IBM i 最新情報」を日本IBM茂木映典氏が解説｜IBM i Advantage 2026レポート",
+      "overview": "IBM i 7.6 TR3／7.5 TR9の脆弱性管理、Premium Package for iのUnderstandなど「IBM i 最新情報」を日本IBM茂木映典氏が解説｜IBM i Advantage 2026レポート アイマガジン",
+      "title_en": "IBM i 7.6 TR3/7.5 TR9 vulnerability management, Understand in the Premium Package for i, and other \"IBM i latest news\" explained by Eiden Motegi of IBM Japan | IBM i Advantage 2026 Report",
+      "overview_en": "IBM i 7.6 TR3/7.5 TR9 vulnerability management, Understand in the Premium Package for i, and other \"IBM i Latest News\" explained by Hideaki Motegi of IBM Japan | IBM i Advantage 2026 Report – i Magazine",
+      "importance": "システムの安全性や対策の見直しに関わる可能性があります。"
+    }
+  ]
+}

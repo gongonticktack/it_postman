@@ -1,26 +1,4 @@
 {
-  "2026-11-07": [
-    {
-      "title": "Beyond code generation: A developer’s guide to agentic engineering",
-      "url": "https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering"
-    },
-    {
-      "title": "ToyBlocks: A controlled world for robot learning and evaluation",
-      "url": "https://huggingface.co/blog/allenai/toyblocks"
-    },
-    {
-      "title": "OpenAIが新モデル「GPT-6 Cyber」発表 Firefoxの未知の脆弱性検知",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zUGI5MldISi16X2ZkWmV1V0JWRmN4cUpERkd4YkdhWlNDUDRzZnVENmFzQ3ZIM0hTT1U2VEl4bm1tWHpKTW8xZ1FvNVN6S1htcjNwdGVDRUR4ZTVi"
-    },
-    {
-      "title": "The post-quantum future of web privacy",
-      "url": "https://blog.cloudflare.com/vole-mole"
-    },
-    {
-      "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
-      "url": "https://huggingface.co/blog/phonon-tts"
-    }
-  ],
   "2026-11-08": [
     {
       "title": "Claude Code クラウド、依存関係とAPIキーの自動セットアップを発表",
@@ -657,6 +635,28 @@
     {
       "title": "IBM i 7.6 TR3／7.5 TR9の脆弱性管理、Premium Package for iのUnderstandなど「IBM i 最新情報」を日本IBM茂木映典氏が解説｜IBM i Advantage 2026レポート",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZcUw4SDc3eTcyTDZZcTd2c1EyVGRGbXlCbV9ZZDd5ZUZYYVJ5TWFKby1mZjFiazBHVDhuOFVIMkpueFQzWUwwUlIyU1hVNkJLRy1zdEYxWFp4Y1dndFhtSzI4S1l1VDNnUDZna1ZyTnlwZw"
+    }
+  ],
+  "2026-12-08": [
+    {
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost"
+    },
+    {
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027"
+    },
+    {
+      "title": "プレスリリース：Forcesteed Robotics、マクニカ・瑞鷹とフィジカルAIの社会実装を支える人材育成・現場導入に向けた連携検討を開始、12月9日 第2回「永田町 Policy Fes」に3社共同出展（PR TIMES）",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02T05fVTduWnItTURrWU9fYW1iTWFMeXRVc01INnVTbEp0T3N1ZXBSSVh4SXNRZ1cyQmhraERRbEVWbkI4Zm5IYUwyWDJkY1NyNGdiRDFaeTlySm1NdGhHMTVJaU1QZm8w"
+    },
+    {
+      "title": "【GPT】自治体AI zevoにて「GPT-6.2 Astra」「GPT-6.2 Sol」の2モデルを2026年12月7日月曜日に提供開始！",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83R2FkNkNZSndvN1V1bXdkX3Y2OTNBa3FCVWJuczIyblVWM2ZRSFp3Um9KNGhCN0VpX085UG8tMFoyZzBMUnVfTXIxVWhkOS1vVTMwOWlNUU1zZXRoV1lfRkNWR0tvY3pqaHc"
+    },
+    {
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all"
     }
   ]
 }

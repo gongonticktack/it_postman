@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "title": "Secure your repository in two minutes with gh secure",
+      "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+      "source": "GitHub Blog",
+      "published": "2026-12-09 05:06 JST",
+      "topic": "開発・OSS",
+      "title_ja": "gh secureで2分でリポジトリを保護",
+      "overview": "gh secureをご紹介します。これは、公開リポジトリのコアセキュリティ設定を一度に有効にする無料のコマンドライン拡張機能です。記事「gh secureで2分でリポジトリを保護する」は、The GitHub Blogに最初に掲載されました。",
+      "title_en": "Secure your repository in two minutes with gh secure",
+      "overview_en": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+      "importance": "開発者が使えるツールや技術の選択肢に関わる可能性があります。"
+    },
+    {
+      "title": "Making sites using Cloudflare easier to find",
+      "summary": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
+      "url": "https://blog.cloudflare.com/ai-discovery",
+      "source": "Cloudflare Blog",
+      "published": "2026-12-09 04:06 JST",
+      "topic": "クラウド",
+      "title_ja": "Cloudflareを使用したサイトをより簡単に見つけられるようにする",
+      "overview": "当社のパイロットプロジェクトでは、ネットワークのわずか1%を使用して何億もの新しいページを発見することができました。現在、Cloudflareを使用するすべてのサイトに同じメリットを提供しています。",
+      "title_en": "Making sites using Cloudflare easier to find",
+      "overview_en": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
+      "importance": "クラウドサービスの機能や運用方法に関わる可能性があります。"
+    },
+    {
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "source": "Google Blog AI",
+      "published": "2026-12-09 02:00 JST",
+      "topic": "AI・LLM",
+      "title_ja": "これまでにない最高の画像モデルであるNano Banana 3を使用して、検索で画像を作成および編集します。",
+      "overview": "Nano Banana 3でGoogle検索で画像を�作成および編集します。正確なステップバイステップの編集と透明な背景をお楽しみください。新機能をご覧ください。",
+      "title_en": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "overview_en": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+      "source": "Google Blog AI",
+      "published": "2026-12-09 02:00 JST",
+      "topic": "AI・LLM",
+      "title_ja": "GoogleアナリティクスのAsk Advisorで2026年の実績を確認してから、2027年の計画を立てましょう。",
+      "overview": "GoogleアナリティクスのAsk Advisorで2026年の結果を確認しましょう。会話型のGeminiインサイトを使用してパフォーマンスを診断します。詳細をご覧ください。",
+      "title_en": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "overview_en": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "オープンソースAI「Qwen4-35B-A3B」の中国語混入を46.0%から0.7%に抑え日本語性能を高めた改良版を公開",
+      "summary": "オープンソースAI「Qwen4-35B-A3B」の中国語混入を46.0%から0.7%に抑え日本語性能を高めた改良版を公開 ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DaWlKOEszSXNlLXJfRm9CT3dYTDAwSEVRMUJGaWp2M1gtUlFLWGwxT3d3bkJRd0IwOFN2ZV9MTGxyR2NsUDBTWGM4cjg1OUZadEdYeG5CNGJmbHBhdVdKdFExLTJKeEwy",
+      "source": "ニコニコニュース",
+      "published": "2026-12-09 02:30 JST",
+      "topic": "AI・LLM",
+      "title_ja": "オープンソースAI「Qwen4-35B-A3B」の中国語混入を46.0%から0.7%に抑え日本語性能を高めた改良版を公開",
+      "overview": "オープンソースAI「Qwen4-35B-A3B」の中国語混入を46.0%から0.7%に抑え日本語性能を高めた改良版を公開 ニコニコニュース",
+      "title_en": "An improved version of the open-source AI \"Qwen4-35B-A3B\" has been released, with Chinese language contamination reduced from 46.0% to 0.7%, thereby enhancing its Japanese language performance.",
+      "overview_en": "Improved version of the open-source AI \"Qwen4-35B-A3B\" released, with Chinese character contamination reduced from 46.0% to 0.7% and enhanced Japanese language performance – Niconico News",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    }
+  ]
+}

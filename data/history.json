@@ -1,26 +1,4 @@
 {
-  "2026-11-09": [
-    {
-      "title": "超低コストで効率的な学習に成功した画像生成AIモデル「P-JiT」、オープンウェイトで公開中",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40SDh2Z3BEbkt5QVNyaEdRbjBHRzFGS05CVk1UeTZsQVQ4eUE4aEkwb0lGY2FJbGtmQ2M1MU92dHFSY1FfQVhZNUFuTWxjcDBZcF9mR0tnVQ"
-    },
-    {
-      "title": "コード非公開のWebサイト・アプリ・ゲームを解析し、AIが類似版を生成する無料ツール「Craft Anything」（生成AIクローズアップ）",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ENHNrNm41QkpyMkZxNEVRX1VBdGFpQVBGWnJaT3Z5eGFwRlpVdHpEdWR0b3FCT0o4T3BmbzZvdUdRem1vWHhubTYtWldMWlRjMGVWLUh6WF94Q045aDJvYlJxZVJHX2M"
-    },
-    {
-      "title": "先週の米国AI株急落の本質を解明：短期の株価調整と「インダストリアルAI」創薬/製造業/ロボティクスが生み出す中長期AI需要の巨大成長：経営者が読むNVIDIAのフィジカルAI / ADAS業界日報 by 今泉大輔",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mT3NnWlBWSHcwR2FHMGpPYVJrNTdWalZpaWk3RW5TblRiMlJzeVRMX2EtV3VnaVRHelFPTUUyb2M1b0UwMUk4UW4xMWozbm9yNDI3VU9EVDdaV2dGbHRqZ21IWGJ2QQ"
-    },
-    {
-      "title": "Nvidia「AIデーソウル」開幕…Samsung・SK・LG、フィジカルAI技術を一斉公開",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LTEVnQjg2OXpTUU4yYmdjY3k4Wm9oTVNDZTZ5QnF6Y3BHaDdxdm9raXpjalA0clJJT0VJbTV3eUlCWElhSWNQZ0JWLW1kWXVfZE1Gc0RidlBZemFRN3hzZmV3c0NEYm9rZ0ozNU5JaHNNTTlP"
-    },
-    {
-      "title": "シューティングゲーム『DOOM』の床に描いた数字を読み取る ゲームの仕掛けでAIを動かすオープンソースプロジェクト「Doomformer」公開",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RbFY3YTFoVWlvX2FBZjFwb3lUYlR0TmNqNzRKNklvWmR5X1h3N01ESjBqN1lsWDJWbUJWdFdJTWJLcUpRTmU5SGVpYnVwN1pCME4wQ0pRREtfZ3ZNMVQxag"
-    }
-  ],
   "2026-11-10": [
     {
       "title": "Launching the Vite Ecosystem Fund",
@@ -657,6 +635,28 @@
     {
       "title": "オープンソースAI「Qwen4-35B-A3B」の中国語混入を46.0%から0.7%に抑え日本語性能を高めた改良版を公開",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DaWlKOEszSXNlLXJfRm9CT3dYTDAwSEVRMUJGaWp2M1gtUlFLWGwxT3d3bkJRd0IwOFN2ZV9MTGxyR2NsUDBTWGM4cjg1OUZadEdYeG5CNGJmbHBhdVdKdFExLTJKeEwy"
+    }
+  ],
+  "2026-12-10": [
+    {
+      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+      "url": "https://blog.cloudflare.com/new-security-audit-skill"
+    },
+    {
+      "title": "Keeper Security、「Keeper開発者センター」を提供開始 AIエージェントのアクセス管理と開発ツール連携を一元化",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1X2xFR2ZxaU9LY19ZeXpSeFJJWlpBd3M2dXJHX2FiemV4bDcwZHlfbktfSG1rSlowOTZCeGEtb3VFSVRsNG5HUTZiNFNDSTZZUkpSWWF4QjdlNktDaVQ1SGxUOWc1bFV1NjJfbVNVTzUxUQ"
+    },
+    {
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
+    },
+    {
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program"
+    },
+    {
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval"
     }
   ]
 }

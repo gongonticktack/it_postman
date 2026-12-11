@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+      "summary": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
+      "url": "https://blog.cloudflare.com/introducing-cloud-workload-security",
+      "source": "Cloudflare Blog",
+      "published": "2026-12-10 23:00 JST",
+      "topic": "開発・OSS",
+      "title_ja": "Cloud Workload Securityのご紹介：クラウド変更前のポリシーチェック",
+      "overview": "ほとんどのツールは、クラウドの構成ミスを稼働後に検出します。クラウドワークロードセキュリティは、リスクのあるAWS、Google Cloud、CloudflareのAPI呼び出しを、それが有効になる前にブロックすることで、そのような問題を未然に防ぎます。",
+      "title_en": "Introducing Cloud Workload Security: A policy check before cloud changes",
+      "overview_en": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
+      "importance": "開発者が使えるツールや技術の選択肢に関わる可能性があります。"
+    },
+    {
+      "title": "New updates to SynthID Detector",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+      "source": "Google Blog AI",
+      "published": "2026-12-11 02:00 JST",
+      "topic": "AI・LLM",
+      "title_ja": "SynthID Detectorの最新アップデート",
+      "overview": "GoogleがSynthID Detectorをアップデートし、C2PAコンテンツ認証情報をチェックできるようにするとともに、Verify AI APIをリリースしました。新機能をご覧ください。",
+      "title_en": "New updates to SynthID Detector",
+      "overview_en": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Update on the May 2026 GitHub security incident",
+      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
+      "source": "GitHub Blog",
+      "published": "2026-12-11 07:01 JST",
+      "topic": "開発・OSS",
+      "title_ja": "2026年5月のGitHubセキュリティインシデントに関する最新情報",
+      "overview": "このインシデントの調査を完了しました。この記事では、根本原因、影響、および変更点を共有します。記事「2026年5月のGitHubセキュリティインシデントに関する最新情報」は、The GitHub Blogに最初に掲載されました。",
+      "title_en": "Update on the May 2026 GitHub security incident",
+      "overview_en": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
+      "importance": "開発者が使えるツールや技術の選択肢に関わる可能性があります。"
+    },
+    {
+      "title": "What we learned from scaling Git to 40 million repos in 3 months",
+      "summary": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos.",
+      "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos",
+      "source": "Cloudflare Blog",
+      "published": "2026-12-10 23:02 JST",
+      "topic": "クラウド",
+      "title_ja": "3か月でGitを4,000万リポジトリにスケールアップして学んだこと",
+      "overview": "Cloudflare Artifactsが一般公開（GA）され、無料プランでご利用いただけるようになりました。4,000万以上のリポジトリに拡張したことでわかったことをご紹介します。",
+      "title_en": "What we learned from scaling Git to 40 million repos in 3 months",
+      "overview_en": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos.",
+      "importance": "クラウドサービスの機能や運用方法に関わる可能性があります。"
+    },
+    {
+      "title": "The Open Data Behind Nemotron Models",
+      "summary": "",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face",
+      "published": "2026-12-11 04:15 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Nemotronモデルの背後にあるオープンデータ",
+      "overview": "配信元から記事の概要が提供されていません。",
+      "title_en": "The Open Data Behind Nemotron Models",
+      "overview_en": "No summary was provided by the source.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    }
+  ]
+}

@@ -1,26 +1,4 @@
 {
-  "2026-11-11": [
-    {
-      "title": "Git security vulnerabilities announced",
-      "url": "https://github.blog/open-source/git/git-security-vulnerabilities-announced-7"
-    },
-    {
-      "title": "Google Cloud launches Gemini for healthcare.",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare"
-    },
-    {
-      "title": "Gemini Intelligence: New features, on more devices",
-      "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices"
-    },
-    {
-      "title": "Google Cloud、AIエージェント向けセキュリティを強化 脆弱性修正AI「CodeMender」を拡張、認証・データ保護機能も拡充",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0S0IwUFdYZjJQM3hiUUwtRkZZbjY0RGFuOEcwMWktUkNPMlZkN1hXTHVTSm1KMW54WE03T0hwUW1wMkhwZHBEblNOMUV0Q0hxb2kwYkxiQkNIRWJMVXRqSTZQMTRRQnpKLUtCTExnam5nUHNwU0E"
-    },
-    {
-      "title": "Pay for Hugging Face Hub with your Google Cloud Account",
-      "url": "https://huggingface.co/blog/hub-gcp-marketplace"
-    }
-  ],
   "2026-11-12": [
     {
       "title": "Test your applications against AWS locally with AWS Emulator",
@@ -657,6 +635,28 @@
     {
       "title": "The Open Data Behind Nemotron Models",
       "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+    }
+  ],
+  "2026-12-12": [
+    {
+      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+      "url": "https://blog.cloudflare.com/pq-your-domain"
+    },
+    {
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire"
+    },
+    {
+      "title": "GPT-6.3 Astra 新機能とAPI料金、何が変わるか",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ2JucnNSUmstT1FQS1pBam1NbTlQX2dUa19EZ2xpTzBVV3o1czdTbW05MjV4bFlQYkNmdnlvUllwUHdUYXYyNjlvUk1LT2ZBS3FwWjRoUGEzQ1N0aDM1elFWRHRhNE91QW9NZ0VRZzlKVk1XTTEwRDRfQmFuWEJvNVFlMldUc24wdXdrNUk0S0U"
+    },
+    {
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
+    },
+    {
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2"
     }
   ]
 }

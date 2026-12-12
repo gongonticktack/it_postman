@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+      "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
+      "url": "https://blog.cloudflare.com/pq-your-domain",
+      "source": "Cloudflare Blog",
+      "published": "2026-12-12 00:59 JST",
+      "topic": "クラウド",
+      "title_ja": "期限前に：Cloudflareがお客様のドメインの暗号化をアップグレードする方法",
+      "overview": "新たに明らかになった暗号の脆弱性により、ポスト量子暗号への移行が急務となっており、ブラウザーは2027年3月からP-256 CAキーを拒否し始めます。ここでは、Cloudflareが現在どのようにドメインを保護しているか、またより優れたセキュリティを実現するために講じることができる措置についてご説明します。",
+      "title_en": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+      "overview_en": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
+      "importance": "クラウドサービスの機能や運用方法に関わる可能性があります。"
+    },
+    {
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire",
+      "source": "Cloudflare Blog",
+      "published": "2026-12-11 23:00 JST",
+      "topic": "開発・OSS",
+      "title_ja": "Infireのオープンソース化：Rustで推論エンジンを構築した経験から学んだこと",
+      "overview": "当社は、GPUの効率を高めるために、RDMAを介した分離型プリフィル機能を備えたInfireをRustで構築し、Kimi K2.7 CodeにおいてSGLangよりも最大44%速いプリフィルを実現しました。現在、これをリファレンス実装としてオープンソース化し、学んだことを共有しています。",
+      "title_en": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "overview_en": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
+      "importance": "開発者が使えるツールや技術の選択肢に関わる可能性があります。"
+    },
+    {
+      "title": "GPT-6.3 Astra 新機能とAPI料金、何が変わるか",
+      "summary": "GPT-6.3 Astra 新機能とAPI料金、何が変わるか Meteora Web",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ2JucnNSUmstT1FQS1pBam1NbTlQX2dUa19EZ2xpTzBVV3o1czdTbW05MjV4bFlQYkNmdnlvUllwUHdUYXYyNjlvUk1LT2ZBS3FwWjRoUGEzQ1N0aDM1elFWRHRhNE91QW9NZ0VRZzlKVk1XTTEwRDRfQmFuWEJvNVFlMldUc24wdXdrNUk0S0U",
+      "source": "Meteora Web",
+      "published": "2026-12-12 04:24 JST",
+      "topic": "AI・LLM",
+      "title_ja": "GPT-6.3 Astra 新機能とAPI料金、何が変わるか",
+      "overview": "GPT-6.3 Astra 新機能とAPI料金、何が変わるか Meteora Web",
+      "title_en": "GPT-6.3 Astra: New features and API pricing – what's changing?",
+      "overview_en": "GPT-6.3 Astra New Features and API Pricing: What's Changing? Meteora Web",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "summary": "",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face",
+      "published": "2026-12-11 00:05 JST",
+      "topic": "クラウド",
+      "title_ja": "Google Cloud TPUで次のOlmoをトレーニング",
+      "overview": "配信元から記事の概要が提供されていません。",
+      "title_en": "Training the next Olmo with Google Cloud TPUs",
+      "overview_en": "No summary was provided by the source.",
+      "importance": "クラウドサービスの機能や運用方法に関わる可能性があります。"
+    },
+    {
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "summary": "",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face",
+      "published": "2026-12-10 18:18 JST",
+      "topic": "3D・ロボット",
+      "title_ja": "QVAC TranscribePsy2：電話からGPUまで、より正確な多言語音声認識",
+      "overview": "配信元から記事の概要が提供されていません。",
+      "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "overview_en": "No summary was provided by the source.",
+      "importance": "画像処理・3D・ロボティクスの技術動向を知る手掛かりになります。"
+    }
+  ]
+}

@@ -1,26 +1,4 @@
 {
-  "2026-11-12": [
-    {
-      "title": "Test your applications against AWS locally with AWS Emulator",
-      "url": "https://aws.amazon.com/blogs/aws/test-your-applications-against-aws-locally-with-aws-emulator"
-    },
-    {
-      "title": "Amazon、AWSのAPIを手元で再現する「AWS Emulator」を無償公開 コードはすべてAIエージェントが記述",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aWjZla1RqNTdBSEFJM0wxZmJ4XzB6RG90UERGQzlFUlVRbC1lbDg5dGt0MGFSSjFsNFhDZGVqV051YWxGVVlCRHc2cVlMdTRpU0g3bWNXbHVSRk1zcHJ6TnhMSVhNUUxxaHRzVFpNbTd4SVVtby1n0gF8QVVfeXFMTU41dlZQODMwdlUxR0dIdEt0eEoyYkhmUHNtOWs5YTFRX192bVVqblo5aWlCX1FiNFhSN2dtZDZFelJrZkZTRjNVZkpMZFRCUU1HTHd6WEpXeTRXaGJhUkw3bExBeWJSNEtlT0l1NDA4cGxxdEpHVnpvMFhoWQ"
-    },
-    {
-      "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api"
-    },
-    {
-      "title": "Choosing QuePaxa, an unusual consensus algorithm",
-      "url": "https://blog.cloudflare.com/choosing-quepaxa"
-    },
-    {
-      "title": "AWS、ローカルで数百のサービスを再現するOSS「AWS Emulator」公開",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWlVdENiVFJROXBMejRjT0l5RDd2STJLZzMyNmlZVUpUSGVXSm5WOVhza0JNbDkxM01MTlBRcEN1eWttN2diUklFWlZiY3NNUVBmMnViMGFwWVltTk5lVF9aVlhWNEVWN3VOMjlaRGcyM0xFUzc5MTdUbG0weHIydGVoSXJqNmRTQlViaDRoWkphX0FCWEtuTTByUE1kdEt5ZDcySFZyNVpWWEU1RFE"
-    }
-  ],
   "2026-11-13": [
     {
       "title": "Build once, run on any agent: A practical guide to agent skills",
@@ -657,6 +635,28 @@
     {
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "url": "https://huggingface.co/blog/qvac/transcribepsy2"
+    }
+  ],
+  "2026-12-13": [
+    {
+      "title": "Cloudflare、Qwen4ベースのオープン決定モデル「Clef 2」をWorkers AIで公開",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObDRiWVpRNklFUkQwVmltY2s0REFpVFplRTFVQUI1cF9TZHg1bWgxblk4SldXNkZKMkN2UVNlZjBhQzJDNWp1UDJaVnZkYkcyX09mZ0NBQnBGMG9tZVlIcWNPdlRVZk5qMnJfM3hacTJ6Q1VRcEVJeVFkZnpXbjRDMlpyaWZxT2pPNlJNenJBS2NaazRsNC1jWWlLdkM0U3c"
+    },
+    {
+      "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium"
+    },
+    {
+      "title": "マウスを代わりに操作する公開モデル「Dexter-1」が登場",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS1ljdlRWOWpiM3BwMFd4d0hlMEF6UzhkOF95VVllU1ZRUG1yUGstOEZDY3BJS2pNMWF0YktBR1VKbnZXYWZVbE1MUVNGSWo1VVNxdXQxeV9jTXRLaDE3VkJSUjhpYW5YazE2Y3dVNE5rbm1tRWZobXlwUTNSd0V3Rl9Yczg1dnhL"
+    },
+    {
+      "title": "「最大10倍」との推定も――Midjourney新モデル「V9」、数字は未確認のまま",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE84b3llLWJ4UVNxT3FYdElzUWR6TzB6WGpaZFR1TktMd2VSRmREUHJGb1FkVlpWR1oxLXlMbjlYRHBJQQ"
+    },
+    {
+      "title": "Proton、オープンソースのコーディングエージェント「Lumo Code」を公開",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xVlNXS1pVQ1NwUmJadGRTZUh5TkhiUmhocTBnS25QSjFVdmk0blBBUUYyTGt4WHliZGZfVW0zTGEtYUhwVGtmOHM4RkROczNiYkVr"
     }
   ]
 }

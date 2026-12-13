@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "title": "Cloudflare、Qwen4ベースのオープン決定モデル「Clef 2」をWorkers AIで公開",
+      "summary": "Cloudflare、Qwen4ベースのオープン決定モデル「Clef 2」をWorkers AIで公開 Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObDRiWVpRNklFUkQwVmltY2s0REFpVFplRTFVQUI1cF9TZHg1bWgxblk4SldXNkZKMkN2UVNlZjBhQzJDNWp1UDJaVnZkYkcyX09mZ0NBQnBGMG9tZVlIcWNPdlRVZk5qMnJfM3hacTJ6Q1VRcEVJeVFkZnpXbjRDMlpyaWZxT2pPNlJNenJBS2NaazRsNC1jWWlLdkM0U3c",
+      "source": "Pasquale Pillitteri",
+      "published": "2026-12-13 08:50 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Cloudflare、Qwen4ベースのオープン決定モデル「Clef 2」をWorkers AIで公開",
+      "overview": "Cloudflare、Qwen4ベースのオープン決定モデル「Clef 2」をWorkers AIで公開 Pasquale Pillitteri",
+      "title_en": "Cloudflare、Qwen4ベースのオープン決定モデル「Clef 2」をWorkers AIで公開",
+      "overview_en": "Cloudflare、Qwen4ベースのオープン決定モデル「Clef 2」をWorkers AIで公開 Pasquale Pillitteri",
+      "translation_note_en": "English translation unavailable. Showing the original Japanese headline.",
+      "summary_translation_note_en": "English translation unavailable. Showing the original Japanese summary.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+      "summary": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet. We are making this announcement now to try to raise awareness of the issue and minimize disruption.",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium",
+      "source": "Cloudflare Blog",
+      "published": "2026-12-10 19:00 JST",
+      "topic": "クラウド",
+      "title_ja": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+      "overview": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet. We are making this announcement now to try to raise awareness of the issue and minimize disruption.",
+      "title_en": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+      "overview_en": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet. We are making this announcement now to try to raise awareness of the issue and minimize disruption.",
+      "translation_note": "自動翻訳に失敗したため、見出しは英語の原文を表示しています。",
+      "summary_translation_note": "概要を翻訳できなかったため、英語の原文を表示しています。",
+      "importance": "クラウドサービスの機能や運用方法に関わる可能性があります。"
+    },
+    {
+      "title": "マウスを代わりに操作する公開モデル「Dexter-1」が登場",
+      "summary": "マウスを代わりに操作する公開モデル「Dexter-1」が登場 Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS1ljdlRWOWpiM3BwMFd4d0hlMEF6UzhkOF95VVllU1ZRUG1yUGstOEZDY3BJS2pNMWF0YktBR1VKbnZXYWZVbE1MUVNGSWo1VVNxdXQxeV9jTXRLaDE3VkJSUjhpYW5YazE2Y3dVNE5rbm1tRWZobXlwUTNSd0V3Rl9Yczg1dnhL",
+      "source": "Pasquale Pillitteri",
+      "published": "2026-12-12 21:50 JST",
+      "topic": "AI・LLM",
+      "title_ja": "マウスを代わりに操作する公開モデル「Dexter-1」が登場",
+      "overview": "マウスを代わりに操作する公開モデル「Dexter-1」が登場 Pasquale Pillitteri",
+      "title_en": "マウスを代わりに操作する公開モデル「Dexter-1」が登場",
+      "overview_en": "マウスを代わりに操作する公開モデル「Dexter-1」が登場 Pasquale Pillitteri",
+      "translation_note_en": "English translation unavailable. Showing the original Japanese headline.",
+      "summary_translation_note_en": "English translation unavailable. Showing the original Japanese summary.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "「最大10倍」との推定も――Midjourney新モデル「V9」、数字は未確認のまま",
+      "summary": "「最大10倍」との推定も――Midjourney新モデル「V9」、数字は未確認のまま shiritomo",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE84b3llLWJ4UVNxT3FYdElzUWR6TzB6WGpaZFR1TktMd2VSRmREUHJGb1FkVlpWR1oxLXlMbjlYRHBJQQ",
+      "source": "shiritomo",
+      "published": "2026-12-12 17:19 JST",
+      "topic": "AI・LLM",
+      "title_ja": "「最大10倍」との推定も――Midjourney新モデル「V9」、数字は未確認のまま",
+      "overview": "「最大10倍」との推定も――Midjourney新モデル「V9」、数字は未確認のまま shiritomo",
+      "title_en": "「最大10倍」との推定も――Midjourney新モデル「V9」、数字は未確認のまま",
+      "overview_en": "「最大10倍」との推定も――Midjourney新モデル「V9」、数字は未確認のまま shiritomo",
+      "translation_note_en": "English translation unavailable. Showing the original Japanese headline.",
+      "summary_translation_note_en": "English translation unavailable. Showing the original Japanese summary.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Proton、オープンソースのコーディングエージェント「Lumo Code」を公開",
+      "summary": "Proton、オープンソースのコーディングエージェント「Lumo Code」を公開 ZDNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xVlNXS1pVQ1NwUmJadGRTZUh5TkhiUmhocTBnS25QSjFVdmk0blBBUUYyTGt4WHliZGZfVW0zTGEtYUhwVGtmOHM4RkROczNiYkVr",
+      "source": "ZDNET Japan",
+      "published": "2026-12-11 10:16 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Proton、オープンソースのコーディングエージェント「Lumo Code」を公開",
+      "overview": "Proton、オープンソースのコーディングエージェント「Lumo Code」を公開 ZDNET Japan",
+      "title_en": "Proton、オープンソースのコーディングエージェント「Lumo Code」を公開",
+      "overview_en": "Proton、オープンソースのコーディングエージェント「Lumo Code」を公開 ZDNET Japan",
+      "translation_note_en": "English translation unavailable. Showing the original Japanese headline.",
+      "summary_translation_note_en": "English translation unavailable. Showing the original Japanese summary.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    }
+  ]
+}

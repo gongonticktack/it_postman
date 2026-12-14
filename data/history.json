@@ -1,26 +1,4 @@
 {
-  "2026-11-13": [
-    {
-      "title": "Build once, run on any agent: A practical guide to agent skills",
-      "url": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills"
-    },
-    {
-      "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-      "url": "https://huggingface.co/blog/3d-lora-finetuning"
-    },
-    {
-      "title": "GitHub availability report: October 2026",
-      "url": "https://github.blog/news-insights/company-news/github-availability-report-october-2026"
-    },
-    {
-      "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-      "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite"
-    },
-    {
-      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade"
-    }
-  ],
   "2026-11-14": [
     {
       "title": "Kitesurf is now open source",
@@ -657,6 +635,28 @@
     {
       "title": "Proton、オープンソースのコーディングエージェント「Lumo Code」を公開",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xVlNXS1pVQ1NwUmJadGRTZUh5TkhiUmhocTBnS25QSjFVdmk0blBBUUYyTGt4WHliZGZfVW0zTGEtYUhwVGtmOHM4RkROczNiYkVr"
+    }
+  ],
+  "2026-12-14": [
+    {
+      "title": "Claude CodeやCodexがロボットを動かす、Unitreeが公式スキル集「RobotSkills」をオープンソースで公開 学習なしで絵描きや洗濯物たたみなど18種",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kc3pISy03WHVjWmVoT1BBUEVUU3NMU3NPanpJWldGTGVFWDhjdzI3X2RMSDVRQjQwcWpCRWNuSUpqX1R1cGNISjVyQmxkZjlWWDBneG16cWROSU9qNjlLeG95MUZRS0U"
+    },
+    {
+      "title": "OpenAI、音声と動画を直接認識する新モデル「GPT-6.3 Astra」 API速度も25%向上、長時間自律作業の「持続モード」搭載",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wN3h5VTBSNTM5T1BOWkpoZVNTMHpSMjdxUXBRZ2xmWEdLZ3kwU2cxSGdPUjBYRkgwblVVd3RwcTltVTREX0VIcVc5Umg3UVhjYkNtM1JKLTFObU9mc1hUMmYyYw"
+    },
+    {
+      "title": "2026 年の ISO および CSA STAR 認証書を提供開始、AWS DevOps Agent と Kiro の 2 サービスを認証対象に追加",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd1dXT1NmTjVRV0oyLXZBT0JBY1JORDZ3b1lUX1FvY1ZzZ2piZHYwX3d4NW1waEVLTjFiSWdSR21VTVJscXlvVnBwZHpidElnWVZ0RVhXRVJ6THZwTjJZYmpjT1lmbGROdkNUbUVQdFhjaXN0QjNhQ010WktiandHdGNsVElpRmliZm4yZjN6a1RnYlZLbndudzhoNlF5OHJIanlGc1JzVDNoRHNtLS1MYmlkVmNkZw"
+    },
+    {
+      "title": "AIエージェントが金融会社を54時間ハッキング、Group-IBがログを公開",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNci0yRy1SRi1zVl9sYWlnanRuanJmVnNzRWZGTTYyM1VqRUtfMlF1a2J3Tl80WWdyRV9BM1FtVGZyLXVTeVRDYWRBX1hhanVsdTZPQUwtZW5lbzRFRzlYMFZNcUpkeDFNRzY3N2xtcm9jLThvYTk1eF9uMmkyMmxyZXBR"
+    },
+    {
+      "title": "MISO Information Technology、医療特化LLM「Doctor M」発表",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdmRVc3dhM193eV8zZTgzMVZLLU5abnd5MjdLeG56Zm5ieERXZnBodG5nQjlVWFpFX2J5UU1JMk9UdFRoMllwMlczLTVOSVBJQ05GQ0VHV1ZWRzk1Q0c2RTNuc1RVTXlRQ0x2clFxbG9iV1hncGVTWS0xY1B0VHFVTDFpTDZiNzU5TW1PSmFrTW9yTl84UmRYS2VYS2NZX05IaXNvN2d4TjZ5d3c"
     }
   ]
 }

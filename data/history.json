@@ -1,48 +1,4 @@
 {
-  "2026-11-14": [
-    {
-      "title": "Kitesurf is now open source",
-      "url": "https://blog.cloudflare.com/kitesurf-open-source"
-    },
-    {
-      "title": "Adapting to AI penetration testing orchestrators: The Modern Security Model",
-      "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators"
-    },
-    {
-      "title": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
-      "url": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place"
-    },
-    {
-      "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
-      "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1"
-    },
-    {
-      "title": "NVIDIAのジェン·ソンファン最高経営者(CEO)の辞任発表に政府が緊急会議を開き、国内グラフィック処理装置(GPU)の供給と人工知能(AI)インフラ構築に及ぼす影響を点検した。 NVIDIAと従来..",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFQmVuYTUyWkpDTW41MlNMeGhJN0NSNWVnQ3lXbktCTGVSdzd1bzg3Xy1zVThGenBZRXZfMVJKMWpENkhzZUdINloxNA"
-    }
-  ],
-  "2026-11-15": [
-    {
-      "title": "Introducing Spend Management: Spending limits and alerts for Cloudflare",
-      "url": "https://blog.cloudflare.com/spend-management"
-    },
-    {
-      "title": "Runway、動画で学んだ物体の動きをロボット制御に生かすAIモデル「Praxis-1」を公開 ウェイトとコードは商用利用可能",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCeDM4b1I0WEFqVnp3WF9pS01QNGU2SFZWZlhZbk54bng2dzFFMzFqMEJhV0FRQ2h4cUk2UHVrcWhadjZLVFZXajQyeWMwdGpmVlcw"
-    },
-    {
-      "title": "DeepSeekがアプリの機能をAPIに公開、chat-demoもリリース",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcjRWQzhYY1hOVjNqU3JiQWpXUUxnUUQzTlN6aVFfWTNhLXh3Rzgta1puZjVnTXlUUFJiZkxIcGUtdVo5ZzFfcmdFdU5NazhsbW1xNGlvbmFjOHhycEh2LTJWSXl2WUFOTGxOeHNtVXpQOXBJZkUyci1lLTIwWUJ4dFVzNUx5U0lYQUlVWVRVM2xqMTQ"
-    },
-    {
-      "title": "Rubrik、Anthropic「Claude Code」向けにAIエージェントのセキュリティ基盤「Rubrik Agent Cloud」を発表",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuR3BjT083RktwYVhyLUNteG9PTjNoVHBIVXBfaDRJbkRjMnVzWU5vYzRYcTF0LXJPZFhJMmJFWXBtcnkzMEhYQTNQaw"
-    },
-    {
-      "title": "NVIDIAら37社が「Open Secure AI Alliance」設立――AIエージェントのセキュリティは重みの非公開では守れない",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mY3BaT1FHNjNMQjhnVExqV0FJSDFRNmlDOG5MWFptUl9yemppZkVDOUtqZllhR1RXdWtDbW5SUGtrWTZnYlhqNTF5bw"
-    }
-  ],
   "2026-11-16": [
     {
       "title": "CloudflareがKitesurfをオープンソース化、自己配備に必要な認証と実行環境",
@@ -657,6 +613,28 @@
     {
       "title": "MISO Information Technology、医療特化LLM「Doctor M」発表",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdmRVc3dhM193eV8zZTgzMVZLLU5abnd5MjdLeG56Zm5ieERXZnBodG5nQjlVWFpFX2J5UU1JMk9UdFRoMllwMlczLTVOSVBJQ05GQ0VHV1ZWRzk1Q0c2RTNuc1RVTXlRQ0x2clFxbG9iV1hncGVTWS0xY1B0VHFVTDFpTDZiNzU5TW1PSmFrTW9yTl84UmRYS2VYS2NZX05IaXNvN2d4TjZ5d3c"
+    }
+  ],
+  "2026-12-16": [
+    {
+      "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+      "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent"
+    },
+    {
+      "title": "OrcaCyberがDeepSeek新版の拒否緩和APIを提供開始",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5faDhZN2VLNzdkN3FuRWpBb1ZFN05qN3U2TGZvaGYwdHRRQWxvOFVlRWFxbF9kSEw0U05HZk5PdVRJTy02OFotR0phaG9GWTJ3QUNpM3drOXI5UWtfOF80"
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm"
+    },
+    {
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026"
+    },
+    {
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026"
     }
   ]
 }

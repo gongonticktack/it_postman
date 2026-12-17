@@ -1,26 +1,4 @@
 {
-  "2026-11-16": [
-    {
-      "title": "CloudflareがKitesurfをオープンソース化、自己配備に必要な認証と実行環境",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9adGVmeGRubmJUMVBwS2FPdk9sS2F0RWZMTTZmQ3prSEZjbGFPbW1leVd1QjlUc3h0QS04Y3k5dXpPQ091aVdxTUx0bUVuZ05CWTh1eFhkZ2hSWUd1Mmp1YXRpSm1rYW5jSFVJcFZBTHNiMms2ZHFlNUxR"
-    },
-    {
-      "title": "【1/2】OpenAI音声AI革命とDeepSeek新アーキテクチャ発表【聞くAI業界ニュース】 Melania Trump (18kQn5kKhP)",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CNHNZYmVpUkxCWEtCeE55eTZiLVQxRnN5Yy14THVCZmc5cmswT3kybE1udEw4T3lOWl8wd3hTTlY3cWpldUV2ZFZWVmpkQXZBMF8yWmNsdU9HMG85NlV3dnQwMlhjT05zd01r"
-    },
-    {
-      "title": "テンセント「HY-World 2.0」オープンソース公開、スター・ウォーズ新作映画の撮影でApple Vision Proを活用 ほか",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sY2ktNEF1TVdYZ0RtaENETUo4ZnN6dUdmRG5VYVVnQmRuTWs2MmthOUxidmIwcG10cW9mMGc1Mks0TUJrRnc5SnRqMA"
-    },
-    {
-      "title": "Plannotator、24時間で860スターを獲得し、GitHubトレンドで急上昇",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90OVBBLVl1Y0pzS0NiMmhYa3dOemJRRGpqTFBiNWVzV19GV2xUTFpzV0txN1VYbHNuaDByd2N5THFfOGRTNElrSi1jdEc5QTVYRXJXWU9fZVRKZ01lZUVqenBPaE9zYUtEbjRJOVJSRWhTX3dyUHVB"
-    },
-    {
-      "title": "XYBench: Helping with the problem behind the question",
-      "url": "https://huggingface.co/blog/allenai/xybench"
-    }
-  ],
   "2026-11-17": [
     {
       "title": "AWS Weekly Roundup: AWS Nitro Sandboxes, AWS Emulator, and more (November 16, 2026)",
@@ -635,6 +613,28 @@
     {
       "title": "3 things we learned from 60 million AI interactions",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026"
+    }
+  ],
+  "2026-12-17": [
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense"
+    },
+    {
+      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings"
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview"
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+    },
+    {
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks"
     }
   ]
 }

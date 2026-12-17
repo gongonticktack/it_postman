@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Gemini Titanium logo on a metallic blue background",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "source": "Google Blog AI",
+      "published": "2026-12-17 01:00 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Advancing frontier cyber defense with Gemini Titanium",
+      "overview": "Gemini Titanium logo on a metallic blue background",
+      "title_en": "Advancing frontier cyber defense with Gemini Titanium",
+      "overview_en": "Gemini Titanium logo on a metallic blue background",
+      "translation_note": "自動翻訳に失敗したため、見出しは英語の原文を表示しています。",
+      "summary_translation_note": "概要を翻訳できなかったため、英語の原文を表示しています。",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings",
+      "source": "Cloudflare Blog",
+      "published": "2026-12-16 23:00 JST",
+      "topic": "AI・LLM",
+      "title_ja": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "overview": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+      "title_en": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "overview_en": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+      "translation_note": "自動翻訳に失敗したため、見出しは英語の原文を表示しています。",
+      "summary_translation_note": "概要を翻訳できなかったため、英語の原文を表示しています。",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "summary": "a video showing the flow launch film",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "source": "Google Blog AI",
+      "published": "2026-12-16 03:00 JST",
+      "topic": "AI・LLM",
+      "title_ja": "A more helpful creative agent in Google Flow",
+      "overview": "a video showing the flow launch film",
+      "title_en": "A more helpful creative agent in Google Flow",
+      "overview_en": "a video showing the flow launch film",
+      "translation_note": "自動翻訳に失敗したため、見出しは英語の原文を表示しています。",
+      "summary_translation_note": "概要を翻訳できなかったため、英語の原文を表示しています。",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "summary": "",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face",
+      "published": "2026-12-16 03:00 JST",
+      "topic": "AI・LLM",
+      "title_ja": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "overview": "配信元から記事の概要が提供されていません。",
+      "title_en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "overview_en": "No summary was provided by the source.",
+      "translation_note": "自動翻訳に失敗したため、見出しは英語の原文を表示しています。",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+      "source": "GitHub Blog",
+      "published": "2026-12-16 01:00 JST",
+      "topic": "AI・LLM",
+      "title_ja": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "overview": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+      "title_en": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "overview_en": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+      "translation_note": "自動翻訳に失敗したため、見出しは英語の原文を表示しています。",
+      "summary_translation_note": "概要を翻訳できなかったため、英語の原文を表示しています。",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    }
+  ]
+}

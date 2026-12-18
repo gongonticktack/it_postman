@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "source": "GitHub Blog",
+      "published": "2026-12-18 08:34 JST",
+      "topic": "AI・LLM",
+      "title_ja": "GitHub Copilot Fusionがモデルを選択する方法と、GitHub Copilot Dayで寄せられたその他の質問",
+      "overview": "Copilot Fusionがモデルを選択する方法から、コードレビューの微調整、自動化の構築、AIコストの予測可能性の維持まで、GitHub Copilot Dayで寄せられた主な質問に対する回答をご覧ください。記事「GitHub Copilot Fusionがモデルを選択する方法と、GitHub Copilot Dayで寄せられたその他の質問」は、The GitHub Blogに最初に掲載されました。",
+      "title_en": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "overview_en": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "summary": "",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "source": "Hugging Face",
+      "published": "2026-12-18 07:51 JST",
+      "topic": "AI・LLM",
+      "title_ja": "エージェントにおけるモデルハンドオフのためのNVIDIA Nemotron 3.5 Decisionのファインチューニング",
+      "overview": "配信元から記事の概要が提供されていません。",
+      "title_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "overview_en": "No summary was provided by the source.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "summary": "EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "source": "Google Blog AI",
+      "published": "2026-12-18 02:00 JST",
+      "topic": "IT全般",
+      "title_ja": "バイオメディカル分野向けEmbeddingGemmaのご紹介",
+      "overview": "バイオメディカル分野向けEmbeddingGemma",
+      "title_en": "Introducing EmbeddingGemma for Biomedicine",
+      "overview_en": "EmbeddingGemma for Biomedicine",
+      "importance": "IT分野の最新動向として確認する価値があります。"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "summary": "",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face",
+      "published": "2026-12-18 04:24 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Molmo 3向けvLLMにセグメンテーションとテキストなしのポインティングを追加",
+      "overview": "配信元から記事の概要が提供されていません。",
+      "title_en": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "overview_en": "No summary was provided by the source.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+      "source": "Google Blog AI",
+      "published": "2026-12-18 02:00 JST",
+      "topic": "AI・LLM",
+      "title_ja": "iOS用の新しいGoogleファイナンスアプリをお試しください。リアルタイムの市場データと即時のインサイトが得られます。",
+      "overview": "新しいGoogleファイナンスアプリがiOSでご利用いただけるようになりました。リアルタイムのデータでポートフォリオを追跡し、AIによるインサイトを即座に取得できます。今すぐアプリをダウンロードしましょう。",
+      "title_en": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "overview_en": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    }
+  ]
+}

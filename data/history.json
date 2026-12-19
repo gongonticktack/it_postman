@@ -1,26 +1,4 @@
 {
-  "2026-11-18": [
-    {
-      "title": "Maintainers don’t need more AI bug reports. They need fixes.",
-      "url": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes"
-    },
-    {
-      "title": "Building the Agent Host Protocol for sessions that continue across devices",
-      "url": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices"
-    },
-    {
-      "title": "OVHcloudがオープンモデル「Olala mini」を発表、8GBのGPUで動作",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaDJMZXh2V2ZxTDdJbWx6SHMyYUpkU2ZtQnI4ZFB5MXVwZUxCOW90SEJaanZ2Q0hoc2ZaZWtFb2g2Ry02RVI0N2w3ZUJlSFdSN1NGNVhrMlE1ci00MGdjU0dROU5jcHlsV0h2aGdzVUJ6bGlnZy02RGRGaXFOZTV3bEZPbWt6dEszT2c"
-    },
-    {
-      "title": "NVIDIAが小型AIスパコンDGX Sparkを4台つなげてメモリ容量512GBを実現する「DGX Spark Developer Kit」を発表、最大700Bのモデルを実行可能",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82WEN0dllWNWVNa0duZmx0S01laW1Ub3I2dl9JWWZtWGxnbHptb0tYZmwwbW9hU2FzdEVmQmtyMG9NUE9Nam1GczRZNkJkcEN4VVY3MkgxamZEUEgycmR5blJBanNjUm9ianY1LTFR"
-    },
-    {
-      "title": "Four Continents, Four New AWS Heroes: Closing Out 2026",
-      "url": "https://aws.amazon.com/blogs/aws/four-continents-four-new-aws-heroes-closing-out-2026"
-    }
-  ],
   "2026-11-19": [
     {
       "title": "AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances",
@@ -635,6 +613,28 @@
     {
       "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
       "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app"
+    }
+  ],
+  "2026-12-19": [
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review"
+    },
+    {
+      "title": "Observing BGP during an RPKI outage",
+      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage"
+    },
+    {
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning"
+    },
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+    },
+    {
+      "title": "脆弱性管理クラウド「yamory」、2026年セキュリティレポートを公開",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCOWxVcmNWV3JwcElEVjVFVmZNQ1lFZ3BuOHdndXpKMDJsVFo1RzJzaDZ2N0pBUndmckg0dTdKSk5uMlRRdFd6Y1NEQm5nSTF0UDBDdg"
     }
   ]
 }

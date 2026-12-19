@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-19",
+  "items": [
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "source": "Google Blog AI",
+      "published": "2026-12-19 01:00 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Googleの2026年を振り返る：エージェント時代の研究における画期的な進展",
+      "overview": "キッチンにいるロボット、ハチドリ、Gemini NeonとGemma 4のタイルを含む、2026年の研究に関するビジュアルのコラージュ。",
+      "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "overview_en": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Observing BGP during an RPKI outage",
+      "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage",
+      "source": "Cloudflare Blog",
+      "published": "2026-12-19 01:45 JST",
+      "topic": "開発・OSS",
+      "title_ja": "RPKI障害時のBGPの観察",
+      "overview": "2026年11月18日、RIPE NCCは更新されたRPKIトラストアンカー証明書を公開し、これにより一部のネットワークでRPKI障害が発生しました。ここでは、このRPKI障害がBGPにどのような影響を及ぼしたかを見ていき、今後の緩和策を提案します。",
+      "title_en": "Observing BGP during an RPKI outage",
+      "overview_en": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+      "importance": "開発者が使えるツールや技術の選択肢に関わる可能性があります。"
+    },
+    {
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+      "source": "GitHub Blog",
+      "published": "2026-12-19 01:00 JST",
+      "topic": "開発・OSS",
+      "title_ja": "Code ScanningにカスタムCodeQLクエリを追加する",
+      "overview": "詳細設定でオプションを構成し、カスタムCodeQLクエリを追加する方法を学びましょう。記事「カスタムCodeQLクエリをコードスキャンに追加する」は、The GitHub Blogに最初に掲載されました。",
+      "title_en": "Adding custom CodeQL queries to Code Scanning",
+      "overview_en": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+      "importance": "開発者が使えるツールや技術の選択肢に関わる可能性があります。"
+    },
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "summary": "",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face",
+      "published": "2026-12-18 14:00 JST",
+      "topic": "3D・ロボット",
+      "title_ja": "NVIDIA Nemotron 3.5 Transcribeによるアラビア語ASR：プロンプト言語が重要な理由",
+      "overview": "配信元から記事の概要が提供されていません。",
+      "title_en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "overview_en": "No summary was provided by the source.",
+      "importance": "画像処理・3D・ロボティクスの技術動向を知る手掛かりになります。"
+    },
+    {
+      "title": "脆弱性管理クラウド「yamory」、2026年セキュリティレポートを公開",
+      "summary": "脆弱性管理クラウド「yamory」、2026年セキュリティレポートを公開 ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCOWxVcmNWV3JwcElEVjVFVmZNQ1lFZ3BuOHdndXpKMDJsVFo1RzJzaDZ2N0pBUndmckg0dTdKSk5uMlRRdFd6Y1NEQm5nSTF0UDBDdg",
+      "source": "ニコニコニュース",
+      "published": "2026-12-18 17:21 JST",
+      "topic": "クラウド",
+      "title_ja": "脆弱性管理クラウド「yamory」、2026年セキュリティレポートを公開",
+      "overview": "脆弱性管理クラウド「yamory」、2026年セキュリティレポートを公開 ニコニコニュース",
+      "title_en": "Vulnerability Management Cloud \"yamory\" publishes 2026 Security Report",
+      "overview_en": "Vulnerability Management Cloud \"yamory\" Publishes 2026 Security Report – Niconico News",
+      "importance": "クラウドサービスの機能や運用方法に関わる可能性があります。"
+    }
+  ]
+}

@@ -1,26 +1,4 @@
 {
-  "2026-11-19": [
-    {
-      "title": "AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances",
-      "url": "https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances"
-    },
-    {
-      "title": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team",
-      "url": "https://blog.cloudflare.com/open-clairic"
-    },
-    {
-      "title": "How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)",
-      "url": "https://blog.cloudflare.com/java4shell-waf-protection"
-    },
-    {
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices"
-    },
-    {
-      "title": "AWS、エージェントサンドボックス「Strands Box」を発表：信頼できないなら、箱に閉じ込めよ",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82ZlR0WnhaTFlhOGJTcElmX2RpaHJiTUxMNjJ3SFRVYk9iVU9IMjlpMEhJaTFDWDN5M3RkOXllSzZfMGdxVTZCa2JZcEFsbjA0Ui1iajE5VzMwRkhaVEY5R1hvcXVod1dIbWxJcFBJOG9TenM5"
-    }
-  ],
   "2026-11-20": [
     {
       "title": "Introducing Tool Retrieval in the Gemini API",
@@ -635,6 +613,28 @@
     {
       "title": "脆弱性管理クラウド「yamory」、2026年セキュリティレポートを公開",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCOWxVcmNWV3JwcElEVjVFVmZNQ1lFZ3BuOHdndXpKMDJsVFo1RzJzaDZ2N0pBUndmckg0dTdKSk5uMlRRdFd6Y1NEQm5nSTF0UDBDdg"
+    }
+  ],
+  "2026-12-20": [
+    {
+      "title": "NVIDIAがオープンソースのコンピューター操作エージェントNOCAを公開",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOanlzX1hUcXc2Y25VcXduMTAxdGVZcmY5T1ZiemNSN08yZS04ZXhQbThNSk9CVlRJZF8tcGdHMURhdVJMNWFONUpQYW83OHhRZ1NJd2tsU0NNQ2tSNTBQZl92WGVPd1duSlFBQTBHSmI4QTBHQWJ0MVZ1cnRtamJKcEN6aU1iclE0TUhF"
+    },
+    {
+      "title": "Rubrik、Anthropic「Claude Code」向けにAIエージェントのセキュリティ基盤「Rubrik Agent Cloud」を発表",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuR3BjT083RktwYVhyLUNteG9PTjNoVHBIVXBfaDRJbkRjMnVzWU5vYzRYcTF0LXJPZFhJMmJFWXBtcnkzMEhYQTNQaw"
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters"
+    },
+    {
+      "title": "Cortex Framework の新機能: ERP、CRM、エッジデータを使用して Gemini エージェントをより迅速に構築",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb0lEajc5b1VFOXo0VFZ2OEVTb05BSm9Wc3V4TWlJTWxTaGM1NFpvVG5uNW1VYVJSN3dsOE5RUkRlZFBXQmJPbG9kajFkNTFVRUt6bjZ6cHhDdjNnelJ2M2xOdFlrNG1mYlNuMDc4THZodFZLLWZ5dVRBQTBjUU5YZXFLS3pOaU5aWElyR3RraXJIXzlwa3hkM3RtMGcxM2RiNWhoZFBKOVd0LXh4V2lYc1o0UHFRSjA"
+    },
+    {
+      "title": "NVIDIA、300億パラメータの「Nemotron Cascade 3」をOpenMDWライセンスで公開",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wT25ncmR5VEJaUW02cFI4Sk55LXVkakxqdzQ2MENkTGZ2YXh6aWdacWtYVnE0dVR0UW5vLThmd3ltLVhzVi1pVzRpQVo3UnRBQVBKME4tXzJVUTN4RE85OTVTOTZXVTdpQ3JvblE3U0VyRklOR1ZyWWpJaWpEUQ"
     }
   ]
 }

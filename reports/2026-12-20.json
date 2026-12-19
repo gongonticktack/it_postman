@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "title": "NVIDIAがオープンソースのコンピューター操作エージェントNOCAを公開",
+      "summary": "NVIDIAがオープンソースのコンピューター操作エージェントNOCAを公開 Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOanlzX1hUcXc2Y25VcXduMTAxdGVZcmY5T1ZiemNSN08yZS04ZXhQbThNSk9CVlRJZF8tcGdHMURhdVJMNWFONUpQYW83OHhRZ1NJd2tsU0NNQ2tSNTBQZl92WGVPd1duSlFBQTBHSmI4QTBHQWJ0MVZ1cnRtamJKcEN6aU1iclE0TUhF",
+      "source": "Pasquale Pillitteri",
+      "published": "2026-12-20 00:09 JST",
+      "topic": "AI・LLM",
+      "title_ja": "NVIDIAがオープンソースのコンピューター操作エージェントNOCAを公開",
+      "overview": "NVIDIAがオープンソースのコンピューター操作エージェントNOCAを公開 Pasquale Pillitteri",
+      "title_en": "NVIDIA releases NOCA, an open-source computer operating agent",
+      "overview_en": "NVIDIA releases NOCA, an open-source computer operating agent Pasquale Pillitteri",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Rubrik、Anthropic「Claude Code」向けにAIエージェントのセキュリティ基盤「Rubrik Agent Cloud」を発表",
+      "summary": "Rubrik、Anthropic「Claude Code」向けにAIエージェントのセキュリティ基盤「Rubrik Agent Cloud」を発表 ThinkIT",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuR3BjT083RktwYVhyLUNteG9PTjNoVHBIVXBfaDRJbkRjMnVzWU5vYzRYcTF0LXJPZFhJMmJFWXBtcnkzMEhYQTNQaw",
+      "source": "ThinkIT",
+      "published": "2026-12-18 05:31 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Rubrik、Anthropic「Claude Code」向けにAIエージェントのセキュリティ基盤「Rubrik Agent Cloud」を発表",
+      "overview": "Rubrik、Anthropic「Claude Code」向けにAIエージェントのセキュリティ基盤「Rubrik Agent Cloud」を発表 ThinkIT",
+      "title_en": "Rubrik announces \"Rubrik Agent Cloud\", an AI agent security platform for Anthropic's \"Claude Code\"",
+      "overview_en": "Rubrik announces \"Rubrik Agent Cloud\", an AI agent security platform for Anthropic's \"Claude Code\" ThinkIT",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "summary": "",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face",
+      "published": "2026-12-18 09:00 JST",
+      "topic": "AI・LLM",
+      "title_ja": "最高のQwen4ハーネスアダプター：あらゆる推論レベルで効率的なエージェントコーディングを実現する単一のLoRAアダプター",
+      "overview": "配信元から記事の概要が提供されていません。",
+      "title_en": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "overview_en": "No summary was provided by the source.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Cortex Framework の新機能: ERP、CRM、エッジデータを使用して Gemini エージェントをより迅速に構築",
+      "summary": "Cortex Framework の新機能: ERP、CRM、エッジデータを使用して Gemini エージェントをより迅速に構築 Google Cloud",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb0lEajc5b1VFOXo0VFZ2OEVTb05BSm9Wc3V4TWlJTWxTaGM1NFpvVG5uNW1VYVJSN3dsOE5RUkRlZFBXQmJPbG9kajFkNTFVRUt6bjZ6cHhDdjNnelJ2M2xOdFlrNG1mYlNuMDc4THZodFZLLWZ5dVRBQTBjUU5YZXFLS3pOaU5aWElyR3RraXJIXzlwa3hkM3RtMGcxM2RiNWhoZFBKOVd0LXh4V2lYc1o0UHFRSjA",
+      "source": "Google Cloud",
+      "published": "2026-12-18 14:42 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Cortex Framework の新機能: ERP、CRM、エッジデータを使用して Gemini エージェントをより迅速に構築",
+      "overview": "Cortex Framework の新機能: ERP、CRM、エッジデータを使用して Gemini エージェントをより迅速に構築 Google Cloud",
+      "title_en": "New features in the Cortex Framework: Build Gemini agents faster using ERP, CRM, and edge data",
+      "overview_en": "New features in the Cortex Framework: Build Gemini agents faster using ERP, CRM, and edge data – Google Cloud",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "NVIDIA、300億パラメータの「Nemotron Cascade 3」をOpenMDWライセンスで公開",
+      "summary": "NVIDIA、300億パラメータの「Nemotron Cascade 3」をOpenMDWライセンスで公開 Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wT25ncmR5VEJaUW02cFI4Sk55LXVkakxqdzQ2MENkTGZ2YXh6aWdacWtYVnE0dVR0UW5vLThmd3ltLVhzVi1pVzRpQVo3UnRBQVBKME4tXzJVUTN4RE85OTVTOTZXVTdpQ3JvblE3U0VyRklOR1ZyWWpJaWpEUQ",
+      "source": "Pasquale Pillitteri",
+      "published": "2026-12-19 17:14 JST",
+      "topic": "3D・ロボット",
+      "title_ja": "NVIDIA、300億パラメータの「Nemotron Cascade 3」をOpenMDWライセンスで公開",
+      "overview": "NVIDIA、300億パラメータの「Nemotron Cascade 3」をOpenMDWライセンスで公開 Pasquale Pillitteri",
+      "title_en": "NVIDIA releases \"Nemotron Cascade 3\" with 30 billion parameters under the OpenMDW licence",
+      "overview_en": "NVIDIA releases ‘Nemotron Cascade 3’ with 30 billion parameters under an OpenMOW licence Pasquale Pillitteri",
+      "importance": "画像処理・3D・ロボティクスの技術動向を知る手掛かりになります。"
+    }
+  ]
+}

@@ -1,26 +1,4 @@
 {
-  "2026-11-20": [
-    {
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval"
-    },
-    {
-      "title": "Internet traffic and attacks during the 2026 U.S. midterm elections",
-      "url": "https://blog.cloudflare.com/internet-traffic-2026-us-election"
-    },
-    {
-      "title": "The best things in open source are built together",
-      "url": "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together"
-    },
-    {
-      "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
-      "url": "https://blog.cloudflare.com/nginx2root"
-    },
-    {
-      "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson"
-    }
-  ],
   "2026-11-21": [
     {
       "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
@@ -635,6 +613,28 @@
     {
       "title": "NVIDIA、300億パラメータの「Nemotron Cascade 3」をOpenMDWライセンスで公開",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wT25ncmR5VEJaUW02cFI4Sk55LXVkakxqdzQ2MENkTGZ2YXh6aWdacWtYVnE0dVR0UW5vLThmd3ltLVhzVi1pVzRpQVo3UnRBQVBKME4tXzJVUTN4RE85OTVTOTZXVTdpQ3JvblE3U0VyRklOR1ZyWWpJaWpEUQ"
+    }
+  ],
+  "2026-12-21": [
+    {
+      "title": "ザッカーバーグ氏、AI最大の脅威は「中央集権化」と警告、新たなオープンソースモデルを発表",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2REdONkhIOExvVk5YOWExT044c1VHMTQ4bXFVVmlEanJiRTFnaF9xRGNONU5QVGdWdmVRalJPZEMtU2lkUUFDeFlwaGNRTzNRMjhGdmlVZ0N2SGJvdk81Ymw2eGJpb2paX3pfb0xpdHJ2MUF5"
+    },
+    {
+      "title": "DJI、ドローンセキュリティ白書の更新版を公開",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BWmtPSi1kVV9ZTVlIcUR0clhwaFNRRDJnYWlxMGhEZjRrWE41WnBveFBFMU9xNnltRUM1elktdUl5WFhoSlpSV3dUbWVuY295"
+    },
+    {
+      "title": "「ClamAV 1.5.3／1.4.5」リリース ─ オープンソースのアンチウィルスエンジン",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE93cGE5QVBpY1pydWJkYmkweS1jWGQwTWNSb2NGZzlLdzBBR1lKcFpxQzRRSTJ4QWxiYVV2VzlfdXI1LWZ6MmJZ"
+    },
+    {
+      "title": "日本のAI搭載産業用ロボット市場が拡大へ ― フィジカルAIと自律制御技術が製造現場の生産性を革新",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE56aUM0aGo5Mk5RZnhfazZoOTczaXFkMWcxNVFDMXpxOGR6czUwOGdWdXJRLUI5N0I1WkRUOVJUekRSRnpHSG1ETTJ2cmtPVllDZUdKSEVGcXJDVHZJXzNveG1RWTk4MGdVQ1pCVE9tdGVlY0tGOWJLVEZFVQ"
+    },
+    {
+      "title": "アンソロピック、次期高性能ＡＩモデルのＬＬＭ研究支援制限",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSVJvR1NMdHlxejE5MHRUdXYyWWFhNXBranlMZUFramNzNkhmc2RMUHhRcV9sckZ3Mk9DeG85NTJKdFU0a3pxU1FzNkZzRWxwa2dxWFBRcVU1dVNfUDFUYm1fSFYxc0Yxd2ZyZWJ3YjRLRWlWd2FOYk9uWF9DR3hwTEZn0gGHAUFVX3lxTE4tb2JlS0JoenR5bF8zUXI0SWs5TUNCQ01NQmtBblBmcFRMcEkyMXhNS0dZSVlTRmJiVUlFcWpJVjZydUVCTDdscEdZb3hxeGxLNGp4ellkTjhtX202cUxxTm93eEJoQkJYMkpmVUlqOUVBX2UxTGZKeGJqbmRCeUlNVGlXWjNYYw"
     }
   ]
 }

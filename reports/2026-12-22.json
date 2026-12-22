@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-22",
+  "items": [
+    {
+      "title": "Introducing global rate limiting",
+      "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+      "url": "https://blog.cloudflare.com/global-rate-limiting",
+      "source": "Cloudflare Blog",
+      "published": "2026-12-21 23:00 JST",
+      "topic": "開発・OSS",
+      "title_ja": "グローバルレート制限の導入",
+      "overview": "Cloudflareの新しいグローバルレート制限は、分散度の高い攻撃からオリジンサーバーを保護します。パフォーマンスを犠牲にすることなく、エッジネットワーク全体でカウンターを同期するために、階層型プッシュ型レプリケーションシステムをどのように構築したかをご覧ください。",
+      "title_en": "Introducing global rate limiting",
+      "overview_en": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+      "importance": "開発者が使えるツールや技術の選択肢に関わる可能性があります。"
+    },
+    {
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+      "source": "Google Blog AI",
+      "published": "2026-12-22 01:00 JST",
+      "topic": "開発・OSS",
+      "title_ja": "2026年の最も役立つヒントとプロンプト70選",
+      "overview": "9つのトピックに沿って「～のためのヒント」という見出しが順番に表示されるアニメーションの2026年まとめバナー。横には、各トピックに合った日常の物体が3Dで表示されています。",
+      "title_en": "70 of our most helpful tips and prompts of 2026",
+      "overview_en": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+      "importance": "開発者が使えるツールや技術の選択肢に関わる可能性があります。"
+    },
+    {
+      "title": "AWS、オープンソースのメモリシステム「NeptuneMemory」を発表",
+      "summary": "AWS、オープンソースのメモリシステム「NeptuneMemory」を発表 CodeZine",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43OFpVZ2xST2QzVFJzal8ybmFhWW5yVkJ2V3NHZVNma1NYUTBPbjdUSXpWRHd0Z0lFZG9MSnhhM0NDeXAzSzZMWk96cENPQQ",
+      "source": "CodeZine",
+      "published": "2026-12-22 11:00 JST",
+      "topic": "開発・OSS",
+      "title_ja": "AWS、オープンソースのメモリシステム「NeptuneMemory」を発表",
+      "overview": "AWS、オープンソースのメモリシステム「NeptuneMemory」を発表 CodeZine",
+      "title_en": "AWS announces NeptuneMemory, an open-source memory system",
+      "overview_en": "AWS announces open-source memory system ‘NeptuneMemory’ – CodeZine",
+      "importance": "開発者が使えるツールや技術の選択肢に関わる可能性があります。"
+    },
+    {
+      "title": "Cloudbase、脆弱性対応の優先順位づけを支援する新機能「攻撃成立判定AI」のPrivate β版を提供開始",
+      "summary": "Cloudbase、脆弱性対応の優先順位づけを支援する新機能「攻撃成立判定AI」のPrivate β版を提供開始 ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ja2txelc5QldjeHRObHNkMl9HcThxaF9hc1YyczhjWnV1cksxaktqbFhTVGpMNFp5M0tmS1l6Q3psSV9SNmo4WHJ2SE14UnB5YUxFZElhOFBwT09WU0tVZ1BNT0JkbDExLU5NZ3RPN05hM3B4RFNQbkN4UQ",
+      "source": "ニコニコニュース",
+      "published": "2026-12-22 10:30 JST",
+      "topic": "クラウド",
+      "title_ja": "Cloudbase、脆弱性対応の優先順位づけを支援する新機能「攻撃成立判定AI」のPrivate β版を提供開始",
+      "overview": "Cloudbase、脆弱性対応の優先順位づけを支援する新機能「攻撃成立判定AI」のPrivate β版を提供開始 ニコニコニュース",
+      "title_en": "Cloudbase launches Private Beta of 'Attack Success Determination AI', a new feature to help prioritise vulnerability responses",
+      "overview_en": "Cloudbase launches Private Beta of \"Attack Success Determination AI\", a new feature to help prioritise vulnerability responses – NicoNico News",
+      "importance": "クラウドサービスの機能や運用方法に関わる可能性があります。"
+    },
+    {
+      "title": "Highlights from Git 2.98",
+      "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+      "source": "GitHub Blog",
+      "published": "2026-12-22 02:30 JST",
+      "topic": "開発・OSS",
+      "title_ja": "Git 2.98のハイライト",
+      "overview": "Git 2.98は、大規模なリポジトリへのプッシュを高速化し、代替リポジトリを介してオブジェクトを共有するリポジトリのパフォーマンスを向上させます。一方、プロジェクトはGit 3.0に向けて準備を進めています。この記事「Git 2.98のハイライト」はThe GitHub Blogに最初に掲載されました。",
+      "title_en": "Highlights from Git 2.98",
+      "overview_en": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+      "importance": "開発者が使えるツールや技術の選択肢に関わる可能性があります。"
+    }
+  ]
+}

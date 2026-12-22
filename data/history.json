@@ -1,26 +1,4 @@
 {
-  "2026-11-21": [
-    {
-      "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
-      "url": "https://blog.cloudflare.com/phpaftershell-waf-protection"
-    },
-    {
-      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-      "url": "https://huggingface.co/blog/harness-adapters-at-scale"
-    },
-    {
-      "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
-      "url": "https://blog.cloudflare.com/ruby2shell-waf-protection"
-    },
-    {
-      "title": "MetaのWebXR開発ツール「IWSDK」がAIエージェント対応、Niantic、3Dガウシアン・スプラッティング形式「SPZ 4」を公開 ほか",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XZmRYcFFfMkJhUEFITXRhQ05oVjVabzl6Qzd1MEE3REotRmRTTUNuVzZVVDRjOHZwaHFxU2N5VkZnZWJueVk2d0VPdw"
-    },
-    {
-      "title": "SailPoint、クラウドおよびオンプレミス向けアイデンティティ セキュリティのモダナイゼーション機能を発表",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tdWtvYWRzWDc3T2sxZlFaX0ZDMUJJNURISFdMUW80bHFScktaVE1UMEhqaTNyQU5QTEdpaU9sanlkVm5xQS14SlNfVHUyRVJXbTV4eTZrLU1YbS1QX0VmWWdLczBqR01odm5ZSFlqZWlOeUlZdnlvOA"
-    }
-  ],
   "2026-11-22": [
     {
       "title": "KeyShot Studio 2026.3 がリリース！AIエージェント、クラウドストレージ、Part Variationsなど",
@@ -635,6 +613,28 @@
     {
       "title": "アンソロピック、次期高性能ＡＩモデルのＬＬＭ研究支援制限",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSVJvR1NMdHlxejE5MHRUdXYyWWFhNXBranlMZUFramNzNkhmc2RMUHhRcV9sckZ3Mk9DeG85NTJKdFU0a3pxU1FzNkZzRWxwa2dxWFBRcVU1dVNfUDFUYm1fSFYxc0Yxd2ZyZWJ3YjRLRWlWd2FOYk9uWF9DR3hwTEZn0gGHAUFVX3lxTE4tb2JlS0JoenR5bF8zUXI0SWs5TUNCQ01NQmtBblBmcFRMcEkyMXhNS0dZSVlTRmJiVUlFcWpJVjZydUVCTDdscEdZb3hxeGxLNGp4ellkTjhtX202cUxxTm93eEJoQkJYMkpmVUlqOUVBX2UxTGZKeGJqbmRCeUlNVGlXWjNYYw"
+    }
+  ],
+  "2026-12-22": [
+    {
+      "title": "Introducing global rate limiting",
+      "url": "https://blog.cloudflare.com/global-rate-limiting"
+    },
+    {
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026"
+    },
+    {
+      "title": "AWS、オープンソースのメモリシステム「NeptuneMemory」を発表",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43OFpVZ2xST2QzVFJzal8ybmFhWW5yVkJ2V3NHZVNma1NYUTBPbjdUSXpWRHd0Z0lFZG9MSnhhM0NDeXAzSzZMWk96cENPQQ"
+    },
+    {
+      "title": "Cloudbase、脆弱性対応の優先順位づけを支援する新機能「攻撃成立判定AI」のPrivate β版を提供開始",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ja2txelc5QldjeHRObHNkMl9HcThxaF9hc1YyczhjWnV1cksxaktqbFhTVGpMNFp5M0tmS1l6Q3psSV9SNmo4WHJ2SE14UnB5YUxFZElhOFBwT09WU0tVZ1BNT0JkbDExLU5NZ3RPN05hM3B4RFNQbkN4UQ"
+    },
+    {
+      "title": "Highlights from Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98"
     }
   ]
 }

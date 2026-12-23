@@ -1,26 +1,4 @@
 {
-  "2026-11-22": [
-    {
-      "title": "KeyShot Studio 2026.3 がリリース！AIエージェント、クラウドストレージ、Part Variationsなど",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rdFU0SGlobEF0OG14YVg3UzR6M3ZSTVlSa0FPMUl5NVg5UHlPSkhQekVkOU92bGlBZ1RWZXBVWFFWZHZzYU14bll2bkVzSXB0UlNRZkZLaVhuVUxOanQ4M3g5U0s1ZFk"
-    },
-    {
-      "title": "KSG株式会社、AIバンドルモデル「KOTONOHA」を発表",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1NUm51QW1mcXFteHVhU3loLVlXRnVsM2N0NU9jcXFpMnl5VnZPaHd3bi1XSHZEZUFhNHZQQkJfb1ZqWEhhSF9v"
-    },
-    {
-      "title": "Inkling 2 Mini公開、ノートPCで動くオープンウェイトモデル",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSTVfdUQ3elNaZzYza0ZSTTNmdGh2RjlqaWtNSUlGUzJLV3VyUmhRMmVTa0o2OENzX2cwX3VROWkwNThhZnBrWUJ4NE95c2s5NndOcGxZdVhlMnZjSGxlemNIdVp5SmhtazIxOEQ2ek5xbjBvN1hfSGFjdV95NUxuTWg4Mlhxa1VReDFGLWhDR0pSRFAyV3c"
-    },
-    {
-      "title": "[AI-Driven Modernization] 既存コードからAIエージェント向けの仕様書を起こす「Reverse Spec Flow」を公開しました",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TV3RONXNYMHlDcU16SUFuaXR5Vi1KSWZsNGx4V3VUc3l5dWgtaGFBZHRqVXExYmtyc1pocnJfTFFOd2huMENMVTBZUTlzVExqUk5PaUVrM1Z4S0xCdlAzOEY5enNmZl9Ndkt3YlRadUg2c0hTN3diQ0dVd2s"
-    },
-    {
-      "title": "Reply.io、営業アプローチ向けオープンソースAIエージェント用ハーネスを公開",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ2tEd3JHVUtXQmc1OFIzd1JyYzV2OGtCaUpvYV9ReHYyeWhtUHNwU0JjT1NBRnRMRnVvQnc2Vm00SG9CWnpzLS15NWU3dEx0UFpQaEpUT1p5S3JJXzExV0trWUFpakNCUmE0X01rR2hFWFp4dzJDelp5VlZ2dEJsQVF3Zw"
-    }
-  ],
   "2026-11-23": [
     {
       "title": "Google、Chromeエージェントを試す偽のインターネット「Mirror Dimension」を公開",
@@ -635,6 +613,28 @@
     {
       "title": "Highlights from Git 2.98",
       "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98"
+    }
+  ],
+  "2026-12-23": [
+    {
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "url": "https://blog.cloudflare.com/autonomous-waf"
+    },
+    {
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks"
+    },
+    {
+      "title": "What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream"
+    },
+    {
+      "title": "Cloudbase、脆弱性の悪用成立条件を静的に検証する「攻撃成立判定AI」Private β版提供開始 ～ ファイルパスと行番号で根拠を提示",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zUEhkTmtHUHFOR1Z0Rl9ONXViYzlFU0dLTFRiOXZDNzgxN1F2a2huNDlmTEpCTnBsYjBNMG9QbktFSk9yUDRnUk1wcEJ6Uk8xeGhzVGphQktBM2NLVnpRU0Fudlh6UXBpMzFj"
+    },
+    {
+      "title": "中国の病院がAIエージェントとロボットの新技術10件を発表",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUE1nYzJhU3ZTbER6ZDNJVTF6Rk80V2p0T29DRnV6LVMxcEl1azk0WUZ0end2MFhwWnBERHFXeGdQb3N4X1NvbWR3cTdEcWM5THVvTDNCQUF2bUpLSnk3VFREdUkyLXBMbUpnY3NUU0hqMjRlX2lpNTQyQVBMSGZyTGZnNWdsdw"
     }
   ]
 }

@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
+      "url": "https://blog.cloudflare.com/autonomous-waf",
+      "source": "Cloudflare Blog",
+      "published": "2026-12-23 05:50 JST",
+      "topic": "AI・LLM",
+      "title_ja": "自律型WAFのご紹介：攻撃はパターンにあります",
+      "overview": "AIエージェントは、一見無害なリクエストを1つずつ送信してアプリケーションを調査します。Autonomous WAFは、ゾーンのトラフィックが数分間にわたってどのように振る舞うかを監視し、攻撃キャンペーンや異常を検出し、それらを阻止するためのルールを推奨します。クローズドベータ版で利用可能であり、Cloudflare WAFのオプション機能となります。",
+      "title_en": "Introducing Autonomous WAF: The attack is in the pattern",
+      "overview_en": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
+      "source": "Cloudflare Blog",
+      "published": "2026-12-23 02:10 JST",
+      "topic": "AI・LLM",
+      "title_ja": "最前線からの教訓：AIを活用したサイバー攻撃からの防御",
+      "overview": "攻撃者が非本番環境のサイト、API、盗まれたトークンに対してエージェントフレームワークを展開したため、12月1日以降、インシデント対応の呼び出しが3,000%増加しました。これらの攻撃がどのように展開し、どのようにブロックするかを以下に説明します。",
+      "title_en": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "overview_en": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "What if your data analytics agent can learn in between requests?",
+      "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "source": "GitHub Blog",
+      "published": "2026-12-23 01:00 JST",
+      "topic": "AI・LLM",
+      "title_ja": "データ分析エージェントがリクエストの合間に学習できるとしたらどうでしょうか？",
+      "overview": "これは、自己改善型の分析エージェントへの第一歩です。記事「データ分析エージェントがリクエストの合間に学習できるとしたら？」は、The GitHub Blogに最初に掲載されました。",
+      "title_en": "What if your data analytics agent can learn in between requests?",
+      "overview_en": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Cloudbase、脆弱性の悪用成立条件を静的に検証する「攻撃成立判定AI」Private β版提供開始 ～ ファイルパスと行番号で根拠を提示",
+      "summary": "Cloudbase、脆弱性の悪用成立条件を静的に検証する「攻撃成立判定AI」Private β版提供開始 ～ ファイルパスと行番号で根拠を提示 Excite エキサイト",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zUEhkTmtHUHFOR1Z0Rl9ONXViYzlFU0dLTFRiOXZDNzgxN1F2a2huNDlmTEpCTnBsYjBNMG9QbktFSk9yUDRnUk1wcEJ6Uk8xeGhzVGphQktBM2NLVnpRU0Fudlh6UXBpMzFj",
+      "source": "Excite エキサイト",
+      "published": "2026-12-23 08:00 JST",
+      "topic": "クラウド",
+      "title_ja": "Cloudbase、脆弱性の悪用成立条件を静的に検証する「攻撃成立判定AI」Private β版提供開始 ～ ファイルパスと行番号で根拠を提示",
+      "overview": "Cloudbase、脆弱性の悪用成立条件を静的に検証する「攻撃成立判定AI」Private β版提供開始 ～ ファイルパスと行番号で根拠を提示 Excite エキサイト",
+      "title_en": "Cloudbase launches Private Beta of its 'Attack Feasibility Assessment AI', which statically verifies the conditions for the successful exploitation of vulnerabilities – Providing evidence based on file paths and line numbers",
+      "overview_en": "Cloudbase launches Private Beta of its ‘Attack Feasibility Assessment AI’, which statically verifies the conditions for vulnerability exploitation – Providing evidence with file paths and line numbers – Excite",
+      "importance": "クラウドサービスの機能や運用方法に関わる可能性があります。"
+    },
+    {
+      "title": "中国の病院がAIエージェントとロボットの新技術10件を発表",
+      "summary": "中国の病院がAIエージェントとロボットの新技術10件を発表 Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUE1nYzJhU3ZTbER6ZDNJVTF6Rk80V2p0T29DRnV6LVMxcEl1azk0WUZ0end2MFhwWnBERHFXeGdQb3N4X1NvbWR3cTdEcWM5THVvTDNCQUF2bUpLSnk3VFREdUkyLXBMbUpnY3NUU0hqMjRlX2lpNTQyQVBMSGZyTGZnNWdsdw",
+      "source": "Pasquale Pillitteri",
+      "published": "2026-12-23 00:05 JST",
+      "topic": "AI・LLM",
+      "title_ja": "中国の病院がAIエージェントとロボットの新技術10件を発表",
+      "overview": "中国の病院がAIエージェントとロボットの新技術10件を発表 Pasquale Pillitteri",
+      "title_en": "Chinese hospital unveils 10 new technologies for AI agents and robots",
+      "overview_en": "Chinese hospital unveils ten new technologies featuring AI agents and robots Pasquale Pillitteri",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    }
+  ]
+}

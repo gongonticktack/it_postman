@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation",
+      "source": "Cloudflare Blog",
+      "published": "2026-12-24 05:11 JST",
+      "topic": "AI・LLM",
+      "title_ja": "プリフィル・デコードを超えて：TEPD分離によるオープンウェイトマルチモーダルLLMのスケーリング",
+      "overview": "標準的なプリフィル・デコードの分離では、大規模なマルチモーダルLLMの運用には不十分です。ここでは、より効率的なルーティングとより高いスループットを実現するために、トークナイザーとビジョンエンコーダーを分離した方法をご紹介します。",
+      "title_en": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "overview_en": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "オープンソースCLIツール「Gauge」公開：AIコーディングエージェントを無料で検証、実行の停滞やハルシネーションを摘出",
+      "summary": "オープンソースCLIツール「Gauge」公開：AIコーディングエージェントを無料で検証、実行の停滞やハルシネーションを摘出 BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wdWlsNTFoTnpuY1loRnBHclM1amlBcFJ3dlJaLURrS1MyZGVsa2s2djFkN1hkVW1ucFo3TFhlcWkxVGN5Q0ZhZ0dvb1h6MFNYOVRwbWxNS3B0NndtamZidnlBZ3Y3ZmN2MW5SMXhGelE0U2w0",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-23 23:25 JST",
+      "topic": "AI・LLM",
+      "title_ja": "オープンソースCLIツール「Gauge」公開：AIコーディングエージェントを無料で検証、実行の停滞やハルシネーションを摘出",
+      "overview": "オープンソースCLIツール「Gauge」公開：AIコーディングエージェントを無料で検証、実行の停滞やハルシネーションを摘出 BigGo ファイナンス",
+      "title_en": "Open-source CLI tool ‘Gauge’ released: Free verification of AI coding agents, identification of execution stalls and hallucinations",
+      "overview_en": "Open-source CLI tool ‘Gauge’ released: Free verification of AI coding agents, identification of execution stalls and hallucinations BigGo Finance",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "OpenAI、サイバーセキュリティ特化AI「GPT-6.2 Cyber」を発表 ソースコードなしで脆弱性を発見・修正、Daybreakでも展開",
+      "summary": "OpenAI、サイバーセキュリティ特化AI「GPT-6.2 Cyber」を発表 ソースコードなしで脆弱性を発見・修正、Daybreakでも展開 株式会社インプレス",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XYTBjRmtlQXk0UEFoWEFtR3R5VnlCbXRVY0M4bVhsbnBHdVgzcU5vU2hEMWpzY0pObTIwaDhSNFA4UlBKTFNsMl9LSXJkbTdpaTBJanRmNjQtSzB3NHl3QkV0cw",
+      "source": "株式会社インプレス",
+      "published": "2026-12-23 13:11 JST",
+      "topic": "AI・LLM",
+      "title_ja": "OpenAI、サイバーセキュリティ特化AI「GPT-6.2 Cyber」を発表 ソースコードなしで脆弱性を発見・修正、Daybreakでも展開",
+      "overview": "OpenAI、サイバーセキュリティ特化AI「GPT-6.2 Cyber」を発表 ソースコードなしで脆弱性を発見・修正、Daybreakでも展開 株式会社インプレス",
+      "title_en": "OpenAI announces \"GPT-6.2 Cyber\", an AI specialising in cybersecurity, which can detect and fix vulnerabilities without source code, and is also being deployed by Daybreak",
+      "overview_en": "OpenAI announces \"GPT-6.2 Cyber\", an AI specialising in cybersecurity. It can detect and fix vulnerabilities without source code, and is also being deployed by Daybreak. Impress Corporation.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "How we built UDP flood protection for Cloudflare Realtime",
+      "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+      "url": "https://blog.cloudflare.com/dos-protection-stun-turn",
+      "source": "Cloudflare Blog",
+      "published": "2026-12-23 03:28 JST",
+      "topic": "クラウド",
+      "title_ja": "Cloudflare Realtime向けUDPフラッド攻撃対策を構築した方法",
+      "overview": "Cloudflare Realtimeは、グローバルな高パフォーマンスのリアルタイム製品を支えています。2025年にトラフィックの急増がインシデントを引き起こした後、エッジでeBPFソケットフィルターを使用した独自のAnti-DoS保護を構築しました。",
+      "title_en": "How we built UDP flood protection for Cloudflare Realtime",
+      "overview_en": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+      "importance": "クラウドサービスの機能や運用方法に関わる可能性があります。"
+    },
+    {
+      "title": "MetaのWebXR開発ツール「IWSDK」がAIエージェント対応、Niantic、3Dガウシアン・スプラッティング形式「SPZ 4」を公開 ほか",
+      "summary": "MetaのWebXR開発ツール「IWSDK」がAIエージェント対応、Niantic、3Dガウシアン・スプラッティング形式「SPZ 4」を公開 ほか ThinkIT",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XZmRYcFFfMkJhUEFITXRhQ05oVjVabzl6Qzd1MEE3REotRmRTTUNuVzZVVDRjOHZwaHFxU2N5VkZnZWJueVk2d0VPdw",
+      "source": "ThinkIT",
+      "published": "2026-12-22 03:29 JST",
+      "topic": "AI・LLM",
+      "title_ja": "MetaのWebXR開発ツール「IWSDK」がAIエージェント対応、Niantic、3Dガウシアン・スプラッティング形式「SPZ 4」を公開 ほか",
+      "overview": "MetaのWebXR開発ツール「IWSDK」がAIエージェント対応、Niantic、3Dガウシアン・スプラッティング形式「SPZ 4」を公開 ほか ThinkIT",
+      "title_en": "Meta's WebXR development tool \"IWSDK\" now supports AI agents, Niantic releases 3D Gaussian splatting format \"SPZ 4\", and more",
+      "overview_en": "Meta's WebXR development tool \"IWSDK\" now supports AI agents, Niantic releases 3D Gaussian splatting format \"SPZ 4\", and more – ThinkIT",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    }
+  ]
+}

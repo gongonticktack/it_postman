@@ -1,26 +1,4 @@
 {
-  "2026-11-24": [
-    {
-      "title": "Google Play 開発者サービス v26.46 などが公開。保存済みカードのセキュリティコードを自動入力など",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoZWpSbUR5Wl9iRTRqODBVQ2dUWDNjS0dja081bGtnZExVN1cyUnVTQXdYaVVUTzJnZ0p6ZHZISFRfWlNLNmFMcDdaVThERmhyX0xBczc2VlZUUHVacm1CcTYxX0pQZFRkeV9ybXhCV0g5U3BuNUE"
-    },
-    {
-      "title": "NTTデータ、クラウドの脆弱性や設定不備を一元管理する「A-gate View」提供開始",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBVHVST3J6MGFwTjAxeUVpMDd3M1BTLWpTZFNVLU4yVE9nNHhRUnRJMnVjRzBTM2pTREZJU2hEdjhwVktvVFRsbGN6Q3BsaVpYSTdONWpTV3d3N1JrWDNoSQ"
-    },
-    {
-      "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-      "url": "https://huggingface.co/blog/allenai/robotrack"
-    },
-    {
-      "title": "Probing DNS at Cloudflare",
-      "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare"
-    },
-    {
-      "title": "How to build and maintain an agentic evaluation",
-      "url": "https://huggingface.co/blog/agentic-evals"
-    }
-  ],
   "2026-11-25": [
     {
       "title": "AWS Weekly Roundup: Local Zone in Bogotá, 30-minute Lambda timeout, and more (November 24, 2026)",
@@ -635,6 +613,28 @@
     {
       "title": "MetaのWebXR開発ツール「IWSDK」がAIエージェント対応、Niantic、3Dガウシアン・スプラッティング形式「SPZ 4」を公開 ほか",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XZmRYcFFfMkJhUEFITXRhQ05oVjVabzl6Qzd1MEE3REotRmRTTUNuVzZVVDRjOHZwaHFxU2N5VkZnZWJueVk2d0VPdw"
+    }
+  ],
+  "2026-12-25": [
+    {
+      "title": "Agentic時代の基盤再設計と、Trust in Depthの全貌—AWS re:Invent 2026 現地レポート",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FaENwNlcxY0MteVRzd3ZWZHZYem5IcW5KVW5PRjQwVzNyeHkxQWFWSVl0SFRvVjZBd25pT0h4bXB6bzFlNWRvYVFXcU56RHZNMUE"
+    },
+    {
+      "title": "OpenAIがGPT-6.2 Cyber発表 脆弱性の発見と修正を自動化",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KdzVMMklXOVI5bnhNQng0RHlkVVV0U2pVNnVKNjF6SG0wOTlOa1Ztdmd2OFlxZjNEM3hpM3ZpUkJzdDk4V2ZZQW1wR3ZBSXB6ZTEwVVJ1VXU5VV9HanEw"
+    },
+    {
+      "title": "テンセント「HY-World 2.0」オープンソース公開、スター・ウォーズ新作映画の撮影でApple Vision Proを活用 ほか",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sY2ktNEF1TVdYZ0RtaENETUo4ZnN6dUdmRG5VYVVnQmRuTWs2MmthOUxidmIwcG10cW9mMGc1Mks0TUJrRnc5SnRqMA"
+    },
+    {
+      "title": "推論からアクションへ！Armが「2027年のAIとテクノロジーに関する10大トレンド予測」を発表、エージェントAIがクラウド・エッジ・物理演算を再定義",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OZjZfMkduOV9WTm9mM2NtVElJSFNtVDNuZXNLTkd5MDlHRXlOOTVITWl4R3o4Q0VFcVFoSDN2VjBtaVFYYTFaR0Y4ZmVlT2VFWDVHM3BGbHpEQk56U0E0UjFsM2drY0RDN3B3"
+    },
+    {
+      "title": "OrcaCyber、Z.ai最新「GLM-5.4」のアブリテーション版APIを提供開始",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNTDhXTk5FUXoxbXRuMVV1REJZQktvYlhWb2ZJQTVmSDkzUjBwd2JWc1E0cjEwWE9TT18wd1A1UGdxUnozaWtxZlRlWFpHbVFjZUNxQmhQbWpwaHlrYWxFd1pMQi0wdFVaSXFz"
     }
   ]
 }

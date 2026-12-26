@@ -1,26 +1,4 @@
 {
-  "2026-11-25": [
-    {
-      "title": "AWS Weekly Roundup: Local Zone in Bogotá, 30-minute Lambda timeout, and more (November 24, 2026)",
-      "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026"
-    },
-    {
-      "title": "These are the gifts developers will actually want",
-      "url": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want"
-    },
-    {
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state"
-    },
-    {
-      "title": "FlashLabsのOrcaRouterがAlibabaの新モデル「Qwen4 Max」のAPI提供を開始",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wVE52WTlmWWNrM3JNSDYybFhfbGdla1RhLXJkZHppdTFVeWVXRmptcjVqUDRPc0FyaW9abm90RDBDZzgxRl9iM1FOcDk5bVFxX3RSY2kwdmlhSVlINlhyaG1CRkpselVqc3FwX2FIVTFGXzBM"
-    },
-    {
-      "title": "OpenAIとCisco、再起動不要でLinuxを守るOSS「Shirudo」 AIエージェントが脆弱性を調査し一時的な防御策を生成",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BUWYyV0c3QXhFUG9MZkJ4THJmOGFnOEVpRWRGazdLUlZ5aTJJeVVCTndIVXRRUElEb096QTBBOHV2cTBRUGd0ekZUZ0hlSDdJWElObU9ta3FUbkNxTFQ2TzFXUQ"
-    }
-  ],
   "2026-11-26": [
     {
       "title": "Introducing Search for Agents",
@@ -635,6 +613,28 @@
     {
       "title": "OrcaCyber、Z.ai最新「GLM-5.4」のアブリテーション版APIを提供開始",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNTDhXTk5FUXoxbXRuMVV1REJZQktvYlhWb2ZJQTVmSDkzUjBwd2JWc1E0cjEwWE9TT18wd1A1UGdxUnozaWtxZlRlWFpHbVFjZUNxQmhQbWpwaHlrYWxFd1pMQi0wdFVaSXFz"
+    }
+  ],
+  "2026-12-26": [
+    {
+      "title": "vLLM 0.36.0公開、NVIDIA・AMD・IntelのGPUでQwen4 MoEに対応",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MdUp5NUNGWENzSFF6RkJPMjl1NUw2bnowbm8tX0wxVXptU3kzQS1QZnVnZENhS3FFWVF5UWlpVnlEMm5CNDBQRTVQUmtQaEpRNFEtcURIZzFPYUplZlZYRW9iUlg1eV91WTFPc1IyeTctb0MwQ0xN"
+    },
+    {
+      "title": "Roblox新AI技術「Roblox Reality」を発表、Google Earthに新機能、独自の3Dマップ作成が可能 ほか",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1USkRucHhnT0FuSlhheEwxS1hXcnIxT1U5R0o2aVUzOWdkRndJQWhvTkFFWmNnWWl2QVR6YmVvbWVfbkd1eFhNYUpubw"
+    },
+    {
+      "title": "Loop Transformer構造の大規模AIモデル「GLM-5.4」、Z.aiがウェイトを公開―754Bパラメータ、自社サーバーでの運用に対応",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VLXVJa0hRSkRJbEN0dTliR2g2NnZDOEhfRnBURk9PSmoyWUphcU8tWFpRZERVNzRZdloxVXdCNC1UMFhuUDhRbTlnRHFabTdVVm5YUVJCazAtUEU5VzVHZkc3c19GRHVL"
+    },
+    {
+      "title": "日水コン、BlitzシリーズでISMSクラウドセキュリティ認証を取得",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9KY092LThJZEtkbXlVWnFZaTh2bEJ6dEprT0tVTEUtMWFsVnlTQXdFWnRvZk80dXZvVEV1SFBiVXh2OWdyNUpj"
+    },
+    {
+      "title": "AI接客エージェント導入企業の売上成長率は69%高く サイバーウィークに見る買い物の8つの変化",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40dGZKa0EwX2JzMEZhUUF2UHFnNE5ZVnlIY0YzNERvNnc0VEVFZFpuRUlGUm1BRzdTbVlHdXR2Y3REZi1kZWFsek5vMzVXTmN1RlpXakRpWTJxbjNOUEhGaXRUTWlhb19P"
     }
   ]
 }

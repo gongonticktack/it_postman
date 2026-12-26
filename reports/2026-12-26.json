@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "title": "vLLM 0.36.0公開、NVIDIA・AMD・IntelのGPUでQwen4 MoEに対応",
+      "summary": "vLLM 0.36.0公開、NVIDIA・AMD・IntelのGPUでQwen4 MoEに対応 Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MdUp5NUNGWENzSFF6RkJPMjl1NUw2bnowbm8tX0wxVXptU3kzQS1QZnVnZENhS3FFWVF5UWlpVnlEMm5CNDBQRTVQUmtQaEpRNFEtcURIZzFPYUplZlZYRW9iUlg1eV91WTFPc1IyeTctb0MwQ0xN",
+      "source": "Pasquale Pillitteri",
+      "published": "2026-12-26 04:08 JST",
+      "topic": "AI・LLM",
+      "title_ja": "vLLM 0.36.0公開、NVIDIA・AMD・IntelのGPUでQwen4 MoEに対応",
+      "overview": "vLLM 0.36.0公開、NVIDIA・AMD・IntelのGPUでQwen4 MoEに対応 Pasquale Pillitteri",
+      "title_en": "vLLM 0.36.0 released, with Qwen4 MoE support for NVIDIA, AMD and Intel GPUs",
+      "overview_en": "vLLM 0.36.0 released, supporting Qwen4 MoE on NVIDIA, AMD and Intel GPUs Pasquale Pillitteri",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Roblox新AI技術「Roblox Reality」を発表、Google Earthに新機能、独自の3Dマップ作成が可能 ほか",
+      "summary": "Roblox新AI技術「Roblox Reality」を発表、Google Earthに新機能、独自の3Dマップ作成が可能 ほか ThinkIT",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1USkRucHhnT0FuSlhheEwxS1hXcnIxT1U5R0o2aVUzOWdkRndJQWhvTkFFWmNnWWl2QVR6YmVvbWVfbkd1eFhNYUpubw",
+      "source": "ThinkIT",
+      "published": "2026-12-25 08:32 JST",
+      "topic": "3D・ロボット",
+      "title_ja": "Roblox新AI技術「Roblox Reality」を発表、Google Earthに新機能、独自の3Dマップ作成が可能 ほか",
+      "overview": "Roblox新AI技術「Roblox Reality」を発表、Google Earthに新機能、独自の3Dマップ作成が可能 ほか ThinkIT",
+      "title_en": "Roblox announces new AI technology \"Roblox Reality\", new features for Google Earth, the ability to create custom 3D maps, and more",
+      "overview_en": "Roblox announces new AI technology \"Roblox Reality\", new features for Google Earth, ability to create own 3D maps, and more – ThinkIT",
+      "importance": "画像処理・3D・ロボティクスの技術動向を知る手掛かりになります。"
+    },
+    {
+      "title": "Loop Transformer構造の大規模AIモデル「GLM-5.4」、Z.aiがウェイトを公開―754Bパラメータ、自社サーバーでの運用に対応",
+      "summary": "Loop Transformer構造の大規模AIモデル「GLM-5.4」、Z.aiがウェイトを公開―754Bパラメータ、自社サーバーでの運用に対応 GameBusiness.jp",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VLXVJa0hRSkRJbEN0dTliR2g2NnZDOEhfRnBURk9PSmoyWUphcU8tWFpRZERVNzRZdloxVXdCNC1UMFhuUDhRbTlnRHFabTdVVm5YUVJCazAtUEU5VzVHZkc3c19GRHVL",
+      "source": "GameBusiness.jp",
+      "published": "2026-12-25 06:45 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Loop Transformer構造の大規模AIモデル「GLM-5.4」、Z.aiがウェイトを公開―754Bパラメータ、自社サーバーでの運用に対応",
+      "overview": "Loop Transformer構造の大規模AIモデル「GLM-5.4」、Z.aiがウェイトを公開―754Bパラメータ、自社サーバーでの運用に対応 GameBusiness.jp",
+      "title_en": "Z.ai releases the weights of 'GLM-5.4', a large-scale AI model with a Loop Transformer architecture – 754B parameters, capable of running on in-house servers",
+      "overview_en": "Z.ai releases weights for \"GLM-5.4\", a large-scale AI model with a Loop Transformer architecture – 754B parameters, capable of running on in-house servers GameBusiness.jp",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "日水コン、BlitzシリーズでISMSクラウドセキュリティ認証を取得",
+      "summary": "日水コン、BlitzシリーズでISMSクラウドセキュリティ認証を取得 Dellows News",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9KY092LThJZEtkbXlVWnFZaTh2bEJ6dEprT0tVTEUtMWFsVnlTQXdFWnRvZk80dXZvVEV1SFBiVXh2OWdyNUpj",
+      "source": "Dellows News",
+      "published": "2026-12-25 12:30 JST",
+      "topic": "クラウド",
+      "title_ja": "日水コン、BlitzシリーズでISMSクラウドセキュリティ認証を取得",
+      "overview": "日水コン、BlitzシリーズでISMSクラウドセキュリティ認証を取得 Dellows News",
+      "title_en": "Nippon Koei obtains ISMS Cloud Security Certification for its Blitz series",
+      "overview_en": "Nippon Suido Consultants obtains ISMS Cloud Security Certification for the Blitz series – Dellows News",
+      "importance": "クラウドサービスの機能や運用方法に関わる可能性があります。"
+    },
+    {
+      "title": "AI接客エージェント導入企業の売上成長率は69%高く サイバーウィークに見る買い物の8つの変化",
+      "summary": "AI接客エージェント導入企業の売上成長率は69%高く サイバーウィークに見る買い物の8つの変化 Ledge.ai",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40dGZKa0EwX2JzMEZhUUF2UHFnNE5ZVnlIY0YzNERvNnc0VEVFZFpuRUlGUm1BRzdTbVlHdXR2Y3REZi1kZWFsek5vMzVXTmN1RlpXakRpWTJxbjNOUEhGaXRUTWlhb19P",
+      "source": "Ledge.ai",
+      "published": "2026-12-25 09:57 JST",
+      "topic": "AI・LLM",
+      "title_ja": "AI接客エージェント導入企業の売上成長率は69%高く サイバーウィークに見る買い物の8つの変化",
+      "overview": "AI接客エージェント導入企業の売上成長率は69%高く サイバーウィークに見る買い物の8つの変化 Ledge.ai",
+      "title_en": "Companies that have implemented AI customer service agents see 69% higher sales growth – Eight changes in shopping observed during Cyber Week",
+      "overview_en": "Companies that have implemented AI customer service agents see 69% higher sales growth. Eight changes in shopping observed during Cyber Week. Ledge.ai",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    }
+  ]
+}

@@ -1,26 +1,4 @@
 {
-  "2026-11-26": [
-    {
-      "title": "Introducing Search for Agents",
-      "url": "https://blog.cloudflare.com/search-for-agents"
-    },
-    {
-      "title": "Art of play in the age of AI",
-      "url": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai"
-    },
-    {
-      "title": "How to choose the next safe step in application modernization",
-      "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization"
-    },
-    {
-      "title": "Where scientists draw the line on AI agents",
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents"
-    },
-    {
-      "title": "An Indic Voice Agent with CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga"
-    }
-  ],
   "2026-11-27": [
     {
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
@@ -635,6 +613,28 @@
     {
       "title": "AI接客エージェント導入企業の売上成長率は69%高く サイバーウィークに見る買い物の8つの変化",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40dGZKa0EwX2JzMEZhUUF2UHFnNE5ZVnlIY0YzNERvNnc0VEVFZFpuRUlGUm1BRzdTbVlHdXR2Y3REZi1kZWFsek5vMzVXTmN1RlpXakRpWTJxbjNOUEhGaXRUTWlhb19P"
+    }
+  ],
+  "2026-12-27": [
+    {
+      "title": "NVIDIAら37社が「Open Secure AI Alliance」設立――AIエージェントのセキュリティは重みの非公開では守れない",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mY3BaT1FHNjNMQjhnVExqV0FJSDFRNmlDOG5MWFptUl9yemppZkVDOUtqZllhR1RXdWtDbW5SUGtrWTZnYlhqNTF5bw"
+    },
+    {
+      "title": "Macで記録した会議のデータを手元に自動保存し、クラウドからは自動削除。会議AI「SuperIntern」が法人向けに新機能",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RS1UyWHZKc0NBNm5icnBERFZNVE5VSjVCVHhOS3NlWWRrRG82Zk5wODNSRi1CVHVJVUstRV9OTjFxRDJVZUZDQUQyZ0pMM214UWRQRy1KV19pd2x1aE1lNmoxM2Y2eWs3"
+    },
+    {
+      "title": "NVIDIAがllama.cpp向けPRQを発表、次期Nemotron用に重みを1〜3.5ビットへ圧縮",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOenFFcE9iZmRtRFptdE4tU2ZsdkstaFIxWk5uYnpLdUh2YkFJanVFVFBkeVEzLWw1MllPTTl1NkJGcHk3eVd0cmNzcy1mSi1paWJCdDd5NFVwdlNkdDJrM1R6S2NHU2w4ZDRUNm1TWTZYSExzUFByTGRQNVliTS1LTGItZllGa3Z3cjZYcDBJOXpNdw"
+    },
+    {
+      "title": "国産AIに動き Sakana AIは国の研究開発事業に採択、LLM-jpとSwallowは新モデルを公開",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85OXJyTUJaNGJpR2FLUk1SU1VlQm5VWWM3bnJYQ1JNSnVHblZpa1pEYUxHT0QzeHhnUUd6cjV1bjdBRkVOblVXMW91dWd4dkdwQ0J3"
+    },
+    {
+      "title": "HelloCloudがZDR routerにMuse派生モデルを追加",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmUlpRdmJuTkVqVGdmU0lvTWRpSm9QdWl5RUJpS2xwbW9qSVJRekpodDlwTnotX0hQc2V3UmlKc3lEQkFZZThyX1NDanRzLU1LOUdZZ200MUs4RUNFakl3"
     }
   ]
 }

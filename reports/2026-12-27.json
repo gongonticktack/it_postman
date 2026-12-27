@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-27",
+  "items": [
+    {
+      "title": "NVIDIAら37社が「Open Secure AI Alliance」設立――AIエージェントのセキュリティは重みの非公開では守れない",
+      "summary": "NVIDIAら37社が「Open Secure AI Alliance」設立――AIエージェントのセキュリティは重みの非公開では守れない ThinkIT",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mY3BaT1FHNjNMQjhnVExqV0FJSDFRNmlDOG5MWFptUl9yemppZkVDOUtqZllhR1RXdWtDbW5SUGtrWTZnYlhqNTF5bw",
+      "source": "ThinkIT",
+      "published": "2026-12-26 17:08 JST",
+      "topic": "AI・LLM",
+      "title_ja": "NVIDIAら37社が「Open Secure AI Alliance」設立――AIエージェントのセキュリティは重みの非公開では守れない",
+      "overview": "NVIDIAら37社が「Open Secure AI Alliance」設立――AIエージェントのセキュリティは重みの非公開では守れない ThinkIT",
+      "title_en": "NVIDIA and 36 other companies establish the \"Open Secure AI Alliance\" – The security of AI agents cannot be protected by keeping them private",
+      "overview_en": "NVIDIA and 36 other companies establish the \"Open Secure AI Alliance\" – AI agent security cannot be protected by keeping it confidential ThinkIT",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Macで記録した会議のデータを手元に自動保存し、クラウドからは自動削除。会議AI「SuperIntern」が法人向けに新機能",
+      "summary": "Macで記録した会議のデータを手元に自動保存し、クラウドからは自動削除。会議AI「SuperIntern」が法人向けに新機能 マイナビニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RS1UyWHZKc0NBNm5icnBERFZNVE5VSjVCVHhOS3NlWWRrRG82Zk5wODNSRi1CVHVJVUstRV9OTjFxRDJVZUZDQUQyZ0pMM214UWRQRy1KV19pd2x1aE1lNmoxM2Y2eWs3",
+      "source": "マイナビニュース",
+      "published": "2026-12-27 07:00 JST",
+      "topic": "クラウド",
+      "title_ja": "Macで記録した会議のデータを手元に自動保存し、クラウドからは自動削除。会議AI「SuperIntern」が法人向けに新機能",
+      "overview": "Macで記録した会議のデータを手元に自動保存し、クラウドからは自動削除。会議AI「SuperIntern」が法人向けに新機能 マイナビニュース",
+      "title_en": "Automatically save meeting data recorded on a Mac locally and automatically delete it from the cloud. The meeting AI 'SuperIntern' launches new features for corporate users",
+      "overview_en": "Automatically saves meeting data recorded on a Mac locally and automatically deletes it from the cloud. Conference AI \"SuperIntern\" launches new features for corporate users – MyNavi News",
+      "importance": "クラウドサービスの機能や運用方法に関わる可能性があります。"
+    },
+    {
+      "title": "NVIDIAがllama.cpp向けPRQを発表、次期Nemotron用に重みを1〜3.5ビットへ圧縮",
+      "summary": "NVIDIAがllama.cpp向けPRQを発表、次期Nemotron用に重みを1〜3.5ビットへ圧縮 Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOenFFcE9iZmRtRFptdE4tU2ZsdkstaFIxWk5uYnpLdUh2YkFJanVFVFBkeVEzLWw1MllPTTl1NkJGcHk3eVd0cmNzcy1mSi1paWJCdDd5NFVwdlNkdDJrM1R6S2NHU2w4ZDRUNm1TWTZYSExzUFByTGRQNVliTS1LTGItZllGa3Z3cjZYcDBJOXpNdw",
+      "source": "Pasquale Pillitteri",
+      "published": "2026-12-26 18:06 JST",
+      "topic": "3D・ロボット",
+      "title_ja": "NVIDIAがllama.cpp向けPRQを発表、次期Nemotron用に重みを1〜3.5ビットへ圧縮",
+      "overview": "NVIDIAがllama.cpp向けPRQを発表、次期Nemotron用に重みを1〜3.5ビットへ圧縮 Pasquale Pillitteri",
+      "title_en": "NVIDIA announces PRQ for llama.cpp, compressing weights to 1–3.5 bits for the upcoming Nemotron",
+      "overview_en": "NVIDIA announces PRQ for llama.cpp, compressing weights to 1–3.5 bits for the next Nemotron Pasquale Pillitteri",
+      "importance": "画像処理・3D・ロボティクスの技術動向を知る手掛かりになります。"
+    },
+    {
+      "title": "国産AIに動き Sakana AIは国の研究開発事業に採択、LLM-jpとSwallowは新モデルを公開",
+      "summary": "国産AIに動き Sakana AIは国の研究開発事業に採択、LLM-jpとSwallowは新モデルを公開 innovaTopia",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85OXJyTUJaNGJpR2FLUk1SU1VlQm5VWWM3bnJYQ1JNSnVHblZpa1pEYUxHT0QzeHhnUUd6cjV1bjdBRkVOblVXMW91dWd4dkdwQ0J3",
+      "source": "innovaTopia",
+      "published": "2026-12-26 11:07 JST",
+      "topic": "AI・LLM",
+      "title_ja": "国産AIに動き Sakana AIは国の研究開発事業に採択、LLM-jpとSwallowは新モデルを公開",
+      "overview": "国産AIに動き Sakana AIは国の研究開発事業に採択、LLM-jpとSwallowは新モデルを公開 innovaTopia",
+      "title_en": "Developments in domestic AI: Sakana AI selected for national R&D project, LLM-jp and Swallow release new models",
+      "overview_en": "Move towards domestic AI: Sakana AI selected for national R&D project, LLM-jp and Swallow release new models – innovaTopia",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "HelloCloudがZDR routerにMuse派生モデルを追加",
+      "summary": "HelloCloudがZDR routerにMuse派生モデルを追加 とれまがニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmUlpRdmJuTkVqVGdmU0lvTWRpSm9QdWl5RUJpS2xwbW9qSVJRekpodDlwTnotX0hQc2V3UmlKc3lEQkFZZThyX1NDanRzLU1LOUdZZ200MUs4RUNFakl3",
+      "source": "とれまがニュース",
+      "published": "2026-12-26 10:01 JST",
+      "topic": "AI・LLM",
+      "title_ja": "HelloCloudがZDR routerにMuse派生モデルを追加",
+      "overview": "HelloCloudがZDR routerにMuse派生モデルを追加 とれまがニュース",
+      "title_en": "HelloCloud adds Muse-derived model to ZDR router",
+      "overview_en": "HelloCloud adds Muse-derived model to ZDR router – Toremaga News",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    }
+  ]
+}

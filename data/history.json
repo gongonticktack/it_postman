@@ -1,26 +1,4 @@
 {
-  "2026-11-27": [
-    {
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
-    },
-    {
-      "title": "AWS、Amazon WorkSpacesでAIエージェントの接続・管理を支援する新機能を発表",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5XdXpnV050UURDQnkxWVdlUjhfem10YVVvWVI3SVdEZTl5dUNRcTFjWUVGZEVZN25CcHR3OENoQkVOQmpLc21xcDNWR3d6QQ"
-    },
-    {
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "url": "https://huggingface.co/blog/training-swarms"
-    },
-    {
-      "title": "研究者がvLLMで隔離されたAI間の隠れ通信路を公開",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdEc1c3Z6YmJPVDYxdTAxVUdwNThlU0ZzTmdhRm83LVAwRkZjRkM3aE1ZQnlhZ3dyMXdQM3pHU19IS0tKdm5uM0UyVTVHdzE1ZHdPbkRFWTN4Z19KY25tMV8zU1dBeWF4a2VGeHF6LVFyajBYN094aTY4MUFnN2pObw"
-    },
-    {
-      "title": "Naver Cloud、政府AI共通基盤に画像生成AI 公共向け機能を拡充",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTmcyejZobk9XalNPMEdTT1UybWNOVVl4YUotNWlaQ2V3YngwWnJyVzlfY0pUanRmRXd3S0NnejZtdm4xNjBuczZNdkpHbFFSTE5zVXlweHRuOGk4ZEk4Y1FodEVrQ2NDa2FyNV8yaDNNV3ctWThLa185RVo3QXJGdnQ5eXhRU1ZDUHRCMVZBNVQ4SmdVbnpKajZpS3pHWmk5WFVhaVNNZk1jWDNWTGRJR1lmcE9tLWd0X1o2eWI4alZVTXRBRFE"
-    }
-  ],
   "2026-11-28": [
     {
       "title": "AWS のセキュリティ新機能: API と AI エンドポイントの検出から保護までを実現",
@@ -635,6 +613,20 @@
     {
       "title": "HelloCloudがZDR routerにMuse派生モデルを追加",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmUlpRdmJuTkVqVGdmU0lvTWRpSm9QdWl5RUJpS2xwbW9qSVJRekpodDlwTnotX0hQc2V3UmlKc3lEQkFZZThyX1NDanRzLU1LOUdZZ200MUs4RUNFakl3"
+    }
+  ],
+  "2026-12-28": [
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+    },
+    {
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day"
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
     }
   ]
 }

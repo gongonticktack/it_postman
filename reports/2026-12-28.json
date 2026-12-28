@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "summary": "",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face",
+      "published": "2026-12-22 02:08 JST",
+      "topic": "AI・LLM",
+      "title_ja": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "overview": "配信元から記事の概要が提供されていません。",
+      "title_en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "overview_en": "No summary was provided by the source.",
+      "translation_note": "自動翻訳に失敗したため、見出しは英語の原文を表示しています。",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+      "source": "GitHub Blog",
+      "published": "2026-12-22 01:00 JST",
+      "topic": "開発・OSS",
+      "title_ja": "These are the Copilot skills GitHub employees use every day",
+      "overview": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+      "title_en": "These are the Copilot skills GitHub employees use every day",
+      "overview_en": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+      "translation_note": "自動翻訳に失敗したため、見出しは英語の原文を表示しています。",
+      "summary_translation_note": "概要を翻訳できなかったため、英語の原文を表示しています。",
+      "importance": "開発者が使えるツールや技術の選択肢に関わる可能性があります。"
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "summary": "",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face",
+      "published": "2026-12-22 03:12 JST",
+      "topic": "IT全般",
+      "title_ja": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "overview": "配信元から記事の概要が提供されていません。",
+      "title_en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "overview_en": "No summary was provided by the source.",
+      "translation_note": "自動翻訳に失敗したため、見出しは英語の原文を表示しています。",
+      "importance": "IT分野の最新動向として確認する価値があります。"
+    }
+  ]
+}

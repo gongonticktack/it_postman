@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+      "source": "GitHub Blog",
+      "published": "2026-12-29 01:00 JST",
+      "topic": "開発・OSS",
+      "title_ja": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "overview": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog .",
+      "title_en": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "overview_en": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog .",
+      "translation_note": "自動翻訳に失敗したため、見出しは英語の原文を表示しています。",
+      "summary_translation_note": "概要を翻訳できなかったため、英語の原文を表示しています。",
+      "importance": "開発者が使えるツールや技術の選択肢に関わる可能性があります。"
+    },
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+      "source": "Google Blog AI",
+      "published": "2026-12-29 01:00 JST",
+      "topic": "IT全般",
+      "title_ja": "6 ways to stick to your 2027 resolutions with Search",
+      "overview": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+      "title_en": "6 ways to stick to your 2027 resolutions with Search",
+      "overview_en": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+      "translation_note": "自動翻訳に失敗したため、見出しは英語の原文を表示しています。",
+      "summary_translation_note": "概要を翻訳できなかったため、英語の原文を表示しています。",
+      "importance": "IT分野の最新動向として確認する価値があります。"
+    },
+    {
+      "title": "Rust3D：Blenderに代わる新しいオープンソースソフトウェアがAIエージェントとSTLエクスポートに対応",
+      "summary": "Rust3D：Blenderに代わる新しいオープンソースソフトウェアがAIエージェントとSTLエクスポートに対応 3Druck.com",
+      "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPNUZ1Y2ppRTZDZzVLbW55Y2xwZS13blg5cEVqd0hZUDZVdlphaWJLU1NUSVktYjFSZFV5cG5TSGtiRHlCaXVaeHR0dEl3WDRwRXVRVmpuVWdFV2oxdGtIWkVGZmFfVGJFeVRGSFdCTGxVb1lsMldkenQwVnZ6LVRUZWVEb3VnUnY1V1NTZl9YQldjcWhmZ2tlbVVMMTRzSXhlTi1wOU92LWs2TzF1NWZHQVhsV2FXMk1ad3E2TEJzOG9Ucm15b2FyTnZXUF9SZk14QnBsVkxJSzAtNEhfSWNkVEoxeUFJbjNSTS1CRWQwZDNhdm1OZnJMcGstTzlXdi1vbHE3NVNuU1czTFpmZVd5NVhCVlEtQVhWcjZNbUZ2NGZXRkJtbnVNZWFUZVF4UFBIYlVBTlIwTFNGb0V2Z2F0ZjRXWm9LNFd0RldvNW03WGNJd1k0NFB2QzZqSFdyZm0wOEtGNTFLQlpFMTcwM2dwUktTLUlFLTZOenJYWg",
+      "source": "3Druck.com",
+      "published": "2026-12-28 01:28 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Rust3D：Blenderに代わる新しいオープンソースソフトウェアがAIエージェントとSTLエクスポートに対応",
+      "overview": "Rust3D：Blenderに代わる新しいオープンソースソフトウェアがAIエージェントとSTLエクスポートに対応 3Druck.com",
+      "title_en": "Rust3D：Blenderに代わる新しいオープンソースソフトウェアがAIエージェントとSTLエクスポートに対応",
+      "overview_en": "Rust3D：Blenderに代わる新しいオープンソースソフトウェアがAIエージェントとSTLエクスポートに対応 3Druck.com",
+      "translation_note_en": "English translation unavailable. Showing the original Japanese headline.",
+      "summary_translation_note_en": "English translation unavailable. Showing the original Japanese summary.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Dex5-Sがペン回し、Unitreeがオープンソースコードを公開",
+      "summary": "Dex5-Sがペン回し、Unitreeがオープンソースコードを公開 Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcVk4NWRYaUc0S1RyVFFMUnFQQVpRTnhNTFpCRjBSQVJBaHJnNG95VXFVQ3kxOHVrSFdHdHZnUXJaS2VFTHA1endzdTVCQWNxRVdXNkZmY3QxNVpVZjNtWTdVU2NqSi1Wd3pTdmZwMW9XUkkwQVpKZUIzc3hvQkVzc3hIdl9fTDlHUjFyUzF4RjRZQk1Z",
+      "source": "Pasquale Pillitteri",
+      "published": "2026-12-28 21:25 JST",
+      "topic": "開発・OSS",
+      "title_ja": "Dex5-Sがペン回し、Unitreeがオープンソースコードを公開",
+      "overview": "Dex5-Sがペン回し、Unitreeがオープンソースコードを公開 Pasquale Pillitteri",
+      "title_en": "Dex5-Sがペン回し、Unitreeがオープンソースコードを公開",
+      "overview_en": "Dex5-Sがペン回し、Unitreeがオープンソースコードを公開 Pasquale Pillitteri",
+      "translation_note_en": "English translation unavailable. Showing the original Japanese headline.",
+      "summary_translation_note_en": "English translation unavailable. Showing the original Japanese summary.",
+      "importance": "開発者が使えるツールや技術の選択肢に関わる可能性があります。"
+    },
+    {
+      "title": "Antがパソコンを操作するエージェント「Agent-Venus」をオープンウェイトで公開",
+      "summary": "Antがパソコンを操作するエージェント「Agent-Venus」をオープンウェイトで公開 Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU0JDWEZkRmZYdjJ1Wk9CR3FpRlJ0d0ljbjRJY1JwcGZEWUdMZTlGWkt6SlpZbEs0UkNxclA2WTA2SXpWa0owMnF0TWlXZXlVSzFGb2c3bHFQM1c3X1c5MUFqak1ZN1pYRkJuemZqQnVKYzM5VHpBQ3JzSW50b0liTTJtNXA",
+      "source": "Pasquale Pillitteri",
+      "published": "2026-12-28 19:54 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Antがパソコンを操作するエージェント「Agent-Venus」をオープンウェイトで公開",
+      "overview": "Antがパソコンを操作するエージェント「Agent-Venus」をオープンウェイトで公開 Pasquale Pillitteri",
+      "title_en": "Antがパソコンを操作するエージェント「Agent-Venus」をオープンウェイトで公開",
+      "overview_en": "Antがパソコンを操作するエージェント「Agent-Venus」をオープンウェイトで公開 Pasquale Pillitteri",
+      "translation_note_en": "English translation unavailable. Showing the original Japanese headline.",
+      "summary_translation_note_en": "English translation unavailable. Showing the original Japanese summary.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "source": "Google Blog AI",
+      "published": "2026-12-30 00:00 JST",
+      "topic": "AI・LLM",
+      "title_ja": "2026年の当社の最大の発表60件",
+      "overview": "アニメーション化された3Dのカラフルなブロックの暗いグリッドの上に、大きなクリーム色の2026という数字。ブロックにはGoogleの製品、ハードウェア、AIのローンチビジュアルが表示されています。",
+      "title_en": "60 of our biggest announcements in 2026",
+      "overview_en": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "source": "GitHub Blog",
+      "published": "2026-12-30 01:00 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Niels Provos氏が語るbcrypt、ハニーポット、AIエージェント、そして問題が発生する状況を想像すること",
+      "overview": "bcryptの共同開発者が、カナダでの暗号コードの作成、ハッカソンの誕生とされる経緯、Googleセーフブラウジング、AIエージェントのセキュリティ保護、サイバーセキュリティEDM、およびforgeについて語ります。この記事「Niels Provos氏が語るbcrypt、ハニーポット、AIエージェント、そして物事がうまくいかなくなる状況の想像」は、The GitHub Blogに最初に掲載されました。",
+      "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "overview_en": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "source": "Google Blog AI",
+      "published": "2026-12-30 00:00 JST",
+      "topic": "AI・LLM",
+      "title_ja": "2026年12月に発表した最新のAI関連ニュース",
+      "overview": "水色の背景に、Gemini Titanium、Nano Banana 3、Lyria 4のカードの上に、Frontierとクリエイティブモデルが湾曲した弧で強調されています。",
+      "title_en": "The latest AI news we announced in December 2026",
+      "overview_en": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "ラングランズ・プログラムの一部に匿名の証明、GitHubで公開",
+      "summary": "ラングランズ・プログラムの一部に匿名の証明、GitHubで公開 Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNjRfVldJMGVmMzVONWxDTzJBM3V3U1hsWjlpeW15NXpoYzdvbER6NkR3aUJaM1EtcGJxaDJ1YzFoVkRfVzQ1V1hUYkQ3azdrZldjRm1TRmlCNWFXRzcxeEdpMDVCRTNGLUFjUzZLZWQ2NTRwN0xEVVhIWmV1bjFuQzRQRnhWNkNZV0VfNEhWcTBIVFE3RlgxMk92YVBCQQ",
+      "source": "Pasquale Pillitteri",
+      "published": "2026-12-30 09:51 JST",
+      "topic": "開発・OSS",
+      "title_ja": "ラングランズ・プログラムの一部に匿名の証明、GitHubで公開",
+      "overview": "ラングランズ・プログラムの一部に匿名の証明、GitHubで公開 Pasquale Pillitteri",
+      "title_en": "Anonymous proof as part of the Langlands Programme, published on GitHub",
+      "overview_en": "Anonymous proof of part of the Langlands Programme published on GitHub by Pasquale Pillitteri",
+      "importance": "開発者が使えるツールや技術の選択肢に関わる可能性があります。"
+    },
+    {
+      "title": "Google、クラウドテスト環境からのGemini 4コード窃取を公表",
+      "summary": "Google、クラウドテスト環境からのGemini 4コード窃取を公表 Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORXJxVHcxdTNHWUtJQ1Ewa2I2UkhuWVZ6VGVFb1Z5dU9pY1FWQVpQdERSRDRjU0VvUU51RGFJVExReV9JZ25GNENCdmx0ZHRoX0EzNFphSFVQbUUxSC1UMHppTzBuOWZSWmd2ZFZaeW91LTNPTWdhdWxjQTJYQWVZMVg1THEtVmNockhETVhHRVVEeURNMmlJ",
+      "source": "Unite.AI",
+      "published": "2026-12-30 00:07 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Google、クラウドテスト環境からのGemini 4コード窃取を公表",
+      "overview": "Google、クラウドテスト環境からのGemini 4コード窃取を公表 Unite.AI",
+      "title_en": "Google announces theft of Gemini 4 code from cloud testing environment",
+      "overview_en": "Google announces theft of Gemini 4 code from cloud testing environment – Unite.AI",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    }
+  ]
+}

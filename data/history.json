@@ -1,26 +1,4 @@
 {
-  "2026-11-29": [
-    {
-      "title": "Sakana AI、300億パラメータの「Namazu Small」発表 4倍規模のNVIDIA製LLM超え",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxZTY5enNfUDZXOUlvUC1QMzYyWnRaN08tQXlTREhrX1hHMVFLc3NLaExSN0FYOVRVblZ2aExhMUZxM0VwYzRWR21zYTByUEd4X3kw"
-    },
-    {
-      "title": "Artificial Analysis、仮想の人型ロボットを言語モデル9種で操作する評価を公開 倉庫移動は全試行成功、食洗機に皿を入れられたのは90回中5回",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RRnNjN2dWTlM0V3VaN1dwaDlEZy1XbDFkODJoZFhIV0tlaW41Q3ZRWnY0NERfQUp1aW5oY2tZbG85Qkd1UTR4cno3bHp5RU1McUN4V003c2YwaTdMRHVtcTVvRDdxUDl0XzQxUEhn"
-    },
-    {
-      "title": "AWS、WhatsApp向けAIエージェントを1コマンドで展開できるOSS「SMART」を公開",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tdHRHQmhMOWpINFUwRzZhQTVMdTQ4M3NYZy1BeUluSEhJbzU1QkNMU0xTS0x4QUtLd1FwOHExV1FCVWFrVlRyb3lSUE9FTDBVWDU1RWFuN1Fudw"
-    },
-    {
-      "title": "Google Cloud、医療向け「Gemini for healthcare」をプレビュー提供",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBiZWxHeTNIMC1Ebk1Pc3BTMUp4eVJQNGw0alBjUTJCMEVpVm5NMXhiLVNqX3FjV3BwYU50Yy1iYVJDOFpyV2lOejdYODNBQQ"
-    },
-    {
-      "title": "T3 Codeの使い方、Claude CodeとCodexをまとめて操るオープンソースアプリ",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObmE4cDhucWZLVVd5LUZ6Zmh1X2RCMzJueG1MQ0lOZ09nWVZ0YV9mMTFhZzdQcVV3dzFkME5ObmM0bUZpUVRZb1Jha0w3WklqbUhfaGlaWFJZcDE3N0tSTWF0Tnp5MDVpbWg4R1pvVnVhdEROcGZvWlBkcG1mY3J1a0JBMWZSRFdmbTJ6Q1FpaVFRRXlf"
-    }
-  ],
   "2026-11-30": [
     {
       "title": "Kandinsky ImageSR 2.0を公開、最大4倍のオープンソース超解像モデル",
@@ -627,6 +605,28 @@
     {
       "title": "Antがパソコンを操作するエージェント「Agent-Venus」をオープンウェイトで公開",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU0JDWEZkRmZYdjJ1Wk9CR3FpRlJ0d0ljbjRJY1JwcGZEWUdMZTlGWkt6SlpZbEs0UkNxclA2WTA2SXpWa0owMnF0TWlXZXlVSzFGb2c3bHFQM1c3X1c5MUFqak1ZN1pYRkJuemZqQnVKYzM5VHpBQ3JzSW50b0liTTJtNXA"
+    }
+  ],
+  "2026-12-30": [
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026"
+    },
+    {
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong"
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026"
+    },
+    {
+      "title": "ラングランズ・プログラムの一部に匿名の証明、GitHubで公開",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNjRfVldJMGVmMzVONWxDTzJBM3V3U1hsWjlpeW15NXpoYzdvbER6NkR3aUJaM1EtcGJxaDJ1YzFoVkRfVzQ1V1hUYkQ3azdrZldjRm1TRmlCNWFXRzcxeEdpMDVCRTNGLUFjUzZLZWQ2NTRwN0xEVVhIWmV1bjFuQzRQRnhWNkNZV0VfNEhWcTBIVFE3RlgxMk92YVBCQQ"
+    },
+    {
+      "title": "Google、クラウドテスト環境からのGemini 4コード窃取を公表",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORXJxVHcxdTNHWUtJQ1Ewa2I2UkhuWVZ6VGVFb1Z5dU9pY1FWQVpQdERSRDRjU0VvUU51RGFJVExReV9JZ25GNENCdmx0ZHRoX0EzNFphSFVQbUUxSC1UMHppTzBuOWZSWmd2ZFZaeW91LTNPTWdhdWxjQTJYQWVZMVg1THEtVmNockhETVhHRVVEeURNMmlJ"
     }
   ]
 }

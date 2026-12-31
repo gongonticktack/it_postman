@@ -1,26 +1,4 @@
 {
-  "2026-11-30": [
-    {
-      "title": "Kandinsky ImageSR 2.0を公開、最大4倍のオープンソース超解像モデル",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ1NNZXJiZGRVcnc1RWFKS3lwWG9yWXpHd3p1M0Z2cTZfQWxPNXpnWHdCX0JVRHRaVFpnQUhmQjd1c2ZORkRHdE5YX0RCb3dKWlA3azA4U09JRjFXVnNFdERPM050cHMzZWhOM0VFajc1bDNZUHpNMVJhQ3BwcGNRT3ZlOWU5ekc0bmRMSHE0LUNWRVU"
-    },
-    {
-      "title": "MSI社製、NVIDIA RTX Spark™を搭載するウルトラコンパクトPC「EdgeMesa N AI+ X」シリーズを発表",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kNmVSMWNrYklDTTJmQkl6WFRKMjZ1azBLMzg2b3RZWE5VWEpTUk5NXzlTQzB1UGJLQlBWYkh1bm5hX0FRbVRaaFF5WG81dFFGZFE3a1pFWTQ1R1A1dzMtU2JlSHNZRFVwRFVrbGhvMEtFRDl2"
-    },
-    {
-      "title": "シノプシス、NVIDIA GTC Berlinで高速かつ高精度なエンジニアリング手法を公開",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KWTg0elc1aWZjSUs5cGFYLVdMb1M0VXhQMXFWUW5lc0NlWjdtWWZUYW9sT2VtN0UtbzdTSFJLVmYxQW9NejJ4TmRfc1NxeDJMQWF0dlBmQ1MyN1k5S1p5RkZ2UkJUdEliLVJMSXFB"
-    },
-    {
-      "title": "OpenAI最新モデル、コスト削減優先で推論量低下か＝分析",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVWmQ3aVZfckdlUWtSME1UQ29jOURDTDhHMkdsU2s5VFdiTkJ5X3dGSGx4Vi1YelRnQ29qeUZKd2dQVzBSMGJQRU5BVkw1cThfU2tWc09ZdUlCTU5HSzJURDRIaTV5TWw2NlE"
-    },
-    {
-      "title": "Neuralink患者が思考でロボット掃除機を操作、新映像を公開",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaDF5TDE1ZzRWVkgxMzNsY1UzLW1qWjAwRktyaW1pMTBTRnBiR3M0Sm1pRjk4Q2lyTi0wZkFJNWlySmthSm5sNGNVWERNOUJENmV6X1Vub0U5TEQwd0xGc2thQlRiRXlkTnJZRVRtbFFzXzllaVpyTkd3R0xuR0ctekdaMGdJQnFhYmVV"
-    }
-  ],
   "2026-12-01": [
     {
       "title": "AWS builds new paths from idea to app for developers",
@@ -627,6 +605,28 @@
     {
       "title": "Google、クラウドテスト環境からのGemini 4コード窃取を公表",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORXJxVHcxdTNHWUtJQ1Ewa2I2UkhuWVZ6VGVFb1Z5dU9pY1FWQVpQdERSRDRjU0VvUU51RGFJVExReV9JZ25GNENCdmx0ZHRoX0EzNFphSFVQbUUxSC1UMHppTzBuOWZSWmd2ZFZaeW91LTNPTWdhdWxjQTJYQWVZMVg1THEtVmNockhETVhHRVVEeURNMmlJ"
+    }
+  ],
+  "2026-12-31": [
+    {
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026"
+    },
+    {
+      "title": "Meta、新デバイス対応のSDK最新バージョンやAIグラス向け開発環境、2D/3Dゲーム制作ツールを発表 ほか | 週刊VRウォッチ",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qNEVINmNIeDN4X2V6WFhKekxVZDdQV3BWd3FTYk9KZE84MTJjVFpaY1dlY1gyUzlEVk9IZFZaazdhTDVNMTNMM1ozTQ"
+    },
+    {
+      "title": "Codex CloudはChatGPTでiPhoneアプリを作成・プレビューし、App Storeは検閲の圧力に直面している。",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU1hoQ280Nml2ZjhjTTA1Mm1ROHhRa3JrZFZVbUFrWnBOT0RrdDJlQ3lRbC1xRUV4NDNqOXF1UW5Sd1N2amRhNll5Vkd6TnpyeEgzaTVidkxSMEdMTUNiTjQ4RWY0OE5jY25CUDdRZUhhSkJMTTdzQ1dqaHo0UkVBUXgwVjFvdllscnpMM21vY2g4UW9EamJSeTlTLWZ0T2hySHRNXzlHc0pseHlIZjlxeXlUcEFtaW5K"
+    },
+    {
+      "title": "アイエークラウド、GPUに国産NPUを加えデータセンターの電力効率向上へ",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80SW1LVWJSMkNXVXZZYWhHSzNXWVJXeEtJSTVsaVhPalZqVV85eVpHdC1RTDJiLXY5RnFMZC1IenF3blFkdVM2V0pGVQ"
+    },
+    {
+      "title": "Moore Threads、MTT S6000と10万基のGPUを用いるAIクラスター設計を発表",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbjd3ZmE0MXBfZjJfNjl0T0IzakdSS0tCWEFxU0k3cUVJVzZLT09xVnZPOGlRd3lhU1hxY3EwckM0OXNWcFZmTWNpVG9OMTdwUkxwb0tFeG55NjkteWptZ2RPeU4tYV9wUUJacDhOTUNDNGppNHNmSG9PU2F1ejVwVC1PZ3djRlBFTnhvWGZ4SjBzNDY2"
     }
   ]
 }

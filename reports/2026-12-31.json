@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "source": "GitHub Blog",
+      "published": "2026-12-31 01:00 JST",
+      "topic": "AI・LLM",
+      "title_ja": "コーディングエージェント、オートメーション、Gitの内部構造：2026年の人気ブログ記事",
+      "overview": "GitHubブログの読者が、エージェントを使用した開発や単純作業の自動化のために参考にした記事を振り返ってみましょう。記事「コーディングエージェント、オートメーション、そしてGitの内部構造：2026年の人気ブログ記事」は、The GitHub Blogに最初に掲載されました。",
+      "title_en": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "overview_en": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Meta、新デバイス対応のSDK最新バージョンやAIグラス向け開発環境、2D/3Dゲーム制作ツールを発表 ほか | 週刊VRウォッチ",
+      "summary": "Meta、新デバイス対応のSDK最新バージョンやAIグラス向け開発環境、2D/3Dゲーム制作ツールを発表 ほか | 週刊VRウォッチ ThinkIT",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qNEVINmNIeDN4X2V6WFhKekxVZDdQV3BWd3FTYk9KZE84MTJjVFpaY1dlY1gyUzlEVk9IZFZaazdhTDVNMTNMM1ozTQ",
+      "source": "ThinkIT",
+      "published": "2026-12-29 10:16 JST",
+      "topic": "開発・OSS",
+      "title_ja": "Meta、新デバイス対応のSDK最新バージョンやAIグラス向け開発環境、2D/3Dゲーム制作ツールを発表 ほか | 週刊VRウォッチ",
+      "overview": "Meta、新デバイス対応のSDK最新バージョンやAIグラス向け開発環境、2D/3Dゲーム制作ツールを発表 ほか | 週刊VRウォッチ ThinkIT",
+      "title_en": "Meta announces the latest version of its SDK for new devices, a development environment for AI glasses, 2D/3D game creation tools, and more | Weekly VR Watch",
+      "overview_en": "Meta announces the latest version of its SDK for new devices, a development environment for AI glasses, 2D/3D game creation tools, and more | Weekly VR Watch ThinkIT",
+      "importance": "開発者が使えるツールや技術の選択肢に関わる可能性があります。"
+    },
+    {
+      "title": "Codex CloudはChatGPTでiPhoneアプリを作成・プレビューし、App Storeは検閲の圧力に直面している。",
+      "summary": "Codex CloudはChatGPTでiPhoneアプリを作成・プレビューし、App Storeは検閲の圧力に直面している。 Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU1hoQ280Nml2ZjhjTTA1Mm1ROHhRa3JrZFZVbUFrWnBOT0RrdDJlQ3lRbC1xRUV4NDNqOXF1UW5Sd1N2amRhNll5Vkd6TnpyeEgzaTVidkxSMEdMTUNiTjQ4RWY0OE5jY25CUDdRZUhhSkJMTTdzQ1dqaHo0UkVBUXgwVjFvdllscnpMM21vY2g4UW9EamJSeTlTLWZ0T2hySHRNXzlHc0pseHlIZjlxeXlUcEFtaW5K",
+      "source": "Vietnam.vn",
+      "published": "2026-12-30 14:19 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Codex CloudはChatGPTでiPhoneアプリを作成・プレビューし、App Storeは検閲の圧力に直面している。",
+      "overview": "Codex CloudはChatGPTでiPhoneアプリを作成・プレビューし、App Storeは検閲の圧力に直面している。 Vietnam.vn",
+      "title_en": "Codex Cloud creates and previews iPhone apps using ChatGPT, and the App Store is facing pressure to censor content.",
+      "overview_en": "Codex Cloud creates and previews iPhone apps using ChatGPT, and the App Store is facing pressure to censor. Vietnam.vn",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "アイエークラウド、GPUに国産NPUを加えデータセンターの電力効率向上へ",
+      "summary": "アイエークラウド、GPUに国産NPUを加えデータセンターの電力効率向上へ 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80SW1LVWJSMkNXVXZZYWhHSzNXWVJXeEtJSTVsaVhPalZqVV85eVpHdC1RTDJiLXY5RnFMZC1IenF3blFkdVM2V0pGVQ",
+      "source": "매일경제",
+      "published": "2026-12-30 10:44 JST",
+      "topic": "クラウド",
+      "title_ja": "アイエークラウド、GPUに国産NPUを加えデータセンターの電力効率向上へ",
+      "overview": "アイエークラウド、GPUに国産NPUを加えデータセンターの電力効率向上へ 매일경제",
+      "title_en": "AI Cloud to add domestically produced NPUs to GPUs to improve data centre power efficiency",
+      "overview_en": "AI Cloud to Add Domestically Produced NPU to GPUs to Improve Data Centre Power Efficiency – Maeil Business Newspaper",
+      "importance": "クラウドサービスの機能や運用方法に関わる可能性があります。"
+    },
+    {
+      "title": "Moore Threads、MTT S6000と10万基のGPUを用いるAIクラスター設計を発表",
+      "summary": "Moore Threads、MTT S6000と10万基のGPUを用いるAIクラスター設計を発表 Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbjd3ZmE0MXBfZjJfNjl0T0IzakdSS0tCWEFxU0k3cUVJVzZLT09xVnZPOGlRd3lhU1hxY3EwckM0OXNWcFZmTWNpVG9OMTdwUkxwb0tFeG55NjkteWptZ2RPeU4tYV9wUUJacDhOTUNDNGppNHNmSG9PU2F1ejVwVC1PZ3djRlBFTnhvWGZ4SjBzNDY2",
+      "source": "Unite.AI",
+      "published": "2026-12-29 22:58 JST",
+      "topic": "3D・ロボット",
+      "title_ja": "Moore Threads、MTT S6000と10万基のGPUを用いるAIクラスター設計を発表",
+      "overview": "Moore Threads、MTT S6000と10万基のGPUを用いるAIクラスター設計を発表 Unite.AI",
+      "title_en": "Moore Threads announces AI cluster design using MTT S6000 and 100,000 GPUs",
+      "overview_en": "Moore Threads announces AI cluster design using MTT S6000 and 100,000 GPUs – Unite.AI",
+      "importance": "画像処理・3D・ロボティクスの技術動向を知る手掛かりになります。"
+    }
+  ]
+}

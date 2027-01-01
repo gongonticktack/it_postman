@@ -1,26 +1,4 @@
 {
-  "2026-12-01": [
-    {
-      "title": "AWS builds new paths from idea to app for developers",
-      "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers"
-    },
-    {
-      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github"
-    },
-    {
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
-    },
-    {
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro"
-    },
-    {
-      "title": "AWSとCisco、AIエージェントでセキュリティ運用を自動化…Splunk SecOpsのベータ版を公開",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWdHo4UTk1cFNkMlM5NF9JdEVrRnItTzhQMk5mekJCajdiTnVCTmw3VzVJNFFGSGpZNHNkQ0t0LUVpbU51RlpScEtWLUhsSUV4ZFpyMmFNUW52S1ByU083endqVEdJc2pJTWpyQlRqalhoRmgt"
-    }
-  ],
   "2026-12-03": [
     {
       "title": "AWS is making a higher standard of security possible",
@@ -627,6 +605,28 @@
     {
       "title": "Moore Threads、MTT S6000と10万基のGPUを用いるAIクラスター設計を発表",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbjd3ZmE0MXBfZjJfNjl0T0IzakdSS0tCWEFxU0k3cUVJVzZLT09xVnZPOGlRd3lhU1hxY3EwckM0OXNWcFZmTWNpVG9OMTdwUkxwb0tFeG55NjkteWptZ2RPeU4tYV9wUUJacDhOTUNDNGppNHNmSG9PU2F1ejVwVC1PZ3djRlBFTnhvWGZ4SjBzNDY2"
+    }
+  ],
+  "2027-01-01": [
+    {
+      "title": "【2027年1月1日】最新生成AIニュース5選：Grok 5ベータ公開、2.66兆パラメータの「River-1-Base」、ChatGPTとClaudeのアプリに相次ぐ疑惑｜リサ",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9nMDJDRmowYi1ybUMxVzc2S2lzZUJjTkJSQUdjNU96VnhkdVJfSFFub0sxM2JrX2ZzU053"
+    },
+    {
+      "title": "FrostWire、AIエージェント向けBitTorrentクライアント「fw」を公開",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUzdXUVB0dzRxOEJNenljbDAzVWJwRC1WWTNRVmVYU2oxbU1RTFpuQTBtdUpCNmpFeTFhRVUybEtyb25YQlRCRW9OLVBaVTRMblk4NFNSYkJkNnh2d3phcE0xQ01mRjNPbDJfNkJZVnRtelB4ZmluSGpWZlVGTk94Q2dGam9FOW8"
+    },
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery"
+    },
+    {
+      "title": "ByteDanceのAIエージェント「UI-TARS」の脆弱性を狙う攻撃を観測、npm最新版にも修正未反映（CVE-2026-81735）",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNG5tUHdnRUlTT3d0UGJZS0I5VzZsdWI0NFNDVC00eElrS3RQUzc3VnFkX2lrUkxPWUlsX1h1ckFVcDVBTVRKejlzaEZtZ2hFUDVKa0RoT3BHcG9NaVNEaENYWGFXUF9ZTTJySFhjc01Nd0lyUWk1Z2Rvb3l2ZmkzYnJGRFEwTHBzbm5CRVh2T0k2VjhSQTM4Yzhn"
+    },
+    {
+      "title": "LLM改変で「裏口」仕込む新手法 合言葉で攻撃コマンド生成",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VSnpvM0paVlJDNTZPbjZoc1U1T1h4N2NPUEFxa3E5UU92VUZkZHlYemoxcy1YdktqTFY2UUNVaGFWZUxQUDNIdm1UZHZkVFJvLUc5anFrTjZseHM1dkNsX3MzTEhJelFWaEZxMmxwLWNzZw"
     }
   ]
 }

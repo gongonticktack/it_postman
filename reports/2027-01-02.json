@@ -1,0 +1,70 @@
+{
+  "date": "2027-01-02",
+  "items": [
+    {
+      "title": "NVIDIA、AIエージェント保護を軸にサイバーセキュリティ強化",
+      "summary": "NVIDIA、AIエージェント保護を軸にサイバーセキュリティ強化 디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQWw0aDg5d2hnb05nMXpOREpJQUJReW1EMkNEQmpFNzlYNmU1eHRvclkxazBEYjFMWDhxbG9fdmFCNlFxSmcwQnk3TGxiRkVLYUpVSWpHODd3VmxnVEsxQzQ4dVdBRkxoblYyNEltZHVMWHExenNXUG41VDJQMXpfOHhsZU9FX043eC1KOWtjQl9fTW9XSEJpV0R2ellTWEl1UjZZd0x6Q1hzZVNtczNwSzVB",
+      "source": "디지털투데이",
+      "published": "2027-01-01 21:34 JST",
+      "topic": "AI・LLM",
+      "title_ja": "NVIDIA、AIエージェント保護を軸にサイバーセキュリティ強化",
+      "overview": "NVIDIA、AIエージェント保護を軸にサイバーセキュリティ強化 디지털투데이",
+      "title_en": "NVIDIA strengthens cybersecurity with a focus on AI agent protection",
+      "overview_en": "NVIDIA strengthens cybersecurity with a focus on AI agent protection Digital Today",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "OrcaComputeが提供開始、専用GPUで公開モデルを動かせる",
+      "summary": "OrcaComputeが提供開始、専用GPUで公開モデルを動かせる とれまがニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84cXRsdWx3bVJ0Ykh5eXNNQk9PRTJJVVdRemRLWk95Z1hqRzZiYVVycWlPSk5EMnhwZ2hoLWRTUEFJaUhLWml5UEZobng2YW02MDY3UEtfZUV6V3dnSDFN",
+      "source": "とれまがニュース",
+      "published": "2027-01-01 11:54 JST",
+      "topic": "AI・LLM",
+      "title_ja": "OrcaComputeが提供開始、専用GPUで公開モデルを動かせる",
+      "overview": "OrcaComputeが提供開始、専用GPUで公開モデルを動かせる とれまがニュース",
+      "title_en": "OrcaCompute launches, enabling public models to run on dedicated GPUs",
+      "overview_en": "OrcaCompute launches, enabling public models to run on dedicated GPUs – Torema News",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Google・Mistral・AnthropicのAIラボが相次いでLLMコード窃取攻撃を受ける — Anthropic CEOが2027年の最優先課題としてセキュリティ強化策を表明",
+      "summary": "Google・Mistral・AnthropicのAIラボが相次いでLLMコード窃取攻撃を受ける — Anthropic CEOが2027年の最優先課題としてセキュリティ強化策を表明 ai.freelance-job.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02enBpUWYxMGlfRlhnNm8zRjhTWkZnNzF4RnowNTE5REFfbk14R1pQU0pSNUw4TGhSX2p1VmlhQkxKaGJSWDN6VTJVU3NKeVpZSkNzYlNQZmEybmo3OFBKQ2xmNUJpOXZuaDRFTGdR",
+      "source": "ai.freelance-job.com",
+      "published": "2027-01-02 08:37 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Google・Mistral・AnthropicのAIラボが相次いでLLMコード窃取攻撃を受ける — Anthropic CEOが2027年の最優先課題としてセキュリティ強化策を表明",
+      "overview": "Google・Mistral・AnthropicのAIラボが相次いでLLMコード窃取攻撃を受ける — Anthropic CEOが2027年の最優先課題としてセキュリティ強化策を表明 ai.freelance-job.com",
+      "title_en": "Google, Mistral and Anthropic AI labs successively targeted in LLM code theft attacks – Anthropic CEO announces security enhancements as top priority for 2027",
+      "overview_en": "Google, Mistral and Anthropic AI labs successively targeted by LLM code theft attacks – Anthropic CEO announces security enhancements as top priority for 2027 ai.freelance-job.com",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    },
+    {
+      "title": "Grok 5 - ベータ公開とは?API料金・50%引きの条件と利用できる対象",
+      "summary": "Grok 5 - ベータ公開とは?API料金・50%引きの条件と利用できる対象 TECH NOISY",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCMk1XMXNRTXFBX3I3Sjk5WmJMUks4dDNZQ0JjV0djT1E4RWFnMkFGbWgtaGRkdXhvTmd6azVtU0NYMUJWWng3clJiZEpLRzZOVTNvYUlSblREeEdDVUtlellLMU8",
+      "source": "TECH NOISY",
+      "published": "2027-01-02 00:22 JST",
+      "topic": "開発・OSS",
+      "title_ja": "Grok 5 - ベータ公開とは?API料金・50%引きの条件と利用できる対象",
+      "overview": "Grok 5 - ベータ公開とは?API料金・50%引きの条件と利用できる対象 TECH NOISY",
+      "title_en": "Grok 5 - What is the beta release?API fees, conditions for the 50% discount, and who is eligible",
+      "overview_en": "Grok 5 - What is the beta release?API fees, conditions for 50% discount and eligibility TECH NOISY",
+      "importance": "開発者が使えるツールや技術の選択肢に関わる可能性があります。"
+    },
+    {
+      "title": "Qwen-Image-3.5 - 画像の生成と編集を統合したAlibabaの新モデルの仕様と料金体系",
+      "summary": "Qwen-Image-3.5 - 画像の生成と編集を統合したAlibabaの新モデルの仕様と料金体系 TECH NOISY",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zUDFwQjU1aTkxT0ExNlZjemx4ZmlfeEVyelQ5R2laWXE0VldDel9wOXU1YjhzX0NtM3k0WVQtX29XTnN4Rl9kNk1Pd3R6N3hrRmtMOXhLWC1zZVdFaHp2RkVvbTZNS2w1",
+      "source": "TECH NOISY",
+      "published": "2027-01-02 00:22 JST",
+      "topic": "AI・LLM",
+      "title_ja": "Qwen-Image-3.5 - 画像の生成と編集を統合したAlibabaの新モデルの仕様と料金体系",
+      "overview": "Qwen-Image-3.5 - 画像の生成と編集を統合したAlibabaの新モデルの仕様と料金体系 TECH NOISY",
+      "title_en": "Qwen-Image-3.5 – Specifications and pricing structure of Alibaba's new model that integrates image generation and editing",
+      "overview_en": "Qwen-Image-3.5 – Specifications and pricing structure of Alibaba's new model that integrates image generation and editing TECH NOISY",
+      "importance": "AIモデルの性能・利用方法や導入判断に関わる可能性があります。"
+    }
+  ]
+}

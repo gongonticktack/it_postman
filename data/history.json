@@ -628,5 +628,27 @@
       "title": "LLM改変で「裏口」仕込む新手法 合言葉で攻撃コマンド生成",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VSnpvM0paVlJDNTZPbjZoc1U1T1h4N2NPUEFxa3E5UU92VUZkZHlYemoxcy1YdktqTFY2UUNVaGFWZUxQUDNIdm1UZHZkVFJvLUc5anFrTjZseHM1dkNsX3MzTEhJelFWaEZxMmxwLWNzZw"
     }
+  ],
+  "2027-01-02": [
+    {
+      "title": "NVIDIA、AIエージェント保護を軸にサイバーセキュリティ強化",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQWw0aDg5d2hnb05nMXpOREpJQUJReW1EMkNEQmpFNzlYNmU1eHRvclkxazBEYjFMWDhxbG9fdmFCNlFxSmcwQnk3TGxiRkVLYUpVSWpHODd3VmxnVEsxQzQ4dVdBRkxoblYyNEltZHVMWHExenNXUG41VDJQMXpfOHhsZU9FX043eC1KOWtjQl9fTW9XSEJpV0R2ellTWEl1UjZZd0x6Q1hzZVNtczNwSzVB"
+    },
+    {
+      "title": "OrcaComputeが提供開始、専用GPUで公開モデルを動かせる",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84cXRsdWx3bVJ0Ykh5eXNNQk9PRTJJVVdRemRLWk95Z1hqRzZiYVVycWlPSk5EMnhwZ2hoLWRTUEFJaUhLWml5UEZobng2YW02MDY3UEtfZUV6V3dnSDFN"
+    },
+    {
+      "title": "Google・Mistral・AnthropicのAIラボが相次いでLLMコード窃取攻撃を受ける — Anthropic CEOが2027年の最優先課題としてセキュリティ強化策を表明",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02enBpUWYxMGlfRlhnNm8zRjhTWkZnNzF4RnowNTE5REFfbk14R1pQU0pSNUw4TGhSX2p1VmlhQkxKaGJSWDN6VTJVU3NKeVpZSkNzYlNQZmEybmo3OFBKQ2xmNUJpOXZuaDRFTGdR"
+    },
+    {
+      "title": "Grok 5 - ベータ公開とは?API料金・50%引きの条件と利用できる対象",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCMk1XMXNRTXFBX3I3Sjk5WmJMUks4dDNZQ0JjV0djT1E4RWFnMkFGbWgtaGRkdXhvTmd6azVtU0NYMUJWWng3clJiZEpLRzZOVTNvYUlSblREeEdDVUtlellLMU8"
+    },
+    {
+      "title": "Qwen-Image-3.5 - 画像の生成と編集を統合したAlibabaの新モデルの仕様と料金体系",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zUDFwQjU1aTkxT0ExNlZjemx4ZmlfeEVyelQ5R2laWXE0VldDel9wOXU1YjhzX0NtM3k0WVQtX29XTnN4Rl9kNk1Pd3R6N3hrRmtMOXhLWC1zZVdFaHp2RkVvbTZNS2w1"
+    }
   ]
 }
